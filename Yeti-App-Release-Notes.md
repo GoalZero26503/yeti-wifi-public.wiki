@@ -1,5 +1,5 @@
 ### Yeti App v2.1.1 (from v2.1)
-* **iOS Release Date [PENDING]**
+* **iOS Release Date 12/14/2018**
 * **Android Release Date (N/A)**
 * Fixes app compatibility issues with iOS 12.1.1
 ___
