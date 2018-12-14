@@ -1,5 +1,5 @@
 ### Yeti WiFi Firmware 0.7.2 (from 0.7.1)
-* **Release Date 12/12/2018**
+* **Release Date 12/11/2018**
 * Faster response time from app changes
 * Reports FW update progress percentage to app (requires fw >= 0.7.1)
 * New Battery Saving timeouts
