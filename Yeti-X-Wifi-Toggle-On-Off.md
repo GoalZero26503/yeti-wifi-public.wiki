@@ -1,5 +1,9 @@
 # Toggle Wifi On/Off
 
+Short Press Wifi Button
+
+<p align="center"><img src="https://user-images.githubusercontent.com/2783806/88594128-e69e8980-d01d-11ea-9d3d-3fc6952c89b7.jpg" width="350px"</p>
+
 1. If Wifi is off:
    1. [Turns Wifi on](#wifi---turning-on)
 2. If Wifi is in any Updating State:
