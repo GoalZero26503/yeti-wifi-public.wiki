@@ -1,4 +1,4 @@
-# Goal Zero Yeti X Wifi Tests
+# Goal Zero Yeti X Wifi Use Cases
 
 ## Buttons
 
