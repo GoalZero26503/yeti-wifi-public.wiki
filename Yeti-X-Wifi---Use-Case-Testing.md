@@ -4,7 +4,7 @@
 
 ### [Toggle Wifi On/Off](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-X-Wifi-Toggle-On-Off)
 
-### [Toggle Wifi Mode](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-X-Wifi-Modes)
+### [Toggle Wifi Mode](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-X-Wifi-Toggle-Mode)
 
 ### [Toggle Warehouse Auto Updates](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-X-Toggle-Warehouse-Auto-Updates)
 
