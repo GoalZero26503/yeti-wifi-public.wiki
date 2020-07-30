@@ -1,4 +1,4 @@
-# Yeti X Wifi Modes
+# Yeti X Wifi Modes/States
 
 ## Off
 
@@ -24,12 +24,12 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/2783806/88729401-0783df00-d0f1-11ea-833f-d90b2a79fbda.gif" width="250px"></p>
 
-Wifi is in the process of one of the following:
-
-1. Downloading new firmware
-2. Installing new firmware
-3. Transferring new firmware between internal components
-4. Resetting factory conditions
+1. Beep every ~4.2 seconds
+2. Wifi is in the process of one of the following:
+   1. Downloading new firmware
+   2. Installing new firmware
+   3. Transferring new firmware between internal components
+   4. Resetting factory conditions
 
 ## Installing Main Controller Firmware
 
