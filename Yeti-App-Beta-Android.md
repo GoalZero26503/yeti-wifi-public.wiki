@@ -5,7 +5,7 @@
 2. Ensure you are allowed to install apps from unverified sources
    * _this is not a security risk to install this app. It's the nature of installing beta software._
    1. [How to allow installs from unknown sources](https://www.verizon.com/support/knowledge-base-222186/)   
-3. Install via our [beta install page on bitrise](https://app.bitrise.io/artifact/43915537/p/df0b8c4fc08993c65924483def45f2de):
+3. Install via our [beta install page on bitrise](https://app.bitrise.io/artifact/46312313/p/8e8e7b8fd99d700bd3e961def1bc1601):
    1. <p align="center"><img src="https://user-images.githubusercontent.com/2783806/88987693-faebbc00-d293-11ea-8c6c-dfb00d885d98.jpg" width="320px"/></p>
    2. Follow the prompts to install the app
 
