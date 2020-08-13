@@ -2,7 +2,7 @@
 
 1. If you have the Goal Zero app installed from the App Store
    1. Delete/Uninstall the Goal Zero app from your device
-2. To get started visit our [beta install page via bitrise](https://app.bitrise.io/artifact/45058328/p/1581095519dab8bc8ffd5d1b5a8e9f32):
+2. To get started visit our [beta install page via bitrise](https://app.bitrise.io/artifact/46312317/p/eadde44d1407912c2eaced6f58fe0b34):
    1. If you've never installed the beta:
       1. Verify your device compatibility
       2. <p align="center"><img src="https://user-images.githubusercontent.com/2783806/88984319-86604f80-d28a-11ea-9b0f-1d87fe8af8b8.jpg" width="320px"/></p>
