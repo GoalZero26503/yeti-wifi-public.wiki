@@ -1,4 +1,4 @@
-### Yeti WiFi Firmware 0.7.2 (from 0.7.1)
+### 0.7.2 (from 0.7.1)
 * **Release Date 12/11/2018**
 * Faster response time from app changes
 * Reports FW update progress percentage to app (requires fw >= 0.7.1)
@@ -15,7 +15,7 @@
 
 ___
 
-### Yeti WiFi Firmware 0.7.1 (from 0.4.26)
+### 0.7.1 (from 0.4.26)
 * **Release Date 10/30/2018**
 * Direct Connect to Yeti with app
 * Delete mobile pair after Factory reset
