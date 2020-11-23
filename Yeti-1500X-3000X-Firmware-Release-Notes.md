@@ -8,10 +8,8 @@
   * 600W Power Supply compatibility
   * Solar Charging Improvements
     * _Improved charge performance for 45V+ power sources_
-  * Expand support for Samsung cell batteries
   * Fix charge handling of Charge Profile settings
   * Fixes bugs with Charge LED indication
-
 ## 1.2.1 (Launch Firmware)
 
 * _[See launch features on Goal Zero Product Page](https://www.goalzero.com/shop/portable-power/goal-zero-yeti-1500x-portable-power-station/)_
