@@ -1,8 +1,7 @@
 ### 1.3.0
 * **Release Date 11/9/2020**
-* Enables Bluetooth pairing
 * Subscribe/Unsubscribe different notification types
-
+* Under-the-hood preparations for future releases
 
 ### 0.7.2 (from 0.7.1)
 * **Release Date 12/11/2018**
