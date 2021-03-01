@@ -4,7 +4,7 @@ To toggle through the info menus, the user can HOLD down the INFO button, and SH
 
 <p align="center"><img src="https://user-images.githubusercontent.com/2783806/109569565-e380e580-7aa5-11eb-8a4a-ada69b1ae82c.jpg" width="350px"></p>
 
-### Temperatures `tps` – (Page 1)
+### Temperatures `tPS` – (Page 1)
 
 > Coming soon
 
