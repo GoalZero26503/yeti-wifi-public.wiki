@@ -4,14 +4,14 @@ To toggle through the info menus, the user can HOLD down the INFO button, and SH
 
 <p align="center"><img src="https://user-images.githubusercontent.com/2783806/109569565-e380e580-7aa5-11eb-8a4a-ada69b1ae82c.jpg" width="350px"></p>
 
-### Temperatures `tps`
+### Temperatures `tps` – (Page 1)
 
 > Coming soon
 
-### State of Health `SoH`
+### State of Health `SoH` – (Page 2)
 
 > Coming soon
 
-### [Firmware Versions (builds) `bld`](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Display-Firmware-Versions)
+### [Firmware Versions (builds) `bld` – (Page 3)](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Display-Firmware-Versions)
 
 <p align="center"><img src="https://user-images.githubusercontent.com/2783806/109572301-365c9c00-7aaa-11eb-81da-7e0ffbb80038.jpg" width="350px"></p>
