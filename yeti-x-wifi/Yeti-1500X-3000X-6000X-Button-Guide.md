@@ -78,13 +78,14 @@ To Charge the Yeti via the USB-PD Input/Output Port:
 
 1. Set the USB Port to the On state by pressing the **USB** button
 1. Connect the USB-PD power source
-  1. If the Yeti doesn't start charging
-    1. Disconnect the USB-PD power source
-    1. Turn off the USB port by pressing the **USB** button
-    1. Turn the port back on by pressing the **USB** button
-    1. Reconnect the USB-PD power source
-  1. If the Yeti is still not charging
-    1. It's possible the USB-PD power source needs to be reset
-      1. Disconnect the USB-PD power source from the wall, and try the above steps again.
+    1. If the Yeti doesn't start charging
+        1. Disconnect the USB-PD power source
+        1. Turn off the USB port by pressing the **USB** button
+        1. Turn the port back on by pressing the **USB** button
+        1. Reconnect the USB-PD power source
+    1. If the Yeti is still not charging
+        1. It's possible the USB-PD power source needs to be reset
+        1. Disconnect the USB-PD power source from the wall, and try the above steps again.
     1. It's also possible the PD charger is somehow not compatible with the Yeti
-1. It's also possible to charge via the USB-PD Input/Output port when the Yeti is at the Minimum Discharge Point (or 0% in most cases). Pressing the USB button when the Yeti is discharged all the way, will enable USB-PD input charging only and won't allow output.
+1. It's also possible to charge via the USB-PD Input/Output port when the Yeti is at the Minimum Discharge Point (or 0% in most cases).
+    1. Pressing the USB button when the Yeti is discharged all the way, will enable USB-PD input charging only and won't allow output.
