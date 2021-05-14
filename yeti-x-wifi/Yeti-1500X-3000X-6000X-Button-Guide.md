@@ -5,6 +5,12 @@
   * [State of Health](#state-of-health)
   * [Firmware Versions (builds)](#firmware-versions--builds-)
 - [Charging Profile Toggle](#charging-profile-toggle)
+  * [Toggling to Custom Profile](#toggling-to-custom-profile)
+- [Turning off Wifi Wake](#turning-off-wifi-wake)
+- [Reset Watt Hours Counter](#reset-watt-hours-counter)
+- [Toggling Units](#toggling-units)
+- [Entering Sleep Mode](#entering-sleep-mode)
+- [Charging via the USB-PD Input/Output Port](#charging-via-the-usb-pd-input-output-port)
 
 ---
 ## Info Menus
