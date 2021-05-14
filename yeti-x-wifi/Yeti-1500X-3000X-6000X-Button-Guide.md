@@ -42,3 +42,43 @@ To toggle between Charging Profiles, **Hold** the **UNITS** button and press the
 ### Toggling to Custom Profile
 
 If the user has not yet defined a Custom Charging Profile via the app, they will only be able to toggle between Performance, Battery Saver, and Balanced. If the user has setup a Custom Charging Profile via the app, they will be able to toggle between Performance, Battery Saver, Balanced, and Custom.
+
+
+## Turning off Wifi Wake
+
+When the Yeti ships from our warehouse, the Wifi will wake up every 24 hours to check for automated Factory Firmware Updates. The Wifi wakes, performs a Wifi scan searching for a dedicated network SSID. If the network is not found, it will go back to sleep within about 30 seconds.
+
+As soon as the user takes the Yeti out of the box and pairs with the Yeti with Yeti App in Anywhere Connect mode, the Auto Update Wake feature will be disabled. So now, if the Wifi is turned off, the Wifi will no longer wake every 24 hours.
+
+Some customers may wish to never pair their Yeti with the App and also wish that the Wifi will stay off indefinitely. For this use case, the user may hold the Wifi button and press the reset button, "On" will be displayed on the LCD like so:
+
+<p align="center"><img src="https://user-images.githubusercontent.com/2783806/118339069-09c6f680-b4d5-11eb-8397-26c71a5237ec.png" width="350px"></p>
+
+## Reset Watt Hours Counter
+
+When the battery is drained via the output ports, the energy out is measured and counted in Watt Hours. This number will persist indefinitely unless the user resets it or performs a [Factory Reset](#Factory-Reset). To reset the Watt Hours counter, Press and Hold the **UNITS** button for about 4 seconds until a beep is heard. The Watt Hours counter should now read `0`.
+
+## Toggling Units
+
+When the user presses the **UNITS** button. The OUTPUT segment on the LCD changes to display the different parameters.
+
+## Entering Sleep Mode
+
+The Yeti can be put into Sleep mode to preserve the battery for long-term storage. The Yeti will enter sleep mode when there is no charge input connected, all output ports are disabled, the Wifi is turned off, and the LCD backlight is off.
+
+## Charging via the USB-PD Input/Output Port
+
+To Charge the Yeti via the USB-PD Input/Output Port:
+
+1. Set the USB Port to the On state by pressing the **USB** button
+1. Connect the USB-PD power source
+  1. If the Yeti doesn't start charging
+    1. Disconnect the USB-PD power source
+    1. Turn off the USB port by pressing the **USB** button
+    1. Turn the port back on by pressing the **USB** button
+    1. Reconnect the USB-PD power source
+  1. If the Yeti is still not charging
+    1. It's possible the USB-PD power source needs to be reset
+      1. Disconnect the USB-PD power source from the wall, and try the above steps again.
+    1. It's also possible the PD charger is somehow not compatible with the Yeti
+1. It's also possible to charge via the USB-PD Input/Output port when the Yeti is at the Minimum Discharge Point (or 0% in most cases). Pressing the USB button when the Yeti is discharged all the way, will enable USB-PD input charging only and won't allow output.
