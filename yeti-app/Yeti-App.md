@@ -19,11 +19,11 @@
 
 In iOS 14, Apple [introduced a security feature](https://support.apple.com/en-us/HT211870) to let users know when an app is trying to access other devices on the network. Goal Zero Yeti App needs to be allowed local network traffic in order to find your Yeti over Wifi and to be able to send the necessary requests to the Goal Zero Yeti App Cloud. If you see the following prompt, be sure to select "OK".
 
-<p align="center"><img src="../assets/images/ios-allow-local-network.png" width="300px" /></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/2783806/118338065-7ab8df00-b4d2-11eb-82f7-6846148e924b.png" width="300px" /></p>
 
 If you are still having trouble and you're not seeing the prompt. It's possible you selected "Don't Allow" when prompted before. You can go to your Phone Settings, scroll to the bottom where all the installed apps are listed and find the Goal Zero app. Ensure "Local Network" is allowed.
 
-<p align="center"><img src="../assets/images/ios-local-net-access.jpeg" width="300px" /></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/2783806/118338061-78ef1b80-b4d2-11eb-8898-1cee7b6d083b.jpeg" width="300px" /></p>
 
 ### 12/14/2018 – iOS 12.1.1 incompatibility
 
