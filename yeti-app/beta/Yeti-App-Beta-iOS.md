@@ -19,7 +19,7 @@
       8. Once profile is installed, return to your browser and refresh the bitrise page.
          1. The page will now provide your device ID.
          2. Select and Copy the device ID text
-         3. Email the ID to astout@goalzero.com and request to be added to the Yeti App Beta
+         3. Email the ID to `astout [at] goalzero [dot] com` and request to be added to the Yeti App Beta
          4. Within a few hours you will be emailed a new link. Close all bitrise tabs before opening the new link.
 3. If you see the "Install" button
    1. Your device is registered and ready to install the beta
