@@ -10,7 +10,7 @@
 - [Reset Watt Hours Counter](#reset-watt-hours-counter)
 - [Toggling Units](#toggling-units)
 - [Entering Sleep Mode](#entering-sleep-mode)
-- [Charging via the USB-PD Input/Output Port](#charging-via-the-usb-pd-input-output-port)
+- [Charging via the USB-PD Input/Output Port](#charging-via-the-usb-pd-inputoutput-port)
 
 ---
 ## Info Menus
