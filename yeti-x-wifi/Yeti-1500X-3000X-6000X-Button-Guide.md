@@ -33,10 +33,12 @@ For more information go to the [Display Firmware Versions page](./Display-Firmwa
 
 ## Charging Profile Toggle
 
-> [Find out more about the Charging Profiles Feature](./Charging-Profiles)
+> [Find out more about the Charging Profiles Feature](Charging-Profiles)
 
 To toggle between Charging Profiles, **Hold** the **UNITS** button and press the **12V** button. The LCD will display an abbreviated name for the selected Charging Profile and will show the charge points in the number segments on the screen as portrayed in the following image:
 
 <p align="center"><img src="https://user-images.githubusercontent.com/2783806/118337383-e732de80-b4d0-11eb-9b36-c9ff596bdcc5.png" width="350px"></p>
+
+### Toggling to Custom Profile
 
 If the user has not yet defined a Custom Charging Profile via the app, they will only be able to toggle between Performance, Battery Saver, and Balanced. If the user has setup a Custom Charging Profile via the app, they will be able to toggle between Performance, Battery Saver, Balanced, and Custom.
