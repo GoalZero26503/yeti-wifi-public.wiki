@@ -1,6 +1,21 @@
 # Goal Zero Yeti App
 
-### [5/13/2021 – iOS 14 "Allow Local Network"](#5132021-ios-14-allow-local-network)
+- [Get the App](#get-the-app)
+- [Notices](#notices)
+  * [5/13/2021 – iOS 14 "Allow Local Network"](#5-13-2021---ios-14--allow-local-network-)
+  * [12/14/2018 – iOS 12.1.1 incompatibility](#12-14-2018---ios-1211-incompatibility)
+- [Energy Usage History Feature](Energy-History-Screen)
+- [Yeti Charging Profiles](../yeti-x-wifi/Charging-Profiles)
+
+---
+
+## Get the App
+
+* iOS – [Download from the App Store](https://itunes.apple.com/us/app/goal-zero-yeti/id1369567573?mt=8)
+* Android – [Download from the Google Play Store](https://play.google.com/store/apps/details?id=com.goalzero.YetiApp&hl=en_US)
+
+## Notices
+### 5/13/2021 – iOS 14 "Allow Local Network"
 
 In iOS 14, Apple [introduced a security feature](https://support.apple.com/en-us/HT211870) to let users know when an app is trying to access other devices on the network. Goal Zero Yeti App needs to be allowed local network traffic in order to find your Yeti over Wifi and to be able to send the necessary requests to the Goal Zero Yeti App Cloud. If you see the following prompt, be sure to select "OK".
 
@@ -10,6 +25,6 @@ If you are still having trouble and you're not seeing the prompt. It's possible 
 
 <p align="center"><img src="../assets/images/ios-local-net-access.jpeg" width="300px" /></p>
 
-### [12/14/2018 – iOS 12.1.1 incompatibility](#12142018--ios-1211-incompatibility)
+### 12/14/2018 – iOS 12.1.1 incompatibility
 
 iOS 12.1.1 was released 12/5 and was incompatible with Yeti App 2.1. The fix was released 12/14/18 in Yeti App 2.1.1.

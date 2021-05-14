@@ -1,10 +1,20 @@
 # Goal Zero Yeti Energy Usage History
 
-## [About the feature](#about-the-feature)
+- [About the feature](#about-the-feature)
+- [Support](#support)
+- [How it works](#how-it-works)
+- [Charts](#charts)
+- [FAQ](#faq)
+  * [Why does it look like I have supplied more Energy In than Energy Out?](#why-does-it-look-like-i-have-supplied-more-energy-in-than-energy-out-)
+  * [Why don't I see any history data?](#why-don-t-i-see-any-history-data-)
+
+---
+
+## About the feature
 
 The Energy Usage History Screen provides energy usage in Watt-Hours (Wh) In and Watt-Hours Out so users can easily monitor the energy used over time.
 
-## [Support](#support)
+## Support
 
 The **Energy Usage History** feature is available on the following Yeti models running firmware v1.5.0 or newer:
 
@@ -14,11 +24,11 @@ The **Energy Usage History** feature is available on the following Yeti models r
 
 Users will also want to ensure they keep their iOS or Android app up to date for the latest features and support.
 
-## [How it works](#how-it-works)
+## How it works
 
 The Yeti constantly monitors the watts in and watts out of each of its input and output ports. This data is accumulated and logged offline. The Yeti can store about 10 days worth of energy data while offline. If the Yeti is offline for longer than 10 days, usage history data that is not uploaded to the Goal Zero Yeti App Cloud will be lost. Once the Yeti is online, it will upload any new data once per hour to the Yeti App Cloud. Once data is uploaded to the Yeti App Cloud, the data can be viewed in charts in the Goal Zero Yeti App.
 
-## [Charts](#charts)
+## Charts
 
 Users can select from different data views on the History screen in the App.
 
@@ -31,7 +41,7 @@ Users can select from different data views on the History screen in the App.
 * The **Past year** view shows total energy usage over 2-week periods for the past year.
 * The **Past two years** view shows total energy usage over 1-month periods for the past 2 years.
 
-## [FAQ](#faq)
+## FAQ
 
 ### Why does it look like I have supplied more Energy In than Energy Out?
 
