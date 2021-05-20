@@ -7,7 +7,7 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
   * [Buttons](Yeti-1500X-3000X-6000X-Button-Guide)
   * [Charge Profiles](Charging-Profiles)
   * Pairing & Wifi/Bluetooth
-  * [Energy Usage History](Energy-History-Screen)
+  * Energy Usage History _(Coming soon)_
   * Firmware Updates
 * [Yeti App](Yeti-App)
   * [Release Notes](Yeti-App-Release-Notes)
