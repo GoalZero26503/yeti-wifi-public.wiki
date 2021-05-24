@@ -17,7 +17,7 @@
 
 To toggle through the info menus, the user can HOLD down the INFO button, and SHORT PRESS the UNITS button. Each SHORT PRESS of the INFO button will toggle to the next page in the menu. The abbreviated name of the current menu page will be displayed when toggled in the bottom left section of the LCD display.
 
-<p align="center"><img width="648" alt="LCD_MENU_SELECT" src="https://user-images.githubusercontent.com/2783806/119418047-60da8180-bcb4-11eb-8914-f9cbc415cc54.png"></p>
+<p align="center"><img width="700px" alt="LCD_MENU_SELECT" src="https://user-images.githubusercontent.com/2783806/119418047-60da8180-bcb4-11eb-8914-f9cbc415cc54.png"></p>
 
 ### Temperatures
 > `tPS` – (Page 1)
@@ -28,7 +28,7 @@ HOLD **INFO**, PRESS **UNITS** 1 time to show internal temperature readings in d
 * `t2` – temperature of the battery input/output
 * `t3` – temperature of the AC inverter
 
-<p align="center"><img width="573" alt="LCD_MENU_TEMP" src="https://user-images.githubusercontent.com/2783806/119415225-659c3700-bcae-11eb-9bb1-34d93316acee.png"></p>
+<p align="center"><img width="700px" alt="LCD_MENU_TEMP" src="https://user-images.githubusercontent.com/2783806/119415225-659c3700-bcae-11eb-9bb1-34d93316acee.png"></p>
 
 ### State of Health
 > `SoH` – (Page 2)
@@ -37,7 +37,7 @@ HOLD **INFO**, PRESS **UNITS** 2 times to show the battery State of Health ratin
 
 The battery's State of Health is the usable battery range where 100% is a battery that is able to use the full capacity of all cells as they were designed in manufacturing. Batteries will degrade as the battery is cycled over its life. Using the Yeti's Charging Profiles feature can help slow the degrading and improve the lifespan of the battery.
 
-<p align="center"><img width="380px" alt="LCD_MENU_STATE_OF_HEALTH" src="https://user-images.githubusercontent.com/2783806/119415910-c710d580-bcaf-11eb-863b-91550f8b7076.png"></p>
+<p align="center"><img width="700px" alt="LCD_MENU_STATE_OF_HEALTH" src="https://user-images.githubusercontent.com/2783806/119415910-c710d580-bcaf-11eb-863b-91550f8b7076.png"></p>
 
 ### Firmware Versions (builds)
 > `bld` – (Page 3)
@@ -50,14 +50,14 @@ HOLD **INFO**, PRESS **UNITS** 3 times to show the Firmware Versions (Build Numb
 * `F3` – Firmware Version of the Main Control Board
 * `MOD` – Model Number
 
-<p align="center"><img width="380px" alt="LCD_MENU_BUILD" src="https://user-images.githubusercontent.com/2783806/119416230-72218f00-bcb0-11eb-8621-f5dd705dae59.png"></p>
+<p align="center"><img width="700px" alt="LCD_MENU_BUILD" src="https://user-images.githubusercontent.com/2783806/119416230-72218f00-bcb0-11eb-8621-f5dd705dae59.png"></p>
 
 ## Show Number of Battery Cycles
 
 The Yeti keeps track of the number of battery cycles it has been through in its lifetime. One battery cycle is essentially a full discharge to full charge.
 **Hold** the **LIGHT** and the **INFO** button together for about 4 seconds. The number of Battery Cycles will be shown in the INPUT number segment.
 
-<p align="center"><img width="648" alt="LCD_SHOW_BATT_CYCLES" src="https://user-images.githubusercontent.com/2783806/119417720-b6faf500-bcb3-11eb-95b0-dc93ce00bd51.png"></p>
+<p align="center"><img width="700px" alt="LCD_SHOW_BATT_CYCLES" src="https://user-images.githubusercontent.com/2783806/119417720-b6faf500-bcb3-11eb-95b0-dc93ce00bd51.png"></p>
 
 ## Charging Profile Toggle
 
@@ -65,7 +65,7 @@ The Yeti keeps track of the number of battery cycles it has been through in its 
 
 To toggle between Charging Profiles, **Hold** the **UNITS** button and press the **12V** button. The LCD will display an abbreviated name for the selected Charging Profile and will show the charge points in the number segments on the LCD as illustrated here:
 
-<p align="center"><img width="380px" alt="LCD_PRE_DEFINED_CHARGE_PROFILES" src="https://user-images.githubusercontent.com/2783806/119413936-d42bc580-bcab-11eb-90bf-d0029431aad2.png"></p>
+<p align="center"><img width="700px" alt="LCD_PRE_DEFINED_CHARGE_PROFILES" src="https://user-images.githubusercontent.com/2783806/119413936-d42bc580-bcab-11eb-90bf-d0029431aad2.png"></p>
 
 ### Toggling to Custom Profile
 
@@ -80,8 +80,8 @@ As soon as the user takes the Yeti out of the box and pairs with the Yeti with Y
 
 Some customers may wish to never pair their Yeti with the App and also wish that the Wifi will stay off indefinitely. For this use case, the user may hold the Wifi button and press the reset button, "On" will be displayed on the LCD like so:
 
-<p align="center"><img width="380px" alt="LCD_AUTOUPDATE_OFF" src="https://user-images.githubusercontent.com/2783806/119411808-397db780-bca8-11eb-88e5-eef588358335.png"></p>
-<p align="center"><img width="380px" alt="LCD_AUTOUPDATE_ON" src="https://user-images.githubusercontent.com/2783806/119411811-3a164e00-bca8-11eb-9e17-ce6a40f511b8.png"></p>
+<p align="center"><img width="700px" alt="LCD_AUTOUPDATE_OFF" src="https://user-images.githubusercontent.com/2783806/119411808-397db780-bca8-11eb-88e5-eef588358335.png"></p>
+<p align="center"><img width="700px" alt="LCD_AUTOUPDATE_ON" src="https://user-images.githubusercontent.com/2783806/119411811-3a164e00-bca8-11eb-9e17-ce6a40f511b8.png"></p>
 
 ## Reset Watt Hours Counter
 
