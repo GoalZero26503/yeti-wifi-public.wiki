@@ -91,7 +91,7 @@ When the battery is drained via the output ports, the energy out is measured and
 
 When the user presses the **UNITS** button. The OUTPUT segment on the LCD changes to display different parameters
 
-<p align="center"><img width="380px" alt="LCD_UNITS_TOGGLE" src="https://user-images.githubusercontent.com/2783806/119413279-8bbfd800-bcaa-11eb-8edb-b6112c513741.png"></p>
+<p align="center"><img width="550px" alt="LCD_UNITS_TOGGLE" src="https://user-images.githubusercontent.com/2783806/119413279-8bbfd800-bcaa-11eb-8edb-b6112c513741.png"></p>
 
 ## Entering Sleep Mode
 
