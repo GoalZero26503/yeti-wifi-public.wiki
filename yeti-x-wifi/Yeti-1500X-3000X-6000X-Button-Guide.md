@@ -17,14 +17,14 @@
 
 To toggle through the info menus, the user can HOLD down the INFO button, and SHORT PRESS the UNITS button. Each SHORT PRESS of the INFO button will toggle to the next page in the menu. The abbreviated name of the current menu page will be displayed when toggled in the bottom left section of the LCD display.
 
-<p align="center"><img width="600px" alt="LCD_MENU_SELECT" src="https://user-images.githubusercontent.com/2783806/119418047-60da8180-bcb4-11eb-8914-f9cbc415cc54.png"></p>
+<p align="center"><img width="450px" alt="LCD_MENU_SELECT" src="https://user-images.githubusercontent.com/2783806/119418047-60da8180-bcb4-11eb-8914-f9cbc415cc54.png"></p>
 
 ### Temperatures
 > `tPS` – (Page 1)
 
 HOLD **INFO**, PRESS **UNITS** 1 time to show internal temperature readings in degrees Celsius.
 
-<p align="center"><img width="600px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119530140-f707b980-bd3f-11eb-936e-d2609d295389.png"></p>
+<p align="center"><img width="450px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119530140-f707b980-bd3f-11eb-936e-d2609d295389.png"></p>
 
 * `t1` – temperature of the internal battery cells
 * `t2` – temperature of the battery input/output FET
@@ -44,11 +44,11 @@ The above example shows:
 
 HOLD **INFO**, PRESS **UNITS** 2 times to show the battery State of Health rating.
 
-<p align="center"><img width="600px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119532810-772f1e80-bd42-11eb-9e2e-4970a8387f2f.png"></p>
+<p align="center"><img width="450px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119532810-772f1e80-bd42-11eb-9e2e-4970a8387f2f.png"></p>
 
 The battery's State of Health is the usable battery range where 100% is a battery that is able to use the full capacity of all cells as they were designed in manufacturing. Batteries will degrade as the battery is cycled over its life. Using the Yeti's Charging Profiles feature can help slow the degrading and improve the lifespan of the battery.
 
-<p align="center"><img width="600px" alt="LCD_MENU_STATE_OF_HEALTH" src="https://user-images.githubusercontent.com/2783806/119415910-c710d580-bcaf-11eb-863b-91550f8b7076.png"></p>
+<p align="center"><img width="450px" alt="LCD_MENU_STATE_OF_HEALTH" src="https://user-images.githubusercontent.com/2783806/119415910-c710d580-bcaf-11eb-863b-91550f8b7076.png"></p>
 
 > Example
 
@@ -67,7 +67,7 @@ HOLD **INFO**, PRESS **UNITS** 3 times to show the Firmware Versions (Build Numb
 * `F3` – Firmware Version of the Main Control Board
 * `MOD` – Model Number
 
-<p align="center"><img width="70450px0px" alt="LCD_MENU_BUILD" src="https://user-images.githubusercontent.com/2783806/119533843-82367e80-bd43-11eb-90dc-c7d1c3e00c1a.png"></p>
+<p align="center"><img width="450px" alt="LCD_MENU_BUILD" src="https://user-images.githubusercontent.com/2783806/119533843-82367e80-bd43-11eb-90dc-c7d1c3e00c1a.png"></p>
 
 > Example
 
@@ -86,7 +86,7 @@ To show the firmware version of the connected Accessory (i.e. Yeti External MPPT
 The Yeti keeps track of the number of battery cycles it has been through in its lifetime. One battery cycle is essentially a full discharge to full charge.
 HOLD the **LIGHT** and the **INFO** button together for about 4 seconds. The number of Battery Cycles will be shown in the INPUT number segment.
 
-<p align="center"><img width="600px" alt="LCD_SHOW_BATT_CYCLES" src="https://user-images.githubusercontent.com/2783806/119417720-b6faf500-bcb3-11eb-95b0-dc93ce00bd51.png"></p>
+<p align="center"><img width="450px" alt="LCD_SHOW_BATT_CYCLES" src="https://user-images.githubusercontent.com/2783806/119417720-b6faf500-bcb3-11eb-95b0-dc93ce00bd51.png"></p>
 
 ## Charging Profile Toggle
 
@@ -167,7 +167,7 @@ If anything seems to be behaving in an unexpected way, sometimes a Soft Reset is
 
 To Reset the Yeti, HOLD the **RESET** button.
 
-<p align="center"><img width="600px" alt="BUTTON_SOFT_RESET" src="https://user-images.githubusercontent.com/34353392/119559013-5aedaa80-bd5f-11eb-98a6-1b25aad558a0.png"></p>
+<p align="center"><img width="450px" alt="BUTTON_SOFT_RESET" src="https://user-images.githubusercontent.com/34353392/119559013-5aedaa80-bd5f-11eb-98a6-1b25aad558a0.png"></p>
 
 ## Factory Reset
 
@@ -180,8 +180,8 @@ While the Yeti is in use, it stores various bits of data long-term in internal m
 
 To perform a Factory Reset, the user can HOLD the **UNITS** and **INFO** buttons together for about 5 seconds.
 
-<p align="center"><img width="600px" alt="BUTTON_SOFT_RESET" src="https://user-images.githubusercontent.com/34353392/119559013-5aedaa80-bd5f-11eb-98a6-1b25aad558a0.png"></p>
+<p align="center"><img width="450px" alt="BUTTON_SOFT_RESET" src="https://user-images.githubusercontent.com/34353392/119559013-5aedaa80-bd5f-11eb-98a6-1b25aad558a0.png"></p>
 
 The Yeti will beep and show the "Updating" Screen until the Factory Reset is complete:
 
-<p align="center"><img width="600px" alt="LCD_UPD_ANIMATION_TRANSPARENT" src="https://user-images.githubusercontent.com/34353392/119569799-7a3f0480-bd6c-11eb-9925-92cbe2e6d366.gif"></p>
+<p align="center"><img width="450px" alt="LCD_UPD_ANIMATION_TRANSPARENT" src="https://user-images.githubusercontent.com/34353392/119569799-7a3f0480-bd6c-11eb-9925-92cbe2e6d366.gif"></p>
