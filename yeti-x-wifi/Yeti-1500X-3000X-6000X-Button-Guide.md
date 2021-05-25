@@ -24,25 +24,42 @@ To toggle through the info menus, the user can HOLD down the INFO button, and SH
 
 HOLD **INFO**, PRESS **UNITS** 1 time to show internal temperature readings in degrees Celsius.
 
+<p align="center"><img width="700px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119530140-f707b980-bd3f-11eb-936e-d2609d295389.png"></p>
+
 * `t1` – temperature of the internal battery cells
-* `t2` – temperature of the battery input/output
+* `t2` – temperature of the battery input/output FET
 * `t3` – temperature of the AC inverter
 
 <p align="center"><img width="700px" alt="LCD_MENU_TEMP" src="https://user-images.githubusercontent.com/2783806/119415225-659c3700-bcae-11eb-9bb1-34d93316acee.png"></p>
+
+> Example
+
+The above example shows:
+* 22°C for the internal battery cells
+* 22°C for the battery input/output FET
+* 25°C for the AC Inverter
 
 ### State of Health
 > `SoH` – (Page 2)
 
 HOLD **INFO**, PRESS **UNITS** 2 times to show the battery State of Health rating.
 
+<p align="center"><img width="700px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119532810-772f1e80-bd42-11eb-9e2e-4970a8387f2f.png"></p>
+
 The battery's State of Health is the usable battery range where 100% is a battery that is able to use the full capacity of all cells as they were designed in manufacturing. Batteries will degrade as the battery is cycled over its life. Using the Yeti's Charging Profiles feature can help slow the degrading and improve the lifespan of the battery.
 
 <p align="center"><img width="700px" alt="LCD_MENU_STATE_OF_HEALTH" src="https://user-images.githubusercontent.com/2783806/119415910-c710d580-bcaf-11eb-863b-91550f8b7076.png"></p>
 
+> Example
+
+The above example shows a battery with a 95% State of Health.
+
 ### Firmware Versions (builds)
 > `bld` – (Page 3)
 
-HOLD **INFO**, PRESS **UNITS** 3 times to show the Firmware Versions (Build Number) of various internal components.
+HOLD **INFO**, PRESS **UNITS** 3 times to show the Firmware Versions (Build Number) of various internal components. Generally, the versions should be the same across the components per update, but this is subject to change.
+
+<p align="center"><img width="700px" alt="LCD_MENU_SELECT_BUILD" src="https://user-images.githubusercontent.com/2783806/119533242-e3118700-bd42-11eb-9795-92809f454177.png"></p>
 
 * `F1` – Firmware Version of the Charge Controller
 * `F2` – Firmware Version of the Wifi Module (or the Connected Accessory)
@@ -50,7 +67,19 @@ HOLD **INFO**, PRESS **UNITS** 3 times to show the Firmware Versions (Build Numb
 * `F3` – Firmware Version of the Main Control Board
 * `MOD` – Model Number
 
-<p align="center"><img width="700px" alt="LCD_MENU_BUILD" src="https://user-images.githubusercontent.com/2783806/119416230-72218f00-bcb0-11eb-8621-f5dd705dae59.png"></p>
+<p align="center"><img width="700px" alt="LCD_MENU_BUILD" src="https://user-images.githubusercontent.com/2783806/119533843-82367e80-bd43-11eb-90dc-c7d1c3e00c1a.png"></p>
+
+> Example
+
+The above example shows:
+* Charge Controller: v1.5.4
+* Main Control Board: v1.5.5
+* Wifi: v1.5.6
+* Model Number: 5
+
+To show the firmware version of the connected Accessory (i.e. Yeti External MPPT Module, or Yeti Link Module), you must first be showing Watt-Hours in the Units segment. More info on the [Display Firmware Versions page](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Display-Firmware-Versions).
+
+---
 
 ## Show Number of Battery Cycles
 
@@ -63,7 +92,11 @@ The Yeti keeps track of the number of battery cycles it has been through in its 
 
 > [Find out more about the Charging Profiles Feature](Charging-Profiles)
 
-To toggle between Charging Profiles, **Hold** the **UNITS** button and press the **12V** button. The LCD will display an abbreviated name for the selected Charging Profile and will show the charge points in the number segments on the LCD as illustrated here:
+To toggle between Charging Profiles, **Hold** the **UNITS** button and press the **12V** button.
+
+<p align="center"><img width="1050" alt="LCD_TOGGLE_CHARGING_PROFILE" src="https://user-images.githubusercontent.com/2783806/119536220-11dd2c80-bd46-11eb-877f-e1d10388c8a9.png"></p>
+
+The LCD will display an abbreviated name for the selected Charging Profile and will show the charge points in the number segments on the LCD as illustrated here:
 
 <p align="center"><img width="700px" alt="LCD_PRE_DEFINED_CHARGE_PROFILES" src="https://user-images.githubusercontent.com/2783806/119413936-d42bc580-bcab-11eb-90bf-d0029431aad2.png"></p>
 
@@ -71,6 +104,7 @@ To toggle between Charging Profiles, **Hold** the **UNITS** button and press the
 
 If the user has not yet defined a Custom Charging Profile via the app, they will only be able to toggle between Performance, Battery Saver, and Balanced. If the user has setup a Custom Charging Profile via the app, they will be able to toggle between Performance, Battery Saver, Balanced, and Custom.
 
+> [Find out more about the Charging Profiles Feature](Charging-Profiles)
 
 ## Turning off Wifi Wake
 
