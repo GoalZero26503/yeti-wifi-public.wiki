@@ -182,7 +182,7 @@ While the Yeti is in use, it stores various bits of data long-term in internal m
 
 To perform a Factory Reset, the user can HOLD the **UNITS** and **INFO** buttons together for about 5 seconds.
 
-<p align="center"><img width="450px" alt="BUTTON_SOFT_RESET" src="https://user-images.githubusercontent.com/34353392/119559013-5aedaa80-bd5f-11eb-98a6-1b25aad558a0.png"></p>
+<p align="center"><img width="450px" alt="BUTTON_SOFT_RESET" src="https://user-images.githubusercontent.com/34353392/119570435-59c37a00-bd6d-11eb-9df0-8f223a9d41c9.png"></p>
 
 The Yeti will beep and show the "Updating" Screen until the Factory Reset is complete:
 
