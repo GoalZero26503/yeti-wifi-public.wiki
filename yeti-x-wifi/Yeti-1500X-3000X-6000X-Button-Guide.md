@@ -3,7 +3,7 @@
 - [Info Menus](#info-menus)
   * [Temperatures](#temperatures)
   * [State of Health](#state-of-health)
-  * [Firmware Versions (builds)](#firmware-versions--builds-)
+  * [Firmware Versions (builds)](#firmware-versions-builds)
 - [Charging Profile Toggle](#charging-profile-toggle)
   * [Toggling to Custom Profile](#toggling-to-custom-profile)
 - [Turning off Wifi Wake](#turning-off-wifi-wake)
