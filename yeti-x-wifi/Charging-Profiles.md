@@ -17,7 +17,7 @@
 
 ## About the feature
 
-Charging Profiles give users the flexibility and choice of how their Yeti will charge and discharge,  giving options for full Performance, Battery Saving, or full customization. Users can set their charging profile from the App or even directly from the Yeti.
+Charging Profiles give users the flexibility and choice of how their Yeti will charge and discharge,  giving options to target Performance, Battery Saving, or personalization. Users can change their Charging Profile from the App or even directly from the Yeti.
 
 ## Support
 
@@ -47,12 +47,16 @@ The Yeti will stop charging when the Maximum Charge Point is reached. This again
 
 ### Performance Mode
 
+<p align="center"><img width="573" alt="LCD_CHARGE_PROFILE_PERF" src="https://user-images.githubusercontent.com/34353392/119571224-5381cd80-bd6e-11eb-8b01-13b6d14a9a13.png"></p>
+
 * Values
   * 0% Minimum Discharge Point
   * 95% Recharge Point
   * 100% Maximum Charge Point
 
 ### Battery Saver Mode
+
+<p align="center"><img width="573" alt="LCD_CHARGE_PROFILE_BATT" src="https://user-images.githubusercontent.com/34353392/119571222-52e93700-bd6e-11eb-82dd-6e9778324cb7.png"></p>
 
 * Values
   * 15% Minimum Discharge Point
@@ -61,12 +65,16 @@ The Yeti will stop charging when the Maximum Charge Point is reached. This again
 
 ### Balanced Mode
 
+<p align="center"><img width="573" alt="LCD_CHARGE_PROFILE_BLNC" src="https://user-images.githubusercontent.com/34353392/119571221-5250a080-bd6e-11eb-82f9-0b51a9efc5f7.png"></p>
+
 * Values
   * 2% Minimum Discharge Point
   * 90% Recharge Point
   * 95% Maximum Charge Point
 
 ### Custom Mode
+
+<p align="center"><img width="573" alt="LCD_CHARGE_PROFILE_CUST" src="https://user-images.githubusercontent.com/34353392/119571563-ba9f8200-bd6e-11eb-950e-ebe6137a18a1.png"></p>
 
 The Custom Charge Profile is set by the user in the Yeti App. The values will default to match those in Performance Mode. There are some restrictions to the values that can be used.
 
