@@ -44,7 +44,7 @@ The above example shows:
 
 HOLD **INFO**, PRESS **UNITS** 2 times to show the battery State of Health rating.
 
-<p align="center"><img width="700px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119532810-772f1e80-bd42-11eb-9e2e-4970a8387f2f.png"></p>
+<p align="center"><img width="600px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119532810-772f1e80-bd42-11eb-9e2e-4970a8387f2f.png"></p>
 
 The battery's State of Health is the usable battery range where 100% is a battery that is able to use the full capacity of all cells as they were designed in manufacturing. Batteries will degrade as the battery is cycled over its life. Using the Yeti's Charging Profiles feature can help slow the degrading and improve the lifespan of the battery.
 
