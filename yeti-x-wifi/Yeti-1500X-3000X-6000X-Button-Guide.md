@@ -119,9 +119,11 @@ HOLD the **Wireless** button and PRESS the **RESET** button:
 <p align="center"><img width="450px" alt="BUTTON_TOGGLE_AUTO_UPDATES" src="https://user-images.githubusercontent.com/34353392/119556835-b4080f00-bd5c-11eb-88dd-ca13f577345f.png"></p>
 
 * "Off" will be displayed on the LCD when disabled
-* "On" will be displayed on the LCD when enabled
 
 <p align="center"><img width="450px" alt="LCD_AUTOUPDATE_OFF" src="https://user-images.githubusercontent.com/2783806/119411808-397db780-bca8-11eb-88e5-eef588358335.png"></p>
+
+* "On" will be displayed on the LCD when enabled
+
 <p align="center"><img width="450px" alt="LCD_AUTOUPDATE_ON" src="https://user-images.githubusercontent.com/2783806/119411811-3a164e00-bca8-11eb-9e17-ce6a40f511b8.png"></p>
 
 ## Reset Watt Hours Counter
