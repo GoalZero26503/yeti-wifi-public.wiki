@@ -84,7 +84,7 @@ To show the firmware version of the connected Accessory (i.e. Yeti External MPPT
 ## Show Number of Battery Cycles
 
 The Yeti keeps track of the number of battery cycles it has been through in its lifetime. One battery cycle is essentially a full discharge to full charge.
-**Hold** the **LIGHT** and the **INFO** button together for about 4 seconds. The number of Battery Cycles will be shown in the INPUT number segment.
+HOLD the **LIGHT** and the **INFO** button together for about 4 seconds. The number of Battery Cycles will be shown in the INPUT number segment.
 
 <p align="center"><img width="700px" alt="LCD_SHOW_BATT_CYCLES" src="https://user-images.githubusercontent.com/2783806/119417720-b6faf500-bcb3-11eb-95b0-dc93ce00bd51.png"></p>
 
@@ -92,7 +92,7 @@ The Yeti keeps track of the number of battery cycles it has been through in its 
 
 > [Find out more about the Charging Profiles Feature](Charging-Profiles)
 
-To toggle between Charging Profiles, **Hold** the **UNITS** button and press the **12V** button.
+To toggle between Charging Profiles, HOLD the **UNITS** button and PRESS the **12V** button.
 
 <p align="center"><img width="1050" alt="LCD_TOGGLE_CHARGING_PROFILE" src="https://user-images.githubusercontent.com/2783806/119536220-11dd2c80-bd46-11eb-877f-e1d10388c8a9.png"></p>
 
@@ -110,9 +110,16 @@ If the user has not yet defined a Custom Charging Profile via the app, they will
 
 When the Yeti ships from our warehouse, the Wifi will wake up every 24 hours to check for automated Factory Firmware Updates. The Wifi wakes, performs a Wifi scan searching for a dedicated network SSID. If the network is not found, it will go back to sleep within about 30 seconds.
 
-As soon as the user takes the Yeti out of the box and pairs with the Yeti with Yeti App in Anywhere Connect mode, the Auto Update Wake feature will be disabled. So now, if the Wifi is turned off, the Wifi will no longer wake every 24 hours.
+As soon as the user takes the Yeti out of the box and pairs with the Yeti with Yeti App in Anywhere Connect mode, the Auto Update Wake feature will be disabled and cannot be re-enabled until the unit is factory reset. So now, if the Wifi is turned off, the Wifi will no longer wake every 24 hours.
 
-Some customers may wish to never pair their Yeti with the App and also wish that the Wifi will stay off indefinitely. For this use case, the user may hold the Wifi button and press the reset button, "On" will be displayed on the LCD like so:
+Some customers may wish to never pair their Yeti with the App and also wish that the Wifi will stay off indefinitely. For this use case, the user may do the following to disable Wifi Auto Update Wake.
+
+HOLD the **Wireless** button and PRESS the **RESET** button:
+
+<p align="center"><img width="700px" alt="BUTTON_TOGGLE_AUTO_UPDATES" src="https://user-images.githubusercontent.com/34353392/119556835-b4080f00-bd5c-11eb-88dd-ca13f577345f.png"></p>
+
+* "Off" will be displayed on the LCD when disabled
+* "On" will be displayed on the LCD when enabled
 
 <p align="center"><img width="700px" alt="LCD_AUTOUPDATE_OFF" src="https://user-images.githubusercontent.com/2783806/119411808-397db780-bca8-11eb-88e5-eef588358335.png"></p>
 <p align="center"><img width="700px" alt="LCD_AUTOUPDATE_ON" src="https://user-images.githubusercontent.com/2783806/119411811-3a164e00-bca8-11eb-9e17-ce6a40f511b8.png"></p>
