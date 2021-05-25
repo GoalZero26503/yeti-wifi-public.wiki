@@ -4,6 +4,7 @@
   * [Temperatures](#temperatures)
   * [State of Health](#state-of-health)
   * [Firmware Versions (builds)](#firmware-versions-builds)
+- [Show Number of Battery Cycles](#show-number-of-battery-cycles)
 - [Charging Profile Toggle](#charging-profile-toggle)
   * [Toggling to Custom Profile](#toggling-to-custom-profile)
 - [Turning off Wifi Wake](#turning-off-wifi-wake)
@@ -11,6 +12,8 @@
 - [Toggling Units](#toggling-units)
 - [Entering Sleep Mode](#entering-sleep-mode)
 - [Charging via the USB-PD Input/Output Port](#charging-via-the-usb-pd-inputoutput-port)
+- [Reset](#reset)
+- [Factory Reset](#factory-reset)
 
 ---
 ## Info Menus
