@@ -70,7 +70,7 @@ The Yeti Wireless Module is:
 
 <p align="center"><img width="500px" alt="LCD_WIFI_PAIRING" src="https://user-images.githubusercontent.com/34353392/119583356-a87c0e80-bd83-11eb-8ab0-914cc52f223a.gif"></p>
 
-The Yeti Wireless Module is:
+While in **PAIRING** mode, the Yeti Wireless Module is:
 * Powered on
 * Broadcasting its Local SSID _(similar to `YetiABCDE12345`)_
 * Broadcasting Bluetooth for Pairing as a Yeti Device
@@ -80,7 +80,7 @@ The Yeti Wireless Module is:
 
 <p align="center"><img width="500px" alt="LCD_WIFI_CONNECTING" src="https://user-images.githubusercontent.com/34353392/119583799-98186380-bd84-11eb-854d-80cb60f8960a.gif"></p>
 
-The Yeti Wireless Module is:
+While in **WIFI CONNECTING** mode, the Yeti Wireless Module is:
 * Powered on
 * Searching for or attempting to connect to a known or provided Network SSID/password.
 * _Not connected to the Internet_
@@ -90,7 +90,7 @@ The Yeti Wireless Module is:
 
 <p align="center"><img width="500px" alt="LCD_WIFI_CONNECTED" src="https://user-images.githubusercontent.com/34353392/119584163-53d99300-bd85-11eb-873b-0bf3794a7228.gif"></p>
 
-The Yeti Wireless Module is:
+While in **WIFI CONNECTED** mode, the Yeti Wireless Module is:
 * Powered on
 * Connected to a known or provided network
 * Attempting to connect to the Yeti App Cloud
@@ -101,7 +101,7 @@ The Yeti Wireless Module is:
 
 <p align="center"><img width="500px" alt="LCD_CLOUD_CONNECTED" src="https://user-images.githubusercontent.com/34353392/119584226-7a97c980-bd85-11eb-8ce6-b26b26650071.png"></p>
 
-The Yeti Wireless Module is:
+While in **CLOUD CONNECTED** mode, the Yeti Wireless Module is:
 * Powered on
 * Connected to a known or provided network
 * Connected to the Yeti App Cloud
@@ -113,7 +113,7 @@ The Yeti Wireless Module is:
 
 <p align="center"><img width="500px" alt="LCD_DIRECT_CONNECTED" src="https://user-images.githubusercontent.com/34353392/119584771-8c2da100-bd86-11eb-9be8-9f3c4961691e.gif"></p>
 
-The Yeti Wireless Module is:
+While in **DIRECT CONNECTED** mode, the Yeti Wireless Module is:
 * Powered on
 * Broadcasting its Local SSID _(similar to `YetiABCDE12345`)_
 * Bluetooth is disabled
@@ -123,7 +123,7 @@ The Yeti Wireless Module is:
 
 <p align="center"><img width="500px" alt="LCD_PREPARING_UPDATE" src="https://user-images.githubusercontent.com/34353392/119585439-f09d3000-bd87-11eb-8326-89130e0387a6.gif"></p>
 
-The Yeti Wireless Module is:
+While in **PREPARING UPDATE** mode, the Yeti Wireless Module is:
 * Powered on
 * Checking connections to file downloads
 
@@ -131,7 +131,7 @@ The Yeti Wireless Module is:
 
 <p align="center"><img width="500px" alt="LCD_UPD_ANIMATION_TRANSPARENT" src="https://user-images.githubusercontent.com/34353392/119569799-7a3f0480-bd6c-11eb-9925-92cbe2e6d366.gif"></p>
 
-The Yeti Wireless Module is:
+While in **UPDATING** mode, the Yeti Wireless Module is:
 * Powered on
 * Downloading files from the Yeti App Cloud
 * Installing firmware updates to Internal Components
