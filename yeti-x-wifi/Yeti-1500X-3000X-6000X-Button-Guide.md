@@ -117,7 +117,7 @@ As soon as the user takes the Yeti out of the box and pairs with the Yeti with Y
 
 Some customers may wish to never pair their Yeti with the App and also wish that the Wifi will stay off indefinitely. For this use case, the user may do the following to disable Wifi Auto Update Wake.
 
-HOLD the **Wireless** button and PRESS the **RESET** button:
+HOLD the **WIRELESS** button and PRESS the **RESET** button:
 
 <p align="center"><img width="450px" alt="BUTTON_TOGGLE_AUTO_UPDATES" src="https://user-images.githubusercontent.com/34353392/119556835-b4080f00-bd5c-11eb-88dd-ca13f577345f.png"></p>
 
