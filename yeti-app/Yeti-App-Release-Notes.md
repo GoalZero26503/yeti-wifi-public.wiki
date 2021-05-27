@@ -16,7 +16,12 @@
 - Improved English text and language throughout
 - Introducing **Energy Usage History** for Yeti Firmware v1.5.0+
 - Fix screen layouts for smaller phones and phones using text scaling
-- Adds Links in helpful places to the Yeti Help Guide
+- Adds Yeti Help Guide links throughout
+- Adds Yeti Network Name + IP Address to Device Info Screen when Anywhere Connected
+- Improvements to Wifi Select screen
+- Adds links to Firmware and App Release Notes
+
+<p align='center'><img width='340px' style="margin-right: 10px"src='https://user-images.githubusercontent.com/34353392/119909854-215da080-bf13-11eb-9ad8-8429249e9a46.jpeg'><img width='340px' src='https://user-images.githubusercontent.com/34353392/119909858-23276400-bf13-11eb-9165-6fbd85eaa61f.jpeg'></p>
 
 ## Yeti App v3.0.1
 > Released Sep 26, 2020
