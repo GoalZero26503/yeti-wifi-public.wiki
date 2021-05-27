@@ -99,7 +99,7 @@ HOLD the **LIGHT** and the **INFO** button together for about 4 seconds. The num
 
 To toggle between Charging Profiles, HOLD the **UNITS** button and PRESS the **12V** button.
 
-<p align="center"><img width="750px" alt="LCD_TOGGLE_CHARGING_PROFILE" src="https://user-images.githubusercontent.com/2783806/119536220-11dd2c80-bd46-11eb-877f-e1d10388c8a9.png"></p>
+<p align="center"><img width="750px" alt="LCD_TOGGLE_CHARGING_PROFILE" src="https://user-images.githubusercontent.com/34353392/119908933-f1150280-bf10-11eb-9db6-c8f0f759f26d.png"></p>
 
 The LCD will display an abbreviated name for the selected Charging Profile and will show the charge points in the number segments on the LCD as illustrated here:
 
