@@ -14,7 +14,7 @@ The Yeti 1500X, 3000X, 6000X come equipped with a wireless module that augments 
     + [PAIRING](#pairing)
     + [WIFI CONNECTING](#wifi-connecting)
     + [WIFI CONNECTED / CLOUD CONNECTING](#wifi-connected---cloud-connecting)
-    + [CLOUD CONNECTED](#cloud-connected)
+    + [ANYWHERE CONNECTED](#cloud-connected)
     + [DIRECT CONNECTED](#direct-connected)
     + [PREPARING UPDATE](#preparing-update)
     + [UPDATING](#updating)
@@ -122,11 +122,11 @@ While in **WIFI CONNECTED** mode, the Yeti Wireless Module is:
 * _Not connected to the Internet_
 * Will disconnect and try other known networks if fails to connect to Yeti App Cloud every 90 seconds
 
-### CLOUD CONNECTED
+### ANYWHERE CONNECTED
 
 <p align="center"><img width="500px" alt="LCD_CLOUD_CONNECTED" src="https://user-images.githubusercontent.com/34353392/119584226-7a97c980-bd85-11eb-8ce6-b26b26650071.png"></p>
 
-While in **CLOUD CONNECTED** mode, the Yeti Wireless Module is:
+While in **ANYWHERE CONNECTED** mode, the Yeti Wireless Module is:
 * Powered on
 * Connected to a known or provided network
 * Connected to the Yeti App Cloud

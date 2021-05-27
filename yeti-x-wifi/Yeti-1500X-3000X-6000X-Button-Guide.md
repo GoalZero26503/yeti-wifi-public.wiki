@@ -166,11 +166,27 @@ To Charge the Yeti via the USB-PD Input/Output Port:
     1. Pressing the USB button when the Yeti is discharged all the way, will enable USB-PD input charging only and won't allow output.
       * The USB LED will blink if it is in PD INPUT mode only.
 
+## Toggle Wifi Enable
+
+Toggling the Wifi enable, means to from **OFF** to **ON** or **ON** to **OFF**. If the Wifi is **OFF**, a short PRESS of the **WIRELESS** button will turn it on. The **WIRELESS** module will go back to the mode it was in before it turned off.
+
+To Toggle the Wifi Enable, PRESS the **WIRELESS** button.
+
+<p align='center'><img width='450px' src='https://user-images.githubusercontent.com/34353392/119585651-55588a80-bd88-11eb-9dab-36e517c29bed.png'></p>
+
+## Toggle Wifi Mode
+
+If the Yeti has been paired to a nearby network before and is currently in **PAIRING** mode, the user can get the Yeti back on to the nearby known network by switching from **PAIRING** mode to **CONNECTING** mode. This removes the need to reconnect using the app.
+
+To Toggle the Wifi Mode, HOLD the **WIRELESS** button for about 4 seconds.
+
+<p align='center'><img width='450px' src='https://user-images.githubusercontent.com/34353392/119585447-f4c94d80-bd87-11eb-8c04-88bb6658365e.png'></p>
+
 ## Reset
 
 If anything seems to be behaving in an unexpected way, sometimes a Soft Reset is all that is needed to recover back to normal behavior.
 
-To Reset the Yeti, HOLD the **RESET** button.
+To Reset the Yeti, HOLD the **RESET** button for about 4 seconds.
 
 <p align="center"><img width="450px" alt="BUTTON_SOFT_RESET" src="https://user-images.githubusercontent.com/34353392/119559013-5aedaa80-bd5f-11eb-98a6-1b25aad558a0.png"></p>
 
