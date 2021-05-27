@@ -5,7 +5,7 @@
 1. In the Yeti App, [Enter the **YETI PAIRING WIZARD**](#enter-the-yeti-pairing-wizard)
     * Tap **ADD NEW YETI** from the **WELCOME SCREEN** or from the **DEVICES HUB SCREEN**
 1. Select Your Connection Preference
-    - _[Find out more about the Connection Types](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#app-connection-types)_
+    > _[Find out more about the Connection Types](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#app-connection-types)_
     + [Pairing Direct Connect](#pairing-direct-connect)
     + [Pairing Anywhere Connect](#pairing-anywhere-connect)
         * [Anywhere Connect with Bluetooth](#anywhere-connect-with-bluetooth)
