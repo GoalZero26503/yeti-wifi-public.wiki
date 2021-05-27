@@ -12,6 +12,8 @@
 - [Toggling Units](#toggling-units)
 - [Entering Sleep Mode](#entering-sleep-mode)
 - [Charging via the USB-PD Input/Output Port](#charging-via-the-usb-pd-inputoutput-port)
+- [Toggle Wifi Enable](#toggle-wifi-enable)
+- [Toggle Wifi Mode](#toggle-wifi-mode)
 - [Reset](#reset)
 - [Factory Reset](#factory-reset)
 
@@ -168,7 +170,7 @@ To Charge the Yeti via the USB-PD Input/Output Port:
 
 ## Toggle Wifi Enable
 
-Toggling the Wifi enable, means to from **OFF** to **ON** or **ON** to **OFF**. If the Wifi is **OFF**, a short PRESS of the **WIRELESS** button will turn it on. The **WIRELESS** module will go back to the mode it was in before it turned off.
+Toggling the Wifi enable, means to from **OFF** to **ON** or **ON** to **OFF**. If the Wifi is **OFF**, a short PRESS of the **WIRELESS** button will turn it on. The Wireless module will go back to the mode it was in before it turned off.
 
 To Toggle the Wifi Enable, PRESS the **WIRELESS** button.
 
