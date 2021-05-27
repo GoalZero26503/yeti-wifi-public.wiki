@@ -72,7 +72,7 @@ Tap **ADD NEW YETI**
     * ___Bluetooth is recommended___
     + Anywhere Connect with Bluetooth
         1. Tap **BLUETOOTH** on the **STEP 3 | CHOOSE PAIRING METHOD** screen
-            - _If prompted, ensure the Goal Zero Yeti App is allowed access to Bluetooth_
+            - _If prompted, ensure bluetooth is enabled and that the Goal Zero Yeti App is allowed access to Bluetooth_
             - <img width='240px' src='https://user-images.githubusercontent.com/34353392/119897042-1a2b9800-befd-11eb-9a5c-50ad207cb0c5.png'>
         1. Select the device in the list that looks like `YetiABCDE12345` that matches the Yeti ID denoted under the Yeti lid
             - <img width='240px' src='https://user-images.githubusercontent.com/34353392/119897209-4e06bd80-befd-11eb-9848-e0e3cdf60dd8.png'>
