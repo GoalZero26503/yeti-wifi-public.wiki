@@ -170,7 +170,7 @@ To Charge the Yeti via the USB-PD Input/Output Port:
 
 ## Toggle Wifi Enable
 
-Toggling the Wifi enable, means to from **OFF** to **ON** or **ON** to **OFF**. If the Wifi is **OFF**, a short PRESS of the **WIRELESS** button will turn it on. The Wireless module will go back to the mode it was in before it turned off.
+Toggling the Wifi enable, means to go from **OFF** to **ON** or from **ON** to **OFF**. If the Wifi is **OFF**, a short PRESS of the **WIRELESS** button will turn it on. The Wireless module will go back to the mode it was in before it turned off.
 
 To Toggle the Wifi Enable, PRESS the **WIRELESS** button.
 
@@ -178,7 +178,7 @@ To Toggle the Wifi Enable, PRESS the **WIRELESS** button.
 
 ## Toggle Wifi Mode
 
-If the Yeti has been paired to a nearby network before and is currently in **PAIRING** mode, the user can get the Yeti back on to the nearby known network by switching from **PAIRING** mode to **CONNECTING** mode. This removes the need to reconnect using the app.
+If the Yeti has been paired to a nearby network before and is currently in **PAIRING** mode, the user can get the Yeti back on to the nearby known network by switching from **PAIRING** mode to **CONNECTING** mode. This removes the need to reconnect using the app. The Wifi will wake and search for known networks.
 
 To Toggle the Wifi Mode, HOLD the **WIRELESS** button for about 4 seconds.
 
