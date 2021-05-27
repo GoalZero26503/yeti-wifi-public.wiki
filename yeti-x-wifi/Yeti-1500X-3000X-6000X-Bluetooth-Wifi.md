@@ -2,6 +2,31 @@
 
 The Yeti 1500X, 3000X, 6000X come equipped with a wireless module that augments the user experience and delivers Firmware Updates that bring new fixes and features.
 
+* [App Connection Types](#app-connection-types)
+    + [Direct Connect](#direct-connect)
+      - [What Direct Connect Can Do](#what-direct-connect-can-do)
+      - [What Direct Connect Can Not Do](#what-direct-connect-can-not-do)
+    + [Anywhere Connect](#anywhere-connect)
+      - [What Anywhere Connect Can Do](#what-anywhere-connect-can-do)
+      - [What Anywhere Connect Can Not Do](#what-anywhere-connect-can-not-do)
+  * [Yeti Wireless Status Types](#yeti-wireless-status-types)
+    + [OFF](#off)
+    + [PAIRING](#pairing)
+    + [WIFI CONNECTING](#wifi-connecting)
+    + [WIFI CONNECTED / CLOUD CONNECTING](#wifi-connected---cloud-connecting)
+    + [CLOUD CONNECTED](#cloud-connected)
+    + [DIRECT CONNECTED](#direct-connected)
+    + [PREPARING UPDATE](#preparing-update)
+    + [UPDATING](#updating)
+  * [Pairing](#pairing)
+    + [Get the App](#get-the-app)
+      - [iOS](#ios)
+      - [Android](#android)
+    + [Enter Pairing Mode](#enter-pairing-mode)
+      - [From Off](#from-off)
+      - [From Any Other Mode](#from-any-other-mode)
+    + [Follow App Instructions](#follow-app-instructions)
+
 
 ## App Connection Types
 
@@ -138,11 +163,23 @@ While in **UPDATING** mode, the Yeti Wireless Module is:
 * Bluetooth is disabled
 * Will not upload Energy Usage History data
 
-## How to Pair
+## Pairing
 
-To start, we need to get the Yeti into **PAIRING MODE**
+### Get the App
+
+If you don't yet have the Goal Zero Yeti App You can get it on your mobile platforms App Store.
+
+#### iOS
+
+* [Get it on the App Store](https://apps.apple.com/us/app/goal-zero-yeti/id1369567573)
+
+#### Android
+
+* [Get it on the Play Store](https://play.google.com/store/apps/details?id=com.goalzero.YetiApp)
 
 ### Enter Pairing Mode
+
+To start, we need to get the Yeti into **PAIRING MODE**
 
 To get to **PAIRING MODE** it depends on what state the Yeti Wireless Module is in now.
 
@@ -159,3 +196,7 @@ The first time turning the Wireless Module on should set it to **PAIRING MODE**.
 If the Yeti is in any mode other than **PAIRING**, HOLD the **WIRELESS** button for about 4 seconds to switch to **PAIRING** mode.
 
 <p align="center"><img width="550px" alt="BUTTON_SWITCH_WIFI_MODE" src="https://user-images.githubusercontent.com/34353392/119585447-f4c94d80-bd87-11eb-8c04-88bb6658365e.png"></p>
+
+### Follow App Instructions
+
+Find out more in [App Pairing Guide]().
