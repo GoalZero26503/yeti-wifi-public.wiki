@@ -1,25 +1,13 @@
 # Yeti App Pairing Guide
 
-- [Pairing with Your Yeti](#pairing-with-your-yeti)
-  * [Welcome Screen](#welcome-screen)
-  * [Devices Hub Screen](#devices-hub-screen)
-
 ## Pairing with Your Yeti
 
-1. Ensure Your Yeti is in **PAIRING MODE**
-    * _[How to enter PAIRING MODE](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#enter-pairing-mode)_
-    * <img width='340px' src='https://user-images.githubusercontent.com/34353392/119583356-a87c0e80-bd83-11eb-8ab0-914cc52f223a.gif'>
-2. In the Yeti App, tapping **ADD NEW YETI** from the **WELCOME SCREEN** or from the **DEVICES HUB SCREEN** will enter the **YETI PAIRING WIZARD**.
-3. Select Your Connection Preference
+1. [In the Yeti App, enter the **YETI PAIRING WIZARD**](#enter-the-yeti-pairing-wizard)
+    * Tap **ADD NEW YETI** from the **WELCOME SCREEN** or from the **DEVICES HUB SCREEN**
+1. [Select Your Connection Preference](#select-your-connection-preference)
     - _[Find out more about the Connection Types](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#app-connection-types)_
-    + Pairing Direct Connect
-        - Connect to Yeti Wifi in Mobile Wifi Settings
-        - Tap Connect
-    + Pairing Anywhere Connect
-        - Select Pairing Method
-        - Change / Keep Password
-        - Select Wifi Network
-        - Tap Connect
+    + [Pairing Direct Connect](#direct-connect)
+    + [Pairing Anywhere Connect](#anywhere-connect)
 
 ### Enter the Yeti Pairing Wizard
 
@@ -37,12 +25,14 @@ Tap **ADD NEW YETI**
 
 ### Select Your Connection Preference
 
-#### Direct Connect
+#### Pairing Direct Connect
 
 > [Read more about Direct Connect](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#direct-connect)
 
 1. Choose **DIRECT** on the **STEP 1 | SELECT CONNECTION TYPE** screen
 2. Ensure the Yeti is in **PAIRING MODE**
+    * _[How to enter PAIRING MODE](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#enter-pairing-mode)_
+    * <img width='340px' src='https://user-images.githubusercontent.com/34353392/119583356-a87c0e80-bd83-11eb-8ab0-914cc52f223a.gif'>
 3. Select **GO TO SETTINGS** to find the `YetiABCDE12345` Wifi network
 4. Connect your phone to the `YetiABCDE12345` network
     + Default password is `GOALZERO`
@@ -65,3 +55,42 @@ Tap **ADD NEW YETI**
 > Demonstration
 
 <p align='center'><img width='340px' src='https://user-images.githubusercontent.com/34353392/119887718-b354b180-bef1-11eb-86b4-f1d04ce81339.gif'></p>
+
+
+#### Pairing Anywhere Connect
+
+> [Read more about Anywhere Connect](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#anywhere-connect)
+
+1. Choose **ANYWHERE** on the **STEP 1 | SELECT CONNECTION TYPE** screen
+1. Ensure the Yeti is in **PAIRING MODE**
+    * _[How to enter PAIRING MODE](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#enter-pairing-mode)_
+    * <img width='340px' src='https://user-images.githubusercontent.com/34353392/119583356-a87c0e80-bd83-11eb-8ab0-914cc52f223a.gif'>
+1. Select your connection method preference
+    * ___Bluetooth is recommended___
+    + Anywhere Connect with Bluetooth
+        1. Tap **BLUETOOTH** on the **STEP 2 | CHOOSE PAIRING METHOD** screen
+            - _If prompted, ensure the Goal Zero Yeti App is allowed access to Bluetooth_
+            - <img width='240px' src='https://user-images.githubusercontent.com/34353392/119897042-1a2b9800-befd-11eb-9a5c-50ad207cb0c5.png'>
+        1. Select the device in the list that looks like `YetiABCDE12345` that matches the Yeti ID denoted under the Yeti lid
+            - <img width='240px' src='https://user-images.githubusercontent.com/34353392/119897209-4e06bd80-befd-11eb-9848-e0e3cdf60dd8.png'>
+        1. Select (or manually enter) the Internet-Connected Wifi Network and password that you want the Yeti to Connect to
+            * <img width='300px' src='https://user-images.githubusercontent.com/34353392/119898564-421bfb00-beff-11eb-8d12-0d3e21aa1532.gif'>
+        1. Tap **NEXT** when you're ready
+        1. Now the Yeti should go through a sequence of [Wifi Connection Statuses](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#yeti-wireless-status-types)
+            * _Meanwhile the app will send requests to the Yeti App Cloud backend to establish the cloud pairing._
+            1. The Yeti's Wifi icon will change from [**PAIRING** mode](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#pairing) to [**WIFI CONNECTING**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#wifi-connecting) mode
+                * <img width='340px' src='https://user-images.githubusercontent.com/34353392/119583799-98186380-bd84-11eb-854d-80cb60f8960a.gif'>
+            2. Once the Wifi has found and connected to the provided network, it will change to [**WIFI CONNECTED / CLOUD CONNECTING** mode](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#wifi-connected--cloud-connecting)
+                * <img width='340px' src='https://user-images.githubusercontent.com/34353392/119583799-98186380-bd84-11eb-854d-80cb60f8960a.gif'>
+            3. Once the Wifi has connected to the Yeti App Cloud, it will switch to [**CLOUD CONNECTED** mode](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#cloud-connected)
+                * <img width='340px' src='https://user-images.githubusercontent.com/34353392/119585439-f09d3000-bd87-11eb-8326-89130e0387a6.gif'>
+
+    + Anywhere Connect with Wifi
+
+##### Anywhere Connect With Bluetooth
+
+> Full Demonstration
+
+<p align='center'><img width='340px' src='https://user-images.githubusercontent.com/34353392/119896777-bd2fe200-befc-11eb-8b7b-e652cb30f3f2.gif'></p>
+
+##### Anywhere Connect With Wifi
