@@ -1,6 +1,6 @@
 # Yeti 1500X/3000X/6000X Bluetooth/Wifi
 
-The Yeti 1500X, 3000X, 6000X come equipped with a wireless module that augments the user experience and delivers Firmware Updates that bring new fixes and features.
+The Yeti 1500X, 3000X, 6000X come equipped with a wireless module which augments the user experience and delivers Firmware Updates that bring new fixes and features.
 
 * [App Connection Types](#app-connection-types)
     + [Direct Connect](#direct-connect)

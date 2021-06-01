@@ -13,7 +13,7 @@
 
 <p align="center">Hold down the INFO button and Press the UNITS button 3 times until <code>bld</code> is shown, release buttons, wait about 2 seconds and the firmware versions will be displayed</p>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/2783806/109569565-e380e580-7aa5-11eb-8a4a-ada69b1ae82c.jpg" width="350px"></p>
+<p align="center"><img width="450px" alt="LCD_MENU_SELECT_BUILD" src="https://user-images.githubusercontent.com/2783806/119533242-e3118700-bd42-11eb-9795-92809f454177.png"></p>
 
 ---
 

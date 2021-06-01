@@ -1,11 +1,29 @@
 # Goal Zero Yeti App
 
+The Goal Zero Yeti App enhances the user experience by giving users the flexibility to monitor and control their Yeti from anywhere. It also makes it possible to receive Firmware Updates which continue to bring new features and fixes.
+
 - [Get the App](#get-the-app)
+- [App Release Notes](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Release-Notes)
 - [Notices](#notices)
-  * [5/13/2021 – iOS 14 "Allow Local Network"](#5-13-2021---ios-14--allow-local-network-)
-  * [12/14/2018 – iOS 12.1.1 incompatibility](#12-14-2018---ios-1211-incompatibility)
-- [Energy Usage History Feature](Energy-History-Screen)
-- [Yeti Charging Profiles](../yeti-x-wifi/Charging-Profiles)
+  * [5/13/2021 – iOS 14 "Allow Local Network"](#5132021-ios-14-allow-local-network)
+  * [12/14/2018 – iOS 12.1.1 incompatibility](#12142018--ios-1211-incompatibility)
+- [Welcome Screen](#)
+- [Pairing Wizard](#)
+- [Device Hub Screen](#)
+    - [All Notifications Screen](#)
+- [Dashboard Screen](#)
+  - [Energy Usage History Screen](#)
+  - [Settings Screen](#)
+      - [Charging Profile Settings Screen](#)
+          - [Custom Charging Profile Screen](#)
+      - [Device Information Screen](#)
+      - [Manage Notifications Screen](#)
+      - [Display Settings Screen](#)
+      - [Firmware Updates](#)
+      - [Unpair Device](#)
+      - [Help Screen](#)
+          - [About Application](#)
+  - [Yeti Notifications Screen](#)
 
 ---
 

@@ -66,10 +66,10 @@ HOLD **INFO**, PRESS **UNITS** 3 times to show the Firmware Versions (Build Numb
 
 <p align="center"><img width="450px" alt="LCD_MENU_SELECT_BUILD" src="https://user-images.githubusercontent.com/2783806/119533242-e3118700-bd42-11eb-9795-92809f454177.png"></p>
 
-* `F1` – Firmware Version of the Charge Controller
-* `F2` – Firmware Version of the Wifi Module (or the Connected Accessory)
+* `F1` – Firmware Version of the **Charge Controller (CC)**
+* `F2` – Firmware Version of the **Wireless (Wifi) Module** (or the Connected Accessory)
   * _See the [Display Firmware Versions page](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Display-Firmware-Versions) for more._
-* `F3` – Firmware Version of the Main Control Board
+* `F3` – Firmware Version of the **Main Control Board (MCB)**
 * `MOD` – Model Number
 
 <p align="center"><img width="450px" alt="LCD_MENU_BUILD" src="https://user-images.githubusercontent.com/2783806/119533843-82367e80-bd43-11eb-90dc-c7d1c3e00c1a.png"></p>
