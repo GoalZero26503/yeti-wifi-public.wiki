@@ -11,7 +11,8 @@
   * [Balanced Mode](#balanced-mode)
   * [Custom Mode](#custom-mode)
 - [FAQ](#faq)
-  * [How do I change the Charging Profile?](#how-do-i-change-the-charging-profile-)
+  * [How do I change the Charging Profile?](#how-do-i-change-the-charging-profile)
+  * [Why can't I toggle to the Custom Profile using the buttons?](#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
 
 ---
 
