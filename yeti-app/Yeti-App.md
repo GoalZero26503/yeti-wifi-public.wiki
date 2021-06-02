@@ -7,19 +7,19 @@ The Goal Zero Yeti App enhances the user experience by giving users the flexibil
 - [Notices](#notices)
   * [5/13/2021 – iOS 14 "Allow Local Network"](#5132021-ios-14-allow-local-network)
   * [12/14/2018 – iOS 12.1.1 incompatibility](#12142018--ios-1211-incompatibility)
-- [Welcome Screen](#)
-- [Pairing Wizard](#)
-- [Device Hub Screen](#)
-    - [All Notifications Screen](#)
-- [Dashboard Screen](#)
-  - [Energy Usage History Screen](#)
-  - [Settings Screen](#)
-      - [Charging Profile Settings Screen](#)
-          - [Custom Charging Profile Screen](#)
-      - [Device Information Screen](#)
-      - [Manage Notifications Screen](#)
-      - [Display Settings Screen](#)
-      - [Firmware Updates](#)
+- [Welcome Screen](#welcome-screen)
+- [Pairing Wizard](#pairing-wizard)
+- [Device Hub](#device-hub)
+    - [All Notifications](#all-notifications)
+- [Dashboard Screen](#dashboard-screen)
+  - [Energy Usage History Screen](#energy-usage-history-screen)
+  - [Settings Screen](#settings-screen)
+      - [Charging Profile Settings Screen](#charging-profile-settings-screen)
+          - [Custom Charging Profile Screen](#custom-charging-profile-screen)
+      - [Device Information Screen](#device-information-screen)
+      - [Manage Notifications Screen](#manage-notifications-screen)
+      - [Display Settings Screen](#display-settings-screen)
+      - [Firmware Updates Screen](#firmware-updates-screen)
       - [Unpair Device](#)
       - [Help Screen](#)
           - [About Application](#)
@@ -46,3 +46,65 @@ If you are still having trouble and you're not seeing the prompt. It's possible 
 ### 12/14/2018 – iOS 12.1.1 incompatibility
 
 iOS 12.1.1 was released 12/5 and was incompatible with Yeti App 2.1. The fix was released 12/14/18 in Yeti App 2.1.1.
+
+
+## App Screens
+
+### Welcome Screen
+
+The Welcome Screen is shown the first time the app is used and the phone has never been paired with any Yetis.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120540248-b6deb180-c3a5-11eb-8b5e-afbe3c93319b.png'></p>
+
+### Pairing Wizard
+
+The Pairing Wizard is a sequence of screens used to setup a pair between the mobile device and the Yeti.
+
+#### Step 1 | Select Connection Type
+
+The first step is to select between Direct Connect or Anywhere Connect. This screen lays out what each connection type is intended for and buttons to make the selection.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120542954-f6f36380-c3a8-11eb-8690-63ad78614c41.png'></p>
+
+#### Step 2 | Enter Pairing Mode
+
+Step 2 for both Direct and Anywhere Connect explains how to get and ensure your Yeti is in Pairing Mode. There's also a notice to disable VPNs or Proxies on the mobile device.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120543150-3de15900-c3a9-11eb-83a0-4377cece226d.png'></p>
+
+#### Direct Connect | Step 3 | Connect To Yeti Wifi
+
+This screen describes to the user that they will need to leave the app to select the `YetiABCDE12345` (or similar) network that matches their Yeti in the Phone's Wifi Settings.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120545631-2192eb80-c3ac-11eb-83eb-ac6ba71b29f4.png'></p>
+
+* Getting an error?
+  * Check out all the steps and troubleshooting tips in the [Pairing Guide](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Pairing#pairing-direct-connect)
+
+#### Anywhere Connect | Step 3 | Choose Pairing Method
+
+Step 3 when setting up Anywhere Connect, is to select between using Wifi and Bluetooth. Bluetooth is generally easier to use since the user doesn't have to leave the app to get connected to the Yeti.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120543460-90bb1080-c3a9-11eb-98fc-10bcaa3bb765.png'></p>
+
+#### Anywhere Connect | Bluetooth | Step 3 | Select Device
+
+Once Bluetooth is selected, the app will show nearby Yetis that are broadcasting as a Bluetooth device is Pairing mode.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120545305-b6491980-c3ab-11eb-8150-aacfc8bc9f51.PNG'></p>
+
+#### Anywhere Connect | Bluetooth | Step 4 | Connecting
+
+When a Yeti is selected from the list the app will go to this screen while the connection is established
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120545440-e42e5e00-c3ab-11eb-8ad8-c2cedcb18353.png'></p>
+
+#### Anywhere Connect | Step 5 | Select Wifi Network
+
+Once a connection has been established between the Phone and the Yeti either via Wifi or Bluetooth, the user must supply the SSID and password for a nearby 2.4GHz Internet-Connected Wifi network.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120546417-14c2c780-c3ad-11eb-9187-c4f838d2e4b8.PNG'></p>
+
+The user should be able to find the network in the dropdown if it's broadcasting and nearby. If not, the user may enter the SSID and password manually by tapping **TAP HERE TO ENTER NETWORK MANUALLY**.
+
+If the network says "(saved)" at the end, this means the Yeti already has a password stored for this network and the user won't have to enter the password again if "Re-use saved password" is checked.
