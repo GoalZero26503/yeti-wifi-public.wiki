@@ -26,7 +26,8 @@ The Yeti 1500X, 3000X, 6000X come equipped with a wireless module which augments
       - [From Off](#from-off)
       - [From Any Other Mode](#from-any-other-mode)
     + [Follow App Instructions](#follow-app-instructions)
-
+  * [FAQ](#faq)
+    + [Why can't I select Bluetooth When using Direct Connect?](#)
 
 ## App Connection Types
 
@@ -200,3 +201,9 @@ If the Yeti is in any mode other than **PAIRING**, HOLD the **WIRELESS** button 
 ### Follow App Instructions
 
 Find out more in [App Pairing Guide]().
+
+## FAQ
+
+### Why can't I select Bluetooth When using Direct Connect?
+
+Bluetooth is currently only used while setting up Anywhere Connect to simplify the pairing process. It allows us to find a nearby Yeti from within the App making it so the user doesn't have to go to the Phone's settings to find a Yeti and enter a password. It's possible that Direct Connect via Bluetooth will be available at a future date.
