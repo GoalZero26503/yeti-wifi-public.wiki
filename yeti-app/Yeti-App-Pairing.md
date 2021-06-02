@@ -116,7 +116,7 @@ Tap **ADD NEW YETI**
             2. Wait about 10 seconds
             3. Turn the Yeti's Wifi back on with a short press of the **WIRELESS** button.
                 - <img width='340px' src='https://user-images.githubusercontent.com/34353392/119585651-55588a80-bd88-11eb-9dab-36e517c29bed.png'>
-            4. Repeat the [Steps to DIRECT CONNECT](#Direct-Connect)
+            4. Repeat the [Anywhere Connect with Wifi](#anywhere-connect-with-wifi)
 
 > Full Demonstration
 
