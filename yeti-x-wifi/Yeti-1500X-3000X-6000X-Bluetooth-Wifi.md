@@ -27,7 +27,7 @@ The Yeti 1500X, 3000X, 6000X come equipped with a wireless module which augments
       - [From Any Other Mode](#from-any-other-mode)
     + [Follow App Instructions](#follow-app-instructions)
   * [FAQ](#faq)
-    + [Why can't I select Bluetooth When using Direct Connect?](#)
+    + [Why can't I select Bluetooth When using Direct Connect?](#why-cant-i-select-bluetooth-when-using-direct-connect)
 
 ## App Connection Types
 
