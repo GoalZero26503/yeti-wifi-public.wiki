@@ -108,3 +108,28 @@ Once a connection has been established between the Phone and the Yeti either via
 The user should be able to find the network in the dropdown if it's broadcasting and nearby. If not, the user may enter the SSID and password manually by tapping **TAP HERE TO ENTER NETWORK MANUALLY**.
 
 If the network says "(saved)" at the end, this means the Yeti already has a password stored for this network and the user won't have to enter the password again if "Re-use saved password" is checked.
+
+### Device Hub
+
+The Device Hub lists all the devices paired with the Mobile Device. Each Yeti will show it's connection status, name, model, and the timestamp for the last update received from the unit.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120550224-c82dbb00-c3b1-11eb-876f-62ace04e4821.png'></p>
+
+From the Device Hub, the user can navigate to the [All Notifications Screen](#all-notifications) by tapping the Bell icon in the Header.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120551093-e1833700-c3b2-11eb-8873-fd3786c59e34.png'></p>
+
+The user can also tap any Yeti in the list to navigate to the [Yeti's Dashboard](#dashboard) for a detailed view of the Yeti's status.
+
+### Dashboard
+
+The dashboard is the detailed view of the status of a Yeti.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120550586-4c803e00-c3b2-11eb-8d88-08c1efa23a8b.png'></p>
+
+### All Notifications
+
+The All Notifications screen will list notifications for all Yetis in one list.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120551745-9d446680-c3b3-11eb-9de7-02a932fd0b40.jpeg'></p>
+
