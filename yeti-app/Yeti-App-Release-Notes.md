@@ -14,7 +14,7 @@
 > Released _(TBD: Summer 2021)_
 
 - Improved English text and language throughout
-- Introducing **Energy Usage History** for Yeti Firmware v1.5.0+
+- Introducing **Energy Usage History** for Yeti X Models on Firmware v1.5.0+
 - Fix screen layouts for smaller phones and phones using text scaling
 - Adds Yeti Help Guide links throughout
 - Adds Yeti Network Name + IP Address to Device Info Screen when Anywhere Connected
