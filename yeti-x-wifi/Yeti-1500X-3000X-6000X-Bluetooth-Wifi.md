@@ -201,7 +201,7 @@ If the Yeti is in any mode other than **PAIRING**, HOLD the **WIRELESS** button 
 
 ### Follow App Instructions
 
-Find out more in [App Pairing Guide]().
+Find out more in the [App Pairing Guide](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Pairing#yeti-app-pairing-guide).
 
 ## FAQ
 
