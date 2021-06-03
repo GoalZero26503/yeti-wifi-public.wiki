@@ -113,6 +113,7 @@ While in **WIFI CONNECTING** mode, the Yeti Wireless Module is:
 * Will go to **OFF** if unable to connect for 24 hours
 
 ### WIFI CONNECTED / CLOUD CONNECTING
+> Note this indication is new as of Firmware v1.5.0 or newer
 
 <p align="center"><img width="500px" alt="LCD_WIFI_CONNECTED" src="https://user-images.githubusercontent.com/34353392/119584163-53d99300-bd85-11eb-873b-0bf3794a7228.gif"></p>
 
