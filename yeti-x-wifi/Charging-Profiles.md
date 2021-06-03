@@ -18,7 +18,9 @@
 
 ## About the feature
 
-Charging Profiles give users the flexibility and choice of how their Yeti will charge and discharge,  giving options to target Performance, Battery Saving, or personalization. Users can change their Charging Profile from the App or even directly from the Yeti.
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120700661-279dd080-c46f-11eb-9278-1a2e8bafea50.png'></p>
+
+Charging Profiles give users the flexibility and choice of how their Yeti will charge and discharge, giving options to target Performance, Battery Saving, or personalization. Users can change their Charging Profile from the App or even directly from the Yeti.
 
 ## Support
 

@@ -127,12 +127,13 @@ The dashboard is the detailed view of the status of a Yeti.
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120550586-4c803e00-c3b2-11eb-8d88-08c1efa23a8b.png'></p>
 
-To Navigate back to the [Device Hub](#device-hub), the user can press the Hamburger button in the screen Header.
+#### Charging Profile
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120678063-f6180b80-c454-11eb-8192-ec6cb2750d47.png'></p>
+The Active Charging Profile is shown on the Dashboard screen below the image of the Yeti. Tapping the Charging Profile name on the Dashboard screen will navigate to the Charging Profile Settings screen.
 
-To view the notifications for the active Yeti, tap the bell icon in the screen Header.
+<p align='center'><img width='450px' src='https://user-images.githubusercontent.com/34353392/120697131-962c5f80-c46a-11eb-8d59-246e7cb4da5c.png'></p>
 
+The active Charging Profile charge range impacts the Accessible Energy shown next to the Battery Level indicator. You can think of it like this. A Yeti 1500X in Performance Mode uses 100% of its battery's capacity. This means if a Yeti 1500X in Performance Mode is at 100% it can use all 1500 Watt-Hours stored in the battery. If the user changed the Profile to be 50%-100%, they just cut the Accessible Energy in half – they'll only have 750 Watt-Hours available from there current state of charge. As the battery discharges the Accessible Watt Hours number will decrease. So in our 50-100% Custom Profile, if the Yeti has discharged down to 75%, the accessible energy remaining is 375 Watt-Hours.
 
 ### All Notifications
 
@@ -147,4 +148,46 @@ Individual notifications can be removed with a left-swipe on the notification it
 To remove all notifications for all devices, tap the "Clear all" button in the screen header.
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120677644-899d0c80-c454-11eb-87c0-c44a607c92b2.jpeg'></p>
+
+### Energy Usage History Screen
+
+The History Screen Allows the user to view their Yeti's Energy Usage over time. To view the History Screen, the App must be Anywhere Connected with the Yeti. To get there Tap the **History >** button on the Yeti's Dashboard.
+
+> Note: It may take a few hours for the latest data to show up in the app.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120698405-4058b700-c46c-11eb-9a56-45eb66eb50bf.png'></p>
+
+> [Read more about the Energy History feature](#)
+
+### Settings Screen
+
+Go to the Settings Screen to view or adjust additional Device or App Settings.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120699093-34212980-c46d-11eb-889f-06207aef69aa.png'></p>
+
+#### Device Information
+
+Tapping **Device Information** on the Settings Screen will navigate to the Device Information Screen.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120699433-9b3ede00-c46d-11eb-8d7a-707aff671a4b.png'></p>
+
+On this screen, the user can change the name displayed throughout the app for the selected Yeti, view the Yeti's Device ID, model, current firmware version, connected network and local network IP address (if Anywhere Connected).
+
+Tapping the Firmware Version will take the user to a webpage to view more information about Firmware Releases.
+
+#### Manage Notifications
+
+The user can subscribe their phone to allow receiving Push Notifications. Once subscribed to Push Notifications, the user can enable/disable each notification type based on their needs.
+
+#### Display Settings
+
+The settings on this screen will only change the way information is displayed in the app. The user can choose to show temperatures in degrees Fahrenheit or Celsius. The AC Voltage is determined automatically for Yeti X Models (1500X, 3000X, 6000X), so cannot be changed in the app.
+
+#### Charging Profile Settings
+
+The Charging Profile Settings screen is used to select the active Charging Profile for the selected Yeti. To activate the Custom Charging Profile, **Custom** must be selected and set to custom values that differ from those of **Performance Mode**.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120700148-86af1580-c46e-11eb-8249-e369fa05ec51.png'></p>
+
+> [Read more about the Charging Profiles feature](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Charging-Profiles)
 
