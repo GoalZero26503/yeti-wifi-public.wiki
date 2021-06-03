@@ -127,9 +127,24 @@ The dashboard is the detailed view of the status of a Yeti.
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120550586-4c803e00-c3b2-11eb-8d88-08c1efa23a8b.png'></p>
 
+To Navigate back to the [Device Hub](#device-hub), the user can press the Hamburger button in the screen Header.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120678063-f6180b80-c454-11eb-8192-ec6cb2750d47.png'></p>
+
+To view the notifications for the active Yeti, tap the bell icon in the screen Header.
+
+
 ### All Notifications
 
 The All Notifications screen will list notifications for all Yetis in one list.
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120551745-9d446680-c3b3-11eb-9de7-02a932fd0b40.jpeg'></p>
+
+Individual notifications can be removed with a left-swipe on the notification item, and press of the **Delete** button.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120677305-2ad79300-c454-11eb-8963-218c5e3b3112.gif'></p>
+
+To remove all notifications for all devices, tap the "Clear all" button in the screen header.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120677644-899d0c80-c454-11eb-87c0-c44a607c92b2.jpeg'></p>
 
