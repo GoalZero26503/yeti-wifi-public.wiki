@@ -7,21 +7,21 @@ The Goal Zero Yeti App enhances the user experience by giving users the flexibil
 - [Notices](#notices)
   * [5/13/2021 – iOS 14 "Allow Local Network"](#5132021-ios-14-allow-local-network)
   * [12/14/2018 – iOS 12.1.1 incompatibility](#12142018--ios-1211-incompatibility)
-- [Welcome Screen](#welcome-screen)
+- [Welcome Screen](#welcome)
 - [Pairing Wizard](#pairing-wizard)
 - [Device Hub](#device-hub)
     - [All Notifications](#all-notifications)
-- [Dashboard Screen](#dashboard-screen)
-  - [Energy Usage History Screen](#energy-usage-history-screen)
-  - [Settings Screen](#settings-screen)
-      - [Charging Profile Settings Screen](#charging-profile-settings-screen)
-          - [Custom Charging Profile Screen](#custom-charging-profile-screen)
-      - [Device Information Screen](#device-information-screen)
-      - [Manage Notifications Screen](#manage-notifications-screen)
-      - [Display Settings Screen](#display-settings-screen)
-      - [Firmware Updates Screen](#firmware-updates-screen)
+- [Dashboard](#dashboard)
+  - [Energy Usage History](#energy-usage-history)
+  - [Settings](#settings)
+      - [Charging Profile Settings](#charging-profile-settings)
+          - [Custom Charging Profile](#custom-charging-profile)
+      - [Device Information](#device-information)
+      - [Manage Notifications](#manage-notifications)
+      - [Display Settings](#display-settings)
+      - [Firmware Updates](#firmware-updates)
       - [Unpair Device](#)
-      - [Help Screen](#)
+      - [Help](#)
           - [About Application](#)
   - [Yeti Notifications Screen](#)
 
@@ -191,3 +191,26 @@ The Charging Profile Settings screen is used to select the active Charging Profi
 
 > [Read more about the Charging Profiles feature](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Charging-Profiles)
 
+#### Firmware Updates
+
+Tapping **Update Firmware** on the Settings Screen will show the Firmware Update drawer which will list the firmware available for install.
+
+At the bottom of the Firmware Update drawer there's a link **FIRMWARE RELEASE NOTES** which takes the user to the Firmware Release Notes webpage.
+
+Tapping **INSTALL** for any firmware available will begin the firmware installation process on the Yeti and navigate the user back to the Settings Screen.
+
+Once the update starts, the progress of the update will be displayed on the Settings Screen instead of the download icon.
+
+#### Unpair Device
+
+Tapping **Unpair Device** from the Settings screen will remove the cloud pairing of the mobile device from the Yeti. The Yeti will be able to remain Anywhere Connected with other paired mobile devices. If the intent is to transfer the Yeti to a new owner, the user should also perform a [Factory Reset](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#factory-reset).
+
+#### Help
+
+The Help Screen provides links to get more help. There are links to the Goal Zero website to find more information or user guides for our products, this Help Guide, send our Support Team an Email, or Call our Support Team. Tapping **About Application** will show the About Application screen.
+
+##### About Application
+
+The About Application screen shows additional details about the App, particularly the App Version number. Tapping the App Version number will take the user to the [App Release Notes page](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Release-Notes).
+
+If a Link Firmware update is being installed, some Update data will be shown on this screen, i.e. a message of the current install routine.

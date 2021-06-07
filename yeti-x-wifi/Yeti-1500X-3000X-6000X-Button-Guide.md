@@ -208,3 +208,5 @@ To perform a Factory Reset, the user can HOLD the **UNITS** and **INFO** buttons
 The Yeti will beep and show the "Updating" Screen until the Factory Reset is complete:
 
 <p align="center"><img width="450px" alt="LCD_UPD_ANIMATION_TRANSPARENT" src="https://user-images.githubusercontent.com/34353392/119569799-7a3f0480-bd6c-11eb-9925-92cbe2e6d366.gif"></p>
+
+Previously paired devices will no longer be able to monitor and control the Yeti and will need to be re-paired.
