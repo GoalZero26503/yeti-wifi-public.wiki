@@ -210,3 +210,27 @@ The Yeti will beep and show the "Updating" Screen until the Factory Reset is com
 <p align="center"><img width="450px" alt="LCD_UPD_ANIMATION_TRANSPARENT" src="https://user-images.githubusercontent.com/34353392/119569799-7a3f0480-bd6c-11eb-9925-92cbe2e6d366.gif"></p>
 
 Previously paired devices will no longer be able to monitor and control the Yeti and will need to be re-paired.
+
+## Resolve Incomplete Update
+
+### Resolve Incomplete Update Directly from the Yeti
+
+1. **HOLD** the **Wireless Button** for about 4 seconds until you hear a beep
+  1. <img width='400px' src='https://user-images.githubusercontent.com/34353392/119585447-f4c94d80-bd87-11eb-8c04-88bb6658365e.png'>
+1. The Yeti will switch to [**PAIRING MODE**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#pairing)
+1. Wait about 10 seconds
+1. Again, **HOLD** the **Wireless Button** for about 4 seconds until you hear a beep
+  1. <img width='400px' src='https://user-images.githubusercontent.com/34353392/119585447-f4c94d80-bd87-11eb-8c04-88bb6658365e.png'>
+1. The Yeti will switch back to [**WIFI CONNECTING MODE**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#wifi-connecting)
+1. Once the Yeti is back online and in [**CLOUD CONNECTED MODE**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#wifi-connected--cloud-connecting), the update should resume.
+  * > NOTE: there won't be any progress shown in the app. You may observe the Yeti LCD screen to monitor progress.
+
+### Resolve Incomplete Update via the App
+
+You'll also be able to resolve an Incomplete Update via the App. If the Yeti is unable to finish the update, there will be a pop-up in the app to notify you of an incomplete update.
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/121269952-fe6dad80-c87d-11eb-9778-ca8b69f5780b.png'></p>
+
+If you don't see the pop-up or you dismissed it earlier. You can find it in Yeti Settings > Device Information:
+
+<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/121271792-ab95f500-c881-11eb-8a25-7b664860febb.gif'></p>
