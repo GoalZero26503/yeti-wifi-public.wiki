@@ -2,9 +2,9 @@
 
 With Goal Zero Yeti App, users can update their Wifi-enabled Yeti's firmware to receive the latest features and fixes we have to offer.
 
-* Updating via Anywhere Connect
-* Updating via Direct Connect
-* FAQ
+* [Updating via Anywhere Connect](#updating-via-anywhere-connect)
+* [Updating via Direct Connect](#updating-via-direct-connect)
+* [FAQ](#faq)
   * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
   * [Why is my Yeti 1400/3000 Battery outline blinking?](#why-is-my-yeti-14003000-battery-outline-blinking)
 
@@ -16,7 +16,11 @@ The easiest way to update your Yeti's firmware is via Anywhere Connect. Anywhere
 2. Navigate to the Yeti Settings
 3. Tap the **Update Firmware** line
 4. Tap the **INSTALL** button for the latest available firmware
-5. _Continue in the [**Updating Section**](#Updating)_
+5. _Continue in the [**Updating Section**](#updating)_
+
+## Updating via Anywhere Connect
+
+> TODO:
 
 ## Updating
 
