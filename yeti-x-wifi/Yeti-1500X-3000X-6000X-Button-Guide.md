@@ -16,6 +16,7 @@
 - [Toggle Wifi Mode](#toggle-wifi-mode)
 - [Reset](#reset)
 - [Factory Reset](#factory-reset)
+- [Resolve An Incomplete Update](#resolve-an-incomplete-update)
 
 ---
 ## Info Menus
@@ -211,7 +212,7 @@ The Yeti will beep and show the "Updating" Screen until the Factory Reset is com
 
 Previously paired devices will no longer be able to monitor and control the Yeti and will need to be re-paired.
 
-## Resolve Incomplete Update
+## Resolve An Incomplete Update
 
 ### Resolve Incomplete Update Directly from the Yeti
 
@@ -234,3 +235,4 @@ You'll also be able to resolve an Incomplete Update via the App. If the Yeti is 
 If you don't see the pop-up or you dismissed it earlier, you can find it in Yeti Settings > Device Information:
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/121271792-ab95f500-c881-11eb-8a25-7b664860febb.gif'></p>
+

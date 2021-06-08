@@ -5,8 +5,8 @@ With Goal Zero Yeti App, users can update their Wifi-enabled Yeti's firmware to 
 * Updating via Anywhere Connect
 * Updating via Direct Connect
 * FAQ
-  * [Why is my Yeti X occasionally blinking `uPd`?]()
-  * [Why is my Yeti 1400/3000 Battery outline blinking?]()
+  * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
+  * [Why is my Yeti 1400/3000 Battery outline blinking?](#why-is-my-yeti-14003000-battery-outline-blinking)
 
 ## Updating via Anywhere Connect
 
