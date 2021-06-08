@@ -231,6 +231,6 @@ You'll also be able to resolve an Incomplete Update via the App. If the Yeti is 
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/121269952-fe6dad80-c87d-11eb-9778-ca8b69f5780b.png'></p>
 
-If you don't see the pop-up or you dismissed it earlier. You can find it in Yeti Settings > Device Information:
+If you don't see the pop-up or you dismissed it earlier, you can find it in Yeti Settings > Device Information:
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/121271792-ab95f500-c881-11eb-8a25-7b664860febb.gif'></p>
