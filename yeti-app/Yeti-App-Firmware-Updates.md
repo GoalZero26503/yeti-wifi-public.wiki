@@ -18,7 +18,7 @@ The easiest way to update your Yeti's firmware is via Anywhere Connect. Anywhere
 4. Tap the **INSTALL** button for the latest available firmware
 5. _Continue in the [**Updating Section**](#updating)_
 
-## Updating via Anywhere Connect
+## Updating via Direct Connect
 
 > TODO:
 
