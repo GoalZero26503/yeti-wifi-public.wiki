@@ -1,6 +1,6 @@
 # Yeti App Release Notes
 
-- [Yeti App v3.1](#yeti-app-v31)
+- [Yeti App v3.1.0](#yeti-app-v310)
 - [Yeti App v3.0.1](#yeti-app-v301)
 - [Yeti App v3.0](#yeti-app-v30)
 - [Yeti App v2.1.1](#yeti-app-v211)
@@ -10,18 +10,20 @@
 
 ---
 
-## Yeti App v3.1
+## Yeti App v3.1.0
 > Released _(TBD: Summer 2021)_
 
 - Improved English text and language throughout
-- Introducing **Energy Usage History** for Yeti X Models on Firmware v1.5.0+
+- Introducing **Energy Usage History** for Yeti X Models (1500X/3000X/6000X) on Firmware v1.5.7+
 - Fix screen layouts for smaller phones and phones using text scaling
-- Adds Yeti Help Guide links throughout
+- Adds links to Yeti Help Guide throughout
 - Adds Yeti Network Name + IP Address to Device Info Screen when Anywhere Connected
-- Improvements to Wifi Select screen
+- Improvements to Wifi-Select screen
 - Adds links to Firmware and App Release Notes
+- Adds ability to retry Incomplete Firmware Update
+  - See _[Why is my Yeti X occasionally blinking `uPd`?](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Firmware-Updates#why-is-my-yeti-x-occasionally-blinking-upd)_ for more.
 
-<p align='center'><img width='340px' style="margin-right: 10px"src='https://user-images.githubusercontent.com/34353392/119909854-215da080-bf13-11eb-9ad8-8429249e9a46.jpeg'><img width='340px' src='https://user-images.githubusercontent.com/34353392/119909858-23276400-bf13-11eb-9165-6fbd85eaa61f.jpeg'></p>
+<p align='center'><img width='340px' src='https://user-images.githubusercontent.com/34353392/119909854-215da080-bf13-11eb-9ad8-8429249e9a46.jpeg'>  <img width='340px' src='https://user-images.githubusercontent.com/34353392/119909858-23276400-bf13-11eb-9165-6fbd85eaa61f.jpeg'></p>
 
 ## Yeti App v3.0.1
 > Released Sep 26, 2020
