@@ -58,10 +58,10 @@ If you see the Yeti occasionally blinking `uPd` in the Output Segment as indicat
 
 This means your Yeti was unable to finish the update. The Yeti should still be usable in this state, but some things may not function as expected.
 
-The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-incomplete-update).
+The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-an-incomplete-update).
 
 ### Why is my Yeti 1400/3000 Battery outline blinking?
 
 The Yeti 1400/3000 doesn't have the ability to show text messages on the LCD like the Yeti X models. When the frame that outlines the battery charge segments blinks 3x every 20+ seconds, this indicates that part of the update is incomplete.
 
-The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-incomplete-update).
+The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-an-incomplete-update).

@@ -13,8 +13,8 @@
 ## Yeti App v3.1.0
 > Released _(TBD: Summer 2021)_
 
-- Improved English text and language throughout
 - Introducing **Energy Usage History** for Yeti X Models (1500X/3000X/6000X) on Firmware v1.5.7+
+- Improved English text and language throughout
 - Fix screen layouts for smaller phones and phones using text scaling
 - Adds links to Yeti Help Guide throughout
 - Adds Yeti Network Name + IP Address to Device Info Screen when Anywhere Connected
