@@ -3,11 +3,11 @@
 Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here detailing Yeti and Yeti App behavior to help answer some frequently asked questions.
 
 * Home
-  * [Yeti 1500X / 3000X / 6000X](Yeti-1500X-3000X-6000X)
+  * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     + [Product Pages](Yeti-1500X-3000X-6000X/#product-pages)
     + [Firmware Release Notes](Yeti-1500X-3000X-6000X-Firmware-Release-Notes)
     + [Button Guide](Yeti-1500X-3000X-6000X-Button-Guide)
-    + [Wireless / Pairing Guide](Yeti-1500X-3000X-6000X-Bluetooth-Wifi)
+    + [Wireless/Pairing Guide](Yeti-1500X-3000X-6000X-Bluetooth-Wifi)
     + Energy Usage History Guide _(Coming Soon)_
     + [Charging Profiles Guide](Charging-Profiles)
     + Firmware Updates
@@ -23,14 +23,21 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 
 ## FAQ
 
-- Yeti 1500X / 3000X / 6000X
+- [Yeti 1500X/3000X/6000X](#Yeti-1500X-3000X-6000X)
+  + [Yeti-X Firmware Updates](#Yeti-X-Firmware-Updates)
+    * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
+    * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
   + Energy Usage History
-  + Charging Profiles
-    * [How do I change the Charging Profile?]()
-    * [Why can't I toggle to the Custom Profile using the buttons?]()
+  + [Charging Profiles](#charging-profiles)
+    * [How do I change the Charging Profile?](e#how-do-i-change-the-charging-profile)
+    * [Why can't I toggle to the Custom Profile using the buttons?](#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
+- [Yeti Lithium With WiFi (1400/3000)](yeti-lithium-wifi-wifi-1400-3000)
+  + [Yeti-v2 Firmware Updates](#Yeti-v2-Firmware-Updates)
+    * [Why is my Yeti 1400/3000 Battery outline blinking?](#why-is-my-yeti-14003000-battery-outline-blinking)
+- [Yeti Link](#Yeti-Link)
+    * [How do I update the Yeti Link firmware](#how-do-i-update-the-yeti-link-firmware)
 
-
-### Yeti 1500X / 3000X / 6000X
+### Yeti 1500X/3000X/6000X
 
 #### Charging Profiles
 
@@ -41,3 +48,31 @@ First, check that your Yeti model [supports the Charging Profile feature](#suppo
 ##### Why can't I toggle to the Custom Profile using the buttons?
 
 A Custom Charging Profile must first be setup via the Yeti App. [Read more here](Yeti-1500X-3000X-6000X-Button-Guide#Toggling-to-Custom-Profile).
+
+### Yeti X Firmware Updates
+
+#### Why is my Yeti X occasionally blinking `uPd`?
+
+If you see the Yeti occasionally blinking `uPd` in the Output Segment as indicated here:
+
+<p align='center'><img width='500px' src='https://user-images.githubusercontent.com/2783806/121254293-52b96300-c867-11eb-84df-8ad543ad63d3.gif'></p>
+
+This means your Yeti was unable to finish the update. The Yeti should still be usable in this state, but some things may not function as expected.
+
+The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-an-incomplete-update).
+
+## Yeti Lithium with Wifi (1400/3000)
+
+### Yeti v2 Firmware Updates
+
+#### Why is my Yeti 1400/3000 Battery outline blinking?
+
+The Yeti 1400/3000 doesn't have the ability to show text messages on the LCD like the Yeti X models. When the frame that outlines the battery charge segments blinks 3x every 20+ seconds, this indicates that part of the update is incomplete.
+
+The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-an-incomplete-update).
+
+## Yeti Link
+
+### How do I update the Yeti Link firmware
+
+[See the Yeti Link Firmware Updates Guide](yeti-link-firmware-updates).

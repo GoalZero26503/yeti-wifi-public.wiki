@@ -1,11 +1,14 @@
 # Display Firmware Versions
 
-- [Overview](#overview)
-  * [Display Main Control Board Firmware Version](#display-main-control-board-firmware-version)
-  * [Display Internal Charge Controller Firmware Version](#display-internal-charge-controller-firmware-version)
-  * [Display Model Number](#display-model-number)
-  * [Display WiFi Firmware Version](#display-wifi-firmware-version)
-  * [Display External Accessory Firmware Version](#display-external-accessory-firmware-version)
+- [Home](Home)
+  * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
+    + How to Display Firmware Versions
+      - [Overview](#overview)
+      * [Display Main Control Board Firmware Version](#display-main-control-board-firmware-version)
+      * [Display Internal Charge Controller Firmware Version](#display-internal-charge-controller-firmware-version)
+      * [Display Model Number](#display-model-number)
+      * [Display WiFi Firmware Version](#display-wifi-firmware-version)
+      * [Display External Accessory Firmware Version](#display-external-accessory-firmware-version)
 
 ---
 

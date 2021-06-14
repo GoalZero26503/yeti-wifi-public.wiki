@@ -1,5 +1,12 @@
 # Yeti App Pairing Guide
 
+- [Home](Home)
+  * [Goal Zero Yeti App](Yeti-App)
+    + Yeti App Pairing Guide
+        - [Pairing With Your Yeti](#pairing-with-your-yeti)
+
+----
+
 ## Pairing with Your Yeti
 
 1. In the Yeti App, [Enter the **YETI PAIRING WIZARD**](#enter-the-yeti-pairing-wizard)

@@ -1,4 +1,4 @@
-# Yeti Link Expansion Module Release Notes
+# Yeti Link Expansion Module
 
 - [Home](Home)
   * Yeti Link Expansion Module
@@ -6,6 +6,8 @@
     - [Release Notes](#release-notes)
       * [1.5.7](#157)
       * [1.1.3](#113)
+    - [Firmware Updates](Yeti-Link-Firmware-Updates)
+    - [FAQ](Home#faq)
 
 ---
 

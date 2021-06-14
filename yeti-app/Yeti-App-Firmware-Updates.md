@@ -1,12 +1,11 @@
 # Yeti Firmware Updates Guide
 
-With Goal Zero Yeti App, users can update their Wifi-enabled Yeti's firmware to receive the latest features and fixes we have to offer.
-
-* [Updating via Anywhere Connect](#updating-via-anywhere-connect)
-* [Updating via Direct Connect](#updating-via-direct-connect)
-* [FAQ](#faq)
-  * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
-  * [Why is my Yeti 1400/3000 Battery outline blinking?](#why-is-my-yeti-14003000-battery-outline-blinking)
+- [Home](Home)
+  * [Goal Zero Yeti App](Yeti-App)
+    + Yeti Firmware Updates Guide
+      * [Updating via Anywhere Connect](#updating-via-anywhere-connect)
+      * [Updating via Direct Connect](#updating-via-direct-connect)
+      * [FAQ](Home#faq)
 
 ## Updating via Anywhere Connect
 
@@ -30,7 +29,7 @@ The app will go back to the Yeti Settings screen. Within a few moments the Yeti 
 
 Once the update begins, the app will show the progress on the Firmware Update line on the Yeti Settings screen.
 
-> TODO: Insert screenshot
+> TODO: Insert screenshot/cap
 
 For firmware v1.5.0+, the Yeti will enter the **UPDATING** screen as soon as the update officially begins:
 
@@ -47,21 +46,3 @@ Once it exits this state, the Yeti should enter the **UPDATING SCREEN** for the 
 <p align="center"><img width="500px" alt="LCD_UPD_ANIMATION_TRANSPARENT" src="https://user-images.githubusercontent.com/34353392/119569799-7a3f0480-bd6c-11eb-9925-92cbe2e6d366.gif"></p>
 
 > NOTE: Yeti 1400/3000 units do not show the `uPd` text, but progress is still shown in the Battery Percentage segment.
-
-## FAQ
-
-### Why is my Yeti X occasionally blinking `uPd`?
-
-If you see the Yeti occasionally blinking `uPd` in the Output Segment as indicated here:
-
-<p align='center'><img width='500px' src='https://user-images.githubusercontent.com/2783806/121254293-52b96300-c867-11eb-84df-8ad543ad63d3.gif'></p>
-
-This means your Yeti was unable to finish the update. The Yeti should still be usable in this state, but some things may not function as expected.
-
-The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-an-incomplete-update).
-
-### Why is my Yeti 1400/3000 Battery outline blinking?
-
-The Yeti 1400/3000 doesn't have the ability to show text messages on the LCD like the Yeti X models. When the frame that outlines the battery charge segments blinks 3x every 20+ seconds, this indicates that part of the update is incomplete.
-
-The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-an-incomplete-update).

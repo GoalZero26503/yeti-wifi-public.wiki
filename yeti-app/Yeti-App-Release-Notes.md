@@ -1,16 +1,21 @@
 # Yeti App Release Notes
 
-- [Yeti App v3.1.0](#yeti-app-v310)
-- [Yeti App v3.0.1](#yeti-app-v301)
-- [Yeti App v3.0](#yeti-app-v30)
-- [Yeti App v2.1.1](#yeti-app-v211)
-- [Yeti App v2.1](#yeti-app-v21)
-- [Yeti App v2.0](#yeti-app-v20)
-- [Yeti App v1.0](#yeti-app-v10)
+- [Home](Home)
+  * [Goal Zero Yeti App](Yeti-App)
+    + [Release Notes](#release-notes)
+      - [Yeti App v3.1.0](#yeti-app-v310)
+      - [Yeti App v3.0.1](#yeti-app-v301)
+      - [Yeti App v3.0](#yeti-app-v30)
+      - [Yeti App v2.1.1](#yeti-app-v211)
+      - [Yeti App v2.1](#yeti-app-v21)
+      - [Yeti App v2.0](#yeti-app-v20)
+      - [Yeti App v1.0](#yeti-app-v10)
 
 ---
 
-## Yeti App v3.1.0
+## Release Notes
+
+### Yeti App v3.1.0
 > Released _(TBD: Summer 2021)_
 
 - Introducing **Energy Usage History** for Yeti X Models (1500X/3000X/6000X) on Firmware v1.5.7+
@@ -25,14 +30,14 @@
 
 <p align='center'><img width='340px' src='https://user-images.githubusercontent.com/34353392/119909854-215da080-bf13-11eb-9ad8-8429249e9a46.jpeg'>  <img width='340px' src='https://user-images.githubusercontent.com/34353392/119909858-23276400-bf13-11eb-9165-6fbd85eaa61f.jpeg'></p>
 
-## Yeti App v3.0.1
+### Yeti App v3.0.1
 > Released Sep 26, 2020
 
 - Fix battery charging animation
 - Fix switch from Direct-Connect to Anywhere-Connect
 - Core improvements for iOS 14
 
-## Yeti App v3.0
+### Yeti App v3.0
 > Released Sep 1, 2020
 
 - Anywhere Connect with Bluetooth
@@ -42,12 +47,12 @@
 - Introductory Yeti Link support
 
 
-## Yeti App v2.1.1
+### Yeti App v2.1.1
 > Released Dec 14, 2018
 
 * Fixes app compatibility issues with iOS 12.1.1
 
-## Yeti App v2.1
+### Yeti App v2.1
 > Released Dec 3, 2018
 
 * Direct Connect - Take your Yeti off grid and continue to use the Yeti App
@@ -64,7 +69,7 @@
 * Correctly communicates yeti connectivity
 * Pairing process syncing fixes
 
-## Yeti App v2.0
+### Yeti App v2.0
 > Released Oct 31, 2018
 
 * New:
@@ -83,7 +88,7 @@
   * Notifications are more informative and less intrusive
   * Correctly communicates yeti connectivity
   
-## Yeti App v1.0
+### Yeti App v1.0
 > Released Apr 23, 2018
 
 * Pair Wifi-Enabled Yetis with your Mobile Device to monitor and control from Anywhere

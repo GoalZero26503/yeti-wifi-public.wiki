@@ -13,7 +13,7 @@
         * [Battery Saver Mode](#battery-saver-mode)
         * [Balanced Mode](#balanced-mode)
         * [Custom Mode](#custom-mode)
-      - [FAQ](Home#faq)
+      - [FAQ](Home#charging-profiles)
         * [How do I change the Charging Profile?](Home#how-do-i-change-the-charging-profile)
         * [Why can't I toggle to the Custom Profile using the buttons?](Home#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
 

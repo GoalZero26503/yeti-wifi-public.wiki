@@ -1,13 +1,15 @@
 # Yeti 1500X/3000X/6000X Firmware Release Notes
 
-- [Releases](#releases)
-  * [1.5.7](#157)
-  * [1.3.0](#130)
-  * [1.2.1 (Launch Firmware)](#121--launch-firmware-)
+- [Home](Home)
+  * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
+    - [Release Notes](#release-notes)
+      * [1.5.7](#157)
+      * [1.3.0](#130)
+      * [1.2.1 (Launch Firmware)](#121--launch-firmware-)
 
 ---
 
-## Releases
+## Release Notes
 
 ### 1.5.7
 > Released _(TBD: Summer 2021)_
