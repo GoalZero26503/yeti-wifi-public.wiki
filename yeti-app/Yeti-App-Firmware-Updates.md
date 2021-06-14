@@ -18,8 +18,8 @@ The easiest way to update your Yeti's firmware is via Anywhere Connect. Anywhere
 5. _Continue in the [**Updating Section**](#updating)_
 
 <p align="center">
-_<img width='300px' src='https://user-images.githubusercontent.com/2783806/121929697-b4ae1880-ccfe-11eb-994c-5220e24d3111.PNG'>
-_<img width='300px' src='https://user-images.githubusercontent.com/2783806/121929446-74e73100-ccfe-11eb-9e9b-07825e76c44d.gif'>
+  <img width='300px' src='https://user-images.githubusercontent.com/2783806/121929697-b4ae1880-ccfe-11eb-994c-5220e24d3111.PNG'>
+  <img width='300px' src='https://user-images.githubusercontent.com/2783806/121929446-74e73100-ccfe-11eb-9e9b-07825e76c44d.gif'>
 </p>
 
 ## Updating via Direct Connect
