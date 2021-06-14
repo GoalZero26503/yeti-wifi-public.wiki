@@ -17,6 +17,9 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
   * [Yeti App](Yeti-App)
     * [App Release Notes](Yeti-App-Release-Notes)
     * [Pairing](Yeti-App-Pairing)
+  * [Yeti Link Expansion Module](Yeti-Link-Expansion-Module)
+    + [Firmware Release Notes](Yeti-Link-Expansion-Module#Release-Notes)
+    + [Installing Firmware Updates](Yeti-Link-Firmware-Updates)
   * [FAQ](#faq)
 
 ----
