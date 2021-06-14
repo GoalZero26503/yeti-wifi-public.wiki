@@ -150,6 +150,7 @@ When the user presses the **UNITS** button. The OUTPUT segment on the LCD change
 ## Entering Sleep Mode
 
 The Yeti can be put into Sleep mode to preserve the battery for long-term storage. The Yeti will enter sleep mode when:
+
 * There is no charge input connected
 * All output ports are disabled
 * Wifi is turned off

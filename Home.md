@@ -28,6 +28,7 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 ## FAQ
 
 - [Yeti 1500X/3000X/6000X](#Yeti-1500X-3000X-6000X)
+  + [What should I do if I don't plan to use my Yeti at all for an extended period?](#what-should-i-do-if-i-don't-plan-to-use-my-yeti-at-all-for-an-extended-period)
   + [Yeti-X Firmware Updates](#Yeti-X-Firmware-Updates)
     * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
   + [Energy Usage History](Yeti-1500X-Energy-Usage-History#faq)
@@ -42,16 +43,9 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 
 ### Yeti 1500X/3000X/6000X
 
-#### Charging Profiles
+#### What should I do if I don't plan to use my Yeti at all for an extended period?
 
-##### How do I change the Charging Profile?
-
-First, check that your Yeti model [supports the Charging Profile feature](#support). If your Yeti is supported, you can toggle the Charging Profile directly on the Yeti using the [Charging Profile Toggle Button Combination](./Yeti-1500X-3000X-6000X-Button-Guide#Charging-Profile-Toggle). Otherwise, you can change the Charging Profile via the app in Direct or Anywhere Connect mode by navigating to the Charging Profile settings screen.
-
-##### Why can't I toggle to the Custom Profile using the buttons?
-
-A Custom Charging Profile must first be setup via the Yeti App. [Read more here](Yeti-1500X-3000X-6000X-Button-Guide#Toggling-to-Custom-Profile).
-
+If you don't plan to use your Yeti for an extended period of time, you can put it into sleep mode. Just disable all the output ports, disconnect input power, turn off the WiFi, and press the **LIGHT** button to turn off of the LCD backlight. The Yeti will enter sleep mode and the battery should be able to store its power for several months.
 ### Yeti X Firmware Updates
 
 #### Why is my Yeti X occasionally blinking `uPd`?
@@ -63,6 +57,17 @@ If you see the Yeti occasionally blinking `uPd` in the Output Segment as indicat
 This means your Yeti was unable to finish the update. The Yeti should still be usable in this state, but some things may not function as expected.
 
 The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-an-incomplete-update).
+
+
+#### Charging Profiles
+
+##### How do I change the Charging Profile?
+
+First, check that your Yeti model [supports the Charging Profile feature](#support). If your Yeti is supported, you can toggle the Charging Profile directly on the Yeti using the [Charging Profile Toggle Button Combination](./Yeti-1500X-3000X-6000X-Button-Guide#Charging-Profile-Toggle). Otherwise, you can change the Charging Profile via the app in Direct or Anywhere Connect mode by navigating to the Charging Profile settings screen.
+
+##### Why can't I toggle to the Custom Profile using the buttons?
+
+A Custom Charging Profile must first be setup via the Yeti App. [Read more here](Yeti-1500X-3000X-6000X-Button-Guide#Toggling-to-Custom-Profile).
 
 ## Yeti Lithium with Wifi (1400/3000)
 
