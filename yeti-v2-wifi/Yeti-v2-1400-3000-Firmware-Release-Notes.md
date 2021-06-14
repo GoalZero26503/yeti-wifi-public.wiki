@@ -17,7 +17,7 @@
 
 * Automatic Link Firmware Update to v1.5.7
   * If a Yeti Link is connected to the Accessory bay and the Yeti is online in Anywhere Connect mode, the Yeti Link firmware will be updated to v1.5.7
-    * _[See Link Firmware v1.5.7 Release Notes](#)_
+    * _[See Link Firmware v1.5.7 Release Notes](Yeti-Link#release-notes)_
 * Official Bluetooth Pairing Support
   * _Bluetooth icon will show on the display while in Pairing_
 * New Wifi Blink Indication
