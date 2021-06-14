@@ -28,7 +28,7 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 ## FAQ
 
 - [Yeti 1500X/3000X/6000X](#Yeti-1500X-3000X-6000X)
-  + [What should I do if I don't plan to use my Yeti at all for an extended period?](#what-should-i-do-if-i-don't-plan-to-use-my-yeti-at-all-for-an-extended-period)
+  + [What should I do if I don't plan to use my Yeti at all for an extended period?](#what-should-i-do-if-i-dont-plan-to-use-my-yeti-at-all-for-an-extended-period)
   + [Yeti-X Firmware Updates](#Yeti-X-Firmware-Updates)
     * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
   + [Energy Usage History](Yeti-1500X-Energy-Usage-History#faq)
