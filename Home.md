@@ -46,6 +46,9 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 #### What should I do if I don't plan to use my Yeti at all for an extended period?
 
 If you don't plan to use your Yeti for an extended period of time, you can put it into sleep mode. Just disable all the output ports, disconnect input power, turn off the WiFi, and press the **LIGHT** button to turn off of the LCD backlight. The Yeti will enter sleep mode and the battery should be able to store its power for several months.
+
+> NOTE: Supported on Yeti 1500X/3000X/6000X running firmware v1.5.7 or newer.
+
 ### Yeti X Firmware Updates
 
 #### Why is my Yeti X occasionally blinking `uPd`?
