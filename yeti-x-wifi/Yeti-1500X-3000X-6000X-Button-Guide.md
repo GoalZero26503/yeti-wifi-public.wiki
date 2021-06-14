@@ -135,9 +135,11 @@ HOLD the **WIRELESS** button and PRESS the **RESET** button:
 
 <p align="center"><img width="450px" alt="LCD_AUTOUPDATE_ON" src="https://user-images.githubusercontent.com/2783806/119411811-3a164e00-bca8-11eb-9e17-ce6a40f511b8.png"></p>
 
-## Reset Watt Hours Counter
+## Reset Watt-Hours Counter
 
-When the battery is drained via the output ports, the energy out is measured and counted in Watt Hours. This number will persist indefinitely unless the user resets it or performs a [Factory Reset](#Factory-Reset). To reset the Watt Hours counter, Press and Hold the **UNITS** button for about 4 seconds until a beep is heard. The Watt Hours counter should now read `0`.
+When the battery is drained via the output ports, the energy out is measured and counted in Watt Hours. This number will persist indefinitely unless the user resets it or performs a [Factory Reset](#Factory-Reset). To reset the Watt-Hours counter, Press and Hold the **UNITS** button for about 4 seconds until a beep is heard. The Watt-Hours counter should now read `0`.
+
+> NOTE: Resetting the Watt-Hours counter ___will not___ impact the Energy Usage History feature.
 
 ## Toggling Units
 
