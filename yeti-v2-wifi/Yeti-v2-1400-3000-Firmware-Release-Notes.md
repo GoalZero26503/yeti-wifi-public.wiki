@@ -1,13 +1,45 @@
-# Yeti 1400/3000 Release Notes
+# Yeti 1400/3000 Lithium with WiFi Release Notes
 
-- [Releases](#releases)
-  * [1.3.0](#130)
-  * [0.7.2](#072)
-  * [0.7.1 (from 0.4.26)](#071--from-0426-)
+- [Home](Home)
+  * [Yeti 1400/3000 Lithium with WiFi](Yeti-v2-1400-3000)
+    - [Release Notes](#release-notes)
+      * [1.5.7](#157)
+      * [1.3.0](#130)
+      * [0.7.2](#072)
+      * [0.7.1 (from 0.4.26)](#071--from-0426-)
 
 ---
 
-## Releases
+## Release Notes
+
+### 1.5.7
+> Released _(TBD: Summer 2021)_
+
+* Automatic Link Firmware Update to v1.5.7
+  * If a Yeti Link is connected to the Accessory bay and the Yeti is online in Anywhere Connect mode, the Yeti Link firmware will be updated to v1.5.7
+    * _[See Link Firmware v1.5.7 Release Notes](#)_
+* Official Bluetooth Pairing Support
+  * _Bluetooth icon will show on the display while in Pairing_
+* New Wifi Blink Indication
+  * __WIFI CONNECTING__
+    * Blink 3x every 200ms, Static ON for 2s
+    * The Yeti is searching for a network to connect to and is currently not connected to any network
+  * __WIFI CONNECTED__ _(New)_
+    * Blink 3x every 300ms, static on for 2s
+      * _Simply a slightly slower blink than WIFI CONNECTING_
+    * The Yeti is connected to a network, but is not yet connected to the cloud
+  * __CLOUD CONNECTED__
+    * Static on
+    * The Yeti is connected to a network and is able to communicate with the Yeti App Cloud
+* Improvements to Firmware Updates
+  * Firmware Updates from v1.5.0 forward will show the update progress on the LCD for the entirety of the update.
+    * _When updating from <v1.5.0, users will not see the progress on the LCD until about half way through the update._
+  * If the update is unable to finish. Will automatically try again in 2 hours
+    * _must ensure the Yeti is able to get back online_
+    * Yeti App v3.1.0 will notify the user that the update is incomplete
+    * See _[Why is my Yeti X occasionally blinking `uPd`?](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Firmware-Updates#why-is-my-yeti-x-occasionally-blinking-upd)_ for more about this.
+  * Port states are restored after update finishes
+  * Firmware versions are displayed on LCD at the end of the update
 
 ### 1.3.0
 > Released Nov 9 2020
