@@ -30,7 +30,6 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 - [Yeti 1500X/3000X/6000X](#Yeti-1500X-3000X-6000X)
   + [Yeti-X Firmware Updates](#Yeti-X-Firmware-Updates)
     * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
-    * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
   + Energy Usage History
   + [Charging Profiles](#charging-profiles)
     * [How do I change the Charging Profile?](e#how-do-i-change-the-charging-profile)
