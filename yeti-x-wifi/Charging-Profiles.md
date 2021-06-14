@@ -1,4 +1,4 @@
-# [Home](Home) → [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X) → Charging Profiles
+# [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X) → Charging Profiles
 
 - [Home](Home)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
@@ -13,9 +13,9 @@
         * [Battery Saver Mode](#battery-saver-mode)
         * [Balanced Mode](#balanced-mode)
         * [Custom Mode](#custom-mode)
-      - [FAQ](#faq)
-        * [How do I change the Charging Profile?](#how-do-i-change-the-charging-profile)
-        * [Why can't I toggle to the Custom Profile using the buttons?](#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
+      - [FAQ](Home#faq)
+        * [How do I change the Charging Profile?](Home#how-do-i-change-the-charging-profile)
+        * [Why can't I toggle to the Custom Profile using the buttons?](Home#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
 
 ---
 
@@ -94,10 +94,5 @@ The Custom Charge Profile is set by the user in the Yeti App. The values will de
 
 ## FAQ
 
-* How do I change the Charging Profile?
-
-First, check that your Yeti model [supports the Charging Profile feature](#support). If your Yeti is supported, you can toggle the Charging Profile directly on the Yeti using the [Charging Profile Toggle Button Combination](./Yeti-1500X-3000X-6000X-Button-Guide#Charging-Profile-Toggle). Otherwise, you can change the Charging Profile via the app in Direct or Anywhere Connect mode by navigating to the Charging Profile settings screen.
-
-* Why can't I toggle to the Custom Profile using the buttons?
-
-A Custom Charging Profile must first be setup via the Yeti App. [Read more here](Yeti-1500X-3000X-6000X-Button-Guide#Toggling-to-Custom-Profile).
+* [How do I change the Charging Profile?](Home#how-do-i-change-the-charging-profile)
+* [Why can't I toggle to the Custom Profile using the buttons?](Home#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
