@@ -9,7 +9,7 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
     + [Installing Firmware Updates](Yeti-App-Firmware-Updates)
     + [Button Guide](Yeti-1500X-3000X-6000X-Button-Guide)
     + [Wireless/Pairing Guide](Yeti-1500X-3000X-6000X-Bluetooth-Wifi)
-    + Energy Usage History Guide _(Coming Soon)_
+    + [Energy Usage History Guide](Yeti-1500X-Energy-Usage-History)
     + [Charging Profiles Guide](Charging-Profiles)
   * [Yeti 1400/3000 Lithium with WiFi](Yeti-v2-1400-3000)
     + [Product Pages](#product-pages)
@@ -30,7 +30,7 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 - [Yeti 1500X/3000X/6000X](#Yeti-1500X-3000X-6000X)
   + [Yeti-X Firmware Updates](#Yeti-X-Firmware-Updates)
     * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
-  + Energy Usage History
+  + [Energy Usage History](Yeti-1500X-Energy-Usage-History#faq)
   + [Charging Profiles](#charging-profiles)
     * [How do I change the Charging Profile?](e#how-do-i-change-the-charging-profile)
     * [Why can't I toggle to the Custom Profile using the buttons?](#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
