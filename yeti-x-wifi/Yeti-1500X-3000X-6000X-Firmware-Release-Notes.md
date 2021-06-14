@@ -45,7 +45,7 @@
   * If the update is unable to finish. Will automatically try again in 2 hours
     * _must ensure the Yeti is able to get back online_
     * Yeti App v3.1.0 will notify the user that the update is incomplete
-    * See _[Why is my Yeti X occasionally blinking `uPd`?](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Firmware-Updates#why-is-my-yeti-x-occasionally-blinking-upd)_ for more about this.
+    * See _[Why is my Yeti X occasionally blinking `uPd`?](Home#why-is-my-yeti-x-occasionally-blinking-upd)_ for more about this.
   * Port states are restored after update finishes
   * Firmware versions are displayed on LCD at the end of the update
 * Power Connected/Reconnected notifications are deprecated
