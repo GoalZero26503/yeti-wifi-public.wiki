@@ -46,6 +46,7 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 #### What should I do if I don't plan to use my Yeti at all for an extended period?
 
 If you don't plan to use your Yeti for an extended period of time, you can put it into sleep mode. Just disable all the output ports, disconnect input power, turn off the WiFi, and press the **LIGHT** button to turn off of the LCD backlight. The Yeti will enter sleep mode and the battery should be able to store its power for several months.
+The ideal conditions for storing your Yeti are in a cool, dry area out of direct sunlight.  The internal battery will last longest at around 70% full.  One great way to achieve this would be with through use of the Custom charge profile with the Maximum Charge set to 80% and a Recharge Point of 60% with the unit plugged into the included AC adapter.  If this is impractical, a similar effect can be had by manually charging the unit up to around 80% every few months.
 
 > NOTE: Supported on Yeti 1500X/3000X/6000X running firmware v1.5.7 or newer.
 
