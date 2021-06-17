@@ -3,7 +3,7 @@
 - [Home](Home)
   * [Goal Zero Yeti App](Yeti-App)
     + [Release Notes](#release-notes)
-      - [Yeti App v3.1.0](#yeti-app-v310)
+      - [Yeti App v3.1](#yeti-app-v31)
       - [Yeti App v3.0.1](#yeti-app-v301)
       - [Yeti App v3.0](#yeti-app-v30)
       - [Yeti App v2.1.1](#yeti-app-v211)
@@ -15,7 +15,7 @@
 
 ## Release Notes
 
-### Yeti App v3.1.0
+### Yeti App v3.1
 > Released _(TBD: Summer 2021)_
 
 - Introducing **Energy Usage History** for Yeti X Models (1500X/3000X/6000X) on Firmware v1.5.7+
