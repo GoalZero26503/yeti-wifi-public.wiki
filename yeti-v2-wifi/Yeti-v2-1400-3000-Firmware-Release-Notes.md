@@ -13,7 +13,7 @@
 ## Release Notes
 
 ### 1.5.7
-> Released _(TBD: Summer 2021)_
+> Released Jun 18, 2021
 
 * Automatic Link Firmware Update to v1.5.7
   * If a Yeti Link is connected to the Accessory bay and the Yeti is online in Anywhere Connect mode, the Yeti Link firmware will be updated to v1.5.7
@@ -42,7 +42,7 @@
   * Firmware versions are displayed on LCD at the end of the update
 
 ### 1.3.0
-> Released Nov 9 2020
+> Released Nov 9, 2020
 
 * Subscribe/Unsubscribe different notification types
 * Under-the-hood preparations for future releases
@@ -50,7 +50,7 @@
 ___
 
 ### 0.7.2
-> Released Dec 11 2018
+> Released Dec 11, 2018
 
 * Faster response time from app changes
 * Reports FW update progress percentage to app (requires fw >= 0.7.1)
