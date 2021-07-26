@@ -11,6 +11,7 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
     + [Wireless/Pairing Guide](Yeti-1500X-3000X-6000X-Bluetooth-Wifi)
     + [Energy Usage History Guide](Energy-History-Feature)
     + [Charging Profiles Guide](Charging-Profiles)
+    + [Temperature Behavior Guide](Temperature-Behavior)
   * [Yeti 1400/3000 Lithium with WiFi](Yeti-v2-1400-3000)
     + [Product Pages](#product-pages)
     + [Firmware Release Notes](Yeti-v2-1400-3000-Firmware-Release-Notes)
