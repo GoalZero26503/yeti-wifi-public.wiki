@@ -35,8 +35,8 @@ HOLD **INFO**, PRESS **UNITS** 1 time to show internal temperature readings in d
 
 <p align="center"><img width="450px" alt="LCD_MENU_SELECT_TEMPS" src="https://user-images.githubusercontent.com/2783806/119530140-f707b980-bd3f-11eb-936e-d2609d295389.png"></p>
 
-* `t1` – temperature of the internal battery cells
-* `t2` – temperature of the battery input/output FET
+* `t1` – temperature of the battery input/output FET
+* `t2` – temperature of the internal battery cells
 * `t3` – temperature of the AC inverter
 
 <p align="center"><img width="450px" alt="LCD_MENU_TEMP" src="https://user-images.githubusercontent.com/2783806/119415225-659c3700-bcae-11eb-9bb1-34d93316acee.png"></p>
