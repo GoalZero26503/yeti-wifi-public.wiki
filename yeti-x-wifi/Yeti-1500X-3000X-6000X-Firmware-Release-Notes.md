@@ -25,7 +25,7 @@
 * Energy History data allocation improvements
   * Users will see improved delta between Watt-Hours In vs Watt-Hours out for any given cycle
   * Fixes bug where some data would be lost in conversion methods for data transfers to upload to the cloud
-* Improves displayed Watts Out accuracy for detected Reactive Loads
+* Improves displayed Watts Out accuracy for detected [Reactive Loads](https://en.wikipedia.org/wiki/Power_factor)
   * _also improves Energy Usage data accuracy_
   * When using some loads, particularly certain motorized/blower loads the displayed power out of the battery will be more accurate
     * i.e. heat guns, power tools, fans should be more accurate
