@@ -14,7 +14,7 @@
 ## Release Notes
 
 ### 1.6.7
-> Released _(October 2021)_
+> Released _(October 18, 2021)_
 
 __Wifi v1.6.7 / Main Control Board v1.5.8__
 
