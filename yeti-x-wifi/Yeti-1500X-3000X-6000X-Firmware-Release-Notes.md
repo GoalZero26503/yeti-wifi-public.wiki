@@ -3,6 +3,7 @@
 - [Home](Home)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     - [Release Notes](#release-notes)
+      * [1.6.7](#167)
       * [1.5.7](#157)
       * [1.3.0](#130)
       * [1.2.1 (Launch Firmware)](#121--launch-firmware-)
@@ -10,6 +11,25 @@
 ---
 
 ## Release Notes
+
+### 1.6.7
+> Released Oct 18, 2021
+
+* Improved low power mode while in SLEEP
+  * Yeti will enter sleep if
+    * No input detected
+    * All ports off
+    * Wifi off
+    * LCD backlight off
+* Fixes some cases where Blue Input LED would not remain on when fully charged and input is detected
+* Energy History data allocation improvements
+  * Users will see improved delta between Watt-Hours In vs Watt-Hours out for any given cycle
+  * Fixes bug where some data would be lost in conversion methods for data transfers to upload to the cloud
+* Improves displayed Watts Out accuracy for detected Reactive Loads
+  * _also improves Energy Usage data accuracy_
+  * When using some loads, particularly certain motorized/blower loads the displayed power out of the battery will be more accurate
+    * i.e. heat guns, power tools, fans should be more accurate
+  
 
 ### 1.5.7
 > Released Jun 18, 2021
