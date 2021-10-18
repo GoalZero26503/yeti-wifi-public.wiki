@@ -19,10 +19,8 @@
 __Wifi v1.6.7 / Main Control Board v1.5.8__
 
 * Link firmware v1.5.7 will be installed if not previously installed
-* Main control board will not update if already on v1.5.8 from previous firmware update
-* Wifi will update to v1.6.7
-  * Wifi v1.6.7 adds underlying support for Yeti X models
-  * No functional changes for Yeti 1400/3000
+* Wifi v1.6.7 adds underlying support for Yeti X models
+  * _No functional changes for Yeti 1400/3000_
 
 ### 1.5.7
 > Released Jun 18, 2021
