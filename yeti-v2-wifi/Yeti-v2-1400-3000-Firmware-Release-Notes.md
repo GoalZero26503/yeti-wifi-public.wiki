@@ -3,6 +3,7 @@
 - [Home](Home)
   * [Yeti 1400/3000 Lithium with WiFi](Yeti-v2-1400-3000)
     - [Release Notes](#release-notes)
+      * [1.6.7](#167)
       * [1.5.7](#157)
       * [1.3.0](#130)
       * [0.7.2](#072)
@@ -12,8 +13,19 @@
 
 ## Release Notes
 
+### 1.6.7
+> Released _(October 2021)_
+
+__Wifi v1.6.7 / Main Control Board v1.5.8__
+
+* Link firmware v1.5.7 will be installed if not previously installed
+* Main control board will not update if already on v1.5.8 from previous firmware update
+* Wifi will update to v1.6.7
+  * Wifi v1.6.7 adds underlying support for Yeti X models
+  * No functional changes for Yeti 1400/3000
+
 ### 1.5.7
-> Released _(TBD: Summer 2021)_
+> Released _(June 2021)_
 
 * Automatic Link Firmware Update to v1.5.7
   * If a Yeti Link is connected to the Accessory bay and the Yeti is online in Anywhere Connect mode, the Yeti Link firmware will be updated to v1.5.7
