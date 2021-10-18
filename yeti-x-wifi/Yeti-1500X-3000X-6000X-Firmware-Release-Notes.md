@@ -12,7 +12,7 @@
 ## Release Notes
 
 ### 1.5.7
-> Released _(TBD: Summer 2021)_
+> Released Jun 18, 2021
 
 * Energy Usage History Tracking
   * Monitors Watt-Hours in and out over time and uploads data to the Goal Zero Yeti App (Only available via Anywhere Connect)
@@ -54,7 +54,7 @@
 * Charging improvements in the 90%+ range
 
 ### 1.3.0
-> Released Nov 9 2020
+> Released Nov 9, 2020
 
   * OTA update backward compatibility with Yeti v2
   * Improved OTA update progress tracking for the app

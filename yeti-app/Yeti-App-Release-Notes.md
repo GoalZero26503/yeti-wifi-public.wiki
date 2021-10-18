@@ -16,7 +16,7 @@
 ## Release Notes
 
 ### Yeti App v3.1
-> Released _(TBD: Summer 2021)_
+> Released Jun 18, 2021
 
 - Introducing **Energy Usage History** for Yeti X Models (1500X/3000X/6000X) on Firmware v1.5.7+
 - Improved English text and language throughout
