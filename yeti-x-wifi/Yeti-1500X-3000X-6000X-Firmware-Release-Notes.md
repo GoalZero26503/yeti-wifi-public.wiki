@@ -21,6 +21,9 @@
     * All ports off
     * Wifi off
     * LCD backlight off
+* Fixes cycling on some 230 W power supplies which would cycle input continuously.
+* Fixes issue where charging would stop early before reaching 100% on certain units.
+* Fixes issue where input Wattage would remain static on the display and charge light blinking after charging stopped on certain units.
 * Fixes some cases where Blue Input LED would not remain on when fully charged and input is detected
 * Energy History data allocation improvements
   * Users will see improved delta between Watt-Hours In vs Watt-Hours out for any given cycle
