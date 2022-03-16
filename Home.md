@@ -30,13 +30,14 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 
 - [Yeti 1500X/3000X/6000X](#Yeti-1500X-3000X-6000X)
   + [What should I do if I don't plan to use my Yeti at all for an extended period?](#what-should-i-do-if-i-dont-plan-to-use-my-yeti-at-all-for-an-extended-period)
+  + [Why is my 230V Yeti showing as a 120V model in the Yeti App?](#why-is-my-230v-yeti-showing-as-a-120v-model-in-the-yeti-app)
   + [Yeti-X Firmware Updates](#Yeti-X-Firmware-Updates)
     * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
   + [Energy Usage History](Energy-History-Feature#faq)
   + [Charging Profiles](#charging-profiles)
     * [How do I change the Charging Profile?](e#how-do-i-change-the-charging-profile)
     * [Why can't I toggle to the Custom Profile using the buttons?](#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
-- [Yeti Lithium With WiFi (1400/3000)](yeti-lithium-wifi-wifi-1400-3000)
+  - [Yeti Lithium With WiFi (1400/3000)](yeti-lithium-wifi-wifi-1400-3000)
   + [Yeti-v2 Firmware Updates](#Yeti-v2-Firmware-Updates)
     * [Why is my Yeti 1400/3000 Battery outline blinking?](#why-is-my-yeti-14003000-battery-outline-blinking)
 - [Yeti Link](#Yeti-Link)
@@ -48,6 +49,23 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 
 If you don't plan to use your Yeti for an extended period of time, you can put it into sleep mode. Just disable all the output ports, disconnect input power, turn off the WiFi, and press the **LIGHT** button to turn off of the LCD backlight. The Yeti will enter sleep mode and the battery should be able to store its power for several months.
 The ideal conditions for storing your Yeti are in a cool, dry area out of direct sunlight.  The internal battery will last longest at around 70% full.  One great way to achieve this would be with through use of the Custom charge profile with the Maximum Charge set to 80% and a Recharge Point of 60% with the unit plugged into the included AC adapter.  If this is impractical, a similar effect can be had by manually charging the unit up to around 80% every few months.
+
+#### Why is my 230V Yeti showing as a 120V model in the Yeti App?
+
+Many users with 230V Yeti models have reported that their unit shows as a 120V model in the Yeti App. Goal Zero is aware of a firmware bug where the inverter type may be misidentified in the model identification. This does not impact the usage of the 230V inverter. The app simply shows the unit with American 120V volt ports and shows the model as "120V" instead of "230V". Goal Zero is working to resolve this issue via a firmware update; meanwhile, there is a workaround if a customer wishes for the correct identification in the Yeti App.
+
+##### Workaround
+
+1. [Unpair the Yeti from the Yeti App](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App#unpair-device)
+    1. Go to your Yeti Dashboard
+    1. Go to Settings
+    1. Tap Unpair Device
+2. Turn on the AC Inverter Port on your Yeti
+3. [Repeat the Pairing Setup](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#pairing-1)
+4. Once pairing is complete
+    1. The inverter type should now correctly report as 230V
+    1. You may now turn off the AC Inverter Port and it should continue to show as 230V in the Yeti App from now on
+    1. If you ever change between Direct/Anywhere connect or unpair/re-pair, you will need to enable the AC port during the setup.
 
 > NOTE: Supported on Yeti 1500X/3000X/6000X running firmware v1.5.7 or newer.
 
