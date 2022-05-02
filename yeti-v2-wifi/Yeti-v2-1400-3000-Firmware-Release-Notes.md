@@ -3,6 +3,7 @@
 - [Home](Home)
   * [Yeti 1400/3000 Lithium with WiFi](Yeti-v2-1400-3000)
     - [Release Notes](#release-notes)
+      * [1.7.6](#176)
       * [1.6.7](#167)
       * [1.5.7](#157)
       * [1.3.0](#130)
@@ -12,6 +13,11 @@
 ---
 
 ## Release Notes
+
+### 1.7.6
+> Released _(May 2, 2022)_
+
+- _Support for v176 Yeti X Battery Shutdown_
 
 ### 1.6.7
 > Released _(October 18, 2021)_
