@@ -19,6 +19,7 @@
       - [Toggle Wifi Mode](#toggle-wifi-mode)
       - [Reset](#reset)
       - [Factory Reset](#factory-reset)
+      - [Battery Shutdown](#battery-shutdown)
       - [Resolve An Incomplete Update](#resolve-an-incomplete-update)
 
 ---
@@ -217,6 +218,16 @@ The Yeti will beep and show the "Updating" Screen until the Factory Reset is com
 <p align="center"><img width="450px" alt="LCD_UPD_ANIMATION_TRANSPARENT" src="https://user-images.githubusercontent.com/34353392/119569799-7a3f0480-bd6c-11eb-9925-92cbe2e6d366.gif"></p>
 
 Previously paired devices will no longer be able to monitor and control the Yeti and will need to be re-paired.
+
+## Battery Shutdown
+
+There have been reports that some Yetis can reach a state where they are unable to receive a charge. To help resolve this issue, or other issues that a simple [Reset](#reset) can't resolve, Yeti's running firmware [v176](Yeti-1500X-3000X-6000X-Firmware-Release-Notes/#176) or newer can perform a Battery Shutdown. A Battery Shutdown completely cuts power to the system for up to 1 minute. This reset should reset all components in the system to get it back into a functional state.
+
+- Battery Shutdown
+    - 1500X/3000X/6000X Hold INFO + RESET (under the lid) for about 10s
+    - 1000X/1000-Core Hold INFO for about 10s
+        - The system will shutdown and be unresponsive for up to 1 minute
+        - Once the system restarts, it should function/charge as normal
 
 ## Resolve An Incomplete Update
 

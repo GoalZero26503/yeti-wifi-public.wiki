@@ -3,6 +3,7 @@
 - [Home](Home)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     - [Release Notes](#release-notes)
+      * [1.7.6](#176)
       * [1.6.7](#167)
       * [1.5.7](#157)
       * [1.3.0](#130)
@@ -11,6 +12,14 @@
 ---
 
 ## Release Notes
+
+### 1.7.6
+> Released 05/02/2022
+
+* Adds Battery Shutdown button combination
+    * For users experiencing issues with charging or other issues that can't be resolved by a common [RESET](Yeti-1500X-3000X-6000X-Button-Guide#reset), we have added a Full Battery Shutdown option.
+    * Battery Shutdown will completely shutdown the battery for up to 1 minute forcing a complete reset of the system
+    * See the [Battery Shutdown button combination](Yeti-1500X-3000X-6000X-Button-Guide#battery-shutdown) for more.
 
 ### 1.6.7
 > Released Oct 18, 2021
