@@ -3,6 +3,7 @@
 - [Home](Home)
   * [Yeti 1400/3000 Lithium with WiFi](Yeti-v2-1400-3000)
     - [Release Notes](#release-notes)
+      * [1.8.1](#181)
       * [1.7.6](#176)
       * [1.6.7](#167)
       * [1.5.7](#157)
@@ -13,6 +14,11 @@
 ---
 
 ## Release Notes
+
+### 1.8.1
+> Released _(Aug 25, 2022)_
+
+- _Support for v181 Yeti X USB improvements_
 
 ### 1.7.6
 > Released _(May 2, 2022)_
