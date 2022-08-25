@@ -3,6 +3,7 @@
 - [Home](Home)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     - [Release Notes](#release-notes)
+      * [1.8.1](#181)
       * [1.7.6](#176)
       * [1.6.7](#167)
       * [1.5.7](#157)
@@ -12,6 +13,16 @@
 ---
 
 ## Release Notes
+
+### 1.8.1
+> Released 08/25/2022
+
+* USB-PD port performance improvements and bug fixes for some models
+    * applies to units with product codes `21`, `22`, `23`
+* USB fault recovery bugfix
+    * When the USB port would enter protection mode, a single button press would re-enable the port
+        * FIX: USB port is in protection mode, button press goes to off state
+
 
 ### 1.7.6
 > Released 05/02/2022
