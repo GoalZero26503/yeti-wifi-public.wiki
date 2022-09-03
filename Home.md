@@ -54,6 +54,10 @@ The ideal conditions for storing your Yeti are in a cool, dry area out of direct
 
 Many users with 230V Yeti models have reported that their unit shows as a 120V model in the Yeti App. Goal Zero is aware of a firmware bug where the inverter type may be misidentified in the model identification. This does not impact the usage of the 230V inverter. The app simply shows the unit with American 120V volt ports and shows the model as "120V" instead of "230V". Goal Zero is working to resolve this issue via a firmware update; meanwhile, there is a workaround if a customer wishes for the correct identification in the Yeti App.
 
+**UPDATE 8/24/2022**
+
+We have resolved the above bug in firmware, it will be released in a future firmware update.
+
 ##### Workaround
 
 1. [Unpair the Yeti from the Yeti App](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App#unpair-device)
