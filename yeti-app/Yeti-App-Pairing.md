@@ -139,7 +139,7 @@ Tap **ADD NEW YETI**
 
 If the Yeti was connected to a network via Anywhere Connect and has lost connection, it will enter CONNECTING (a.k.a. RECONNECT) mode where it will scan and try to connect to its known networks.
 
-> 💡 NOTE: Your Yeti is able to store up to 3 different networks. When you connect your Yeti to your home network, the configuration is stored on device. If you take your Yeti to another location (another home, vacation spot, etc.) and connect the Yeti to the network there, the Yeti will have both networks stored on device. So you could take your location to both locations without needing to re-pair every time. Keep reading to learn how to get reconnected to a saved network without repeating the App Pairing Steps.
+> 💡 NOTE: Your Yeti is able to store up to 3 different networks. Read more.
 
 If the Yeti is unable to reconnect to our Goal Zero App servers for 10 hours while in CONNECTING mode, the Wi-Fi will be disabled to stop using excess battery. To get reconnected, ensure your network is back online and within range of your Yeti. A simple press of the Wireless Button will re-enable the Wi-Fi of the Yeti which will turn it back on into CONNECTING mode.
 
