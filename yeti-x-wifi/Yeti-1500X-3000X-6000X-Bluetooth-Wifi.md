@@ -12,6 +12,7 @@ The Yeti 1500X, 3000X, 6000X come equipped with a wireless module which augments
           + [Anywhere Connect](#anywhere-connect)
             - [What Anywhere Connect Can Do](#what-anywhere-connect-can-do)
             - [What Anywhere Connect Can Not Do](#what-anywhere-connect-can-not-do)
+            - [Number of networks the Yeti can save](#number-of-networks-the-yeti-can-save)
         * [Yeti Wireless Status Types](#yeti-wireless-status-types)
           + [OFF](#off)
           + [PAIRING](#pairing)
@@ -57,6 +58,12 @@ Use Direct Connect to monitor your Yeti while off the grid, i.e. while camping. 
 * Monitor Energy Usage History
 * The Yeti does not provide an Internet Connection
 * The Yeti will not enter sleep mode while Wifi is enabled
+
+#### Number of Networks the Yeti Can Save
+
+Your Yeti can save up to 3 different network configurations. For example, When you connect your Yeti to your home network, the configuration is stored on device. If you take your Yeti to another location (another home, vacation spot, etc.) and connect the Yeti to the network there, the Yeti will have both networks stored on device. So you could take your Yeti to both locations without needing to re-pair every time. If you connect to a fourth network, the network that was used longest ago will be forgotten.
+
+To erase the saved network configurations, you can perform a Factory Reset.
 
 ### Anywhere Connect
 
