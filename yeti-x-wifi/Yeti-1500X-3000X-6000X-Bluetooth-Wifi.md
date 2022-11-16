@@ -59,12 +59,6 @@ Use Direct Connect to monitor your Yeti while off the grid, i.e. while camping. 
 * The Yeti does not provide an Internet Connection
 * The Yeti will not enter sleep mode while Wifi is enabled
 
-#### Number of Networks the Yeti Can Save
-
-Your Yeti can save up to 3 different network configurations. For example, When you connect your Yeti to your home network, the configuration is stored on device. If you take your Yeti to another location (another home, vacation spot, etc.) and connect the Yeti to the network there, the Yeti will have both networks stored on device. So you could take your Yeti to both locations without needing to re-pair every time. If you connect to a fourth network, the network that was used longest ago will be forgotten.
-
-To erase the saved network configurations, you can perform a Factory Reset.
-
 ### Anywhere Connect
 
 Use Anywhere Connect to monitor your Yeti while away from home. Connect your Yeti to an Internet-Connected Wifi network (i.e. your home Wifi).
@@ -88,6 +82,12 @@ Use Anywhere Connect to monitor your Yeti while away from home. Connect your Yet
 #### What Anywhere Connect Can Not Do
 
 * The Yeti will not enter sleep mode while Wifi is enabled
+
+#### Number of Networks the Yeti Can Save
+
+Your Yeti can save up to 3 different network configurations. For example, When you connect your Yeti to your home network, the configuration is stored on device. If you take your Yeti to another location (another home, vacation spot, etc.) and connect the Yeti to the network there, the Yeti will have both networks stored on device. So you could take your Yeti to both locations without needing to re-pair every time. If you connect to a fourth network, the network that was used longest ago will be forgotten.
+
+To erase the saved network configurations, you can perform a [Factory Reset](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#factory-reset).
 
 ## Yeti Wireless Status Types
 
@@ -218,3 +218,9 @@ Find out more in the [App Pairing Guide](https://github.com/GoalZero26503/yeti-w
 ### Why can't I select Bluetooth When using Direct Connect?
 
 Bluetooth is currently only used while setting up Anywhere Connect to simplify the pairing process. It allows us to find a nearby Yeti from within the App making it so the user doesn't have to go to the Phone's settings to find a Yeti and enter a password. It's possible that Direct Connect via Bluetooth will be available at a future date.
+
+### Why is my Yeti disconnected?
+
+If your Yeti is out of Wi-Fi range of your network router, the Yeti may be having a hard time getting a good enough connection. Ensure your Yeti is within 2 rooms away from your network router. If the Yeti gets disconnected from your network, it will go to CONNECTING mode where it will search and retry connecting to any discovered known networks. If the Yeti is unable to find a known network for 10 hours, the Wi-Fi will be disabled to preserve battery.
+
+> 💡 Your Yeti can save up to 3 different network configurations. [Read more about this feature here](#number-of-networks-the-yeti-can-save).
