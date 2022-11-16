@@ -145,6 +145,10 @@ If the Yeti is unable to reconnect to our Goal Zero App servers for 10 hours whi
 
 If you find that when you turn on the Yeti's Wi-Fi that it's in PAIRING mode, try the following:
 
-1. Hold the Wireless Button for ~3 seconds until it beeps or the blinking pattern changes on the Yeti's display.
+1. Hold the Wireless Button for about 4 seconds until it beeps or the blinking pattern changes on the Yeti's display.
+
+<p align="center"><img width="550px" alt="BUTTON_SWITCH_WIFI_MODE" src="https://user-images.githubusercontent.com/34353392/119585447-f4c94d80-bd87-11eb-8c04-88bb6658365e.png"></p>
 
 The Yeti will change from PAIRING mode to CONNECTING mode. As long as your network is connected to the Internet and within range of the Yeti's Wi-Fi, the Yeti should be able to get reconnected to the Goal Zero App servers.
+
+If the above steps don't resolve your connection issue, you may need to repeat the [App Pairing Steps](#Anywhere-Connect-with-Wifi).
