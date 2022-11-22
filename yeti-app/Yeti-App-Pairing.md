@@ -157,6 +157,6 @@ If you find that when you turn on the Yeti's Wi-Fi that it's in [PAIRING mode](h
 
 <p align="center"><img width="550px" alt="BUTTON_SWITCH_WIFI_MODE" src="https://user-images.githubusercontent.com/34353392/119585447-f4c94d80-bd87-11eb-8c04-88bb6658365e.png"></p>
 
-The Yeti will change from PAIRING mode to CONNECTING mode. As long as your network is connected to the Internet and within range of the Yeti's Wi-Fi, the Yeti should be able to get reconnected to your home network and the Goal Zero App servers.
+The Yeti will change from PAIRING mode to CONNECTING mode. As long as your network is connected to the Internet and within range of the Yeti's Wi-Fi, the Yeti should be able to get reconnected to your home network and the Goal Zero App servers and will should update in the app as CONNECTED.
 
 If the above steps don't resolve your connection issue, you may need to repeat the [App Pairing Steps](#Anywhere-Connect-with-Wifi).
