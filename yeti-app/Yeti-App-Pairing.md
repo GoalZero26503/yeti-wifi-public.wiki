@@ -141,14 +141,22 @@ If the Yeti was connected to a network via Anywhere Connect and has lost connect
 
 > 💡 NOTE: Your Yeti is able to store up to 3 different networks. [Read more](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#number-of-networks-the-yeti-can-save).
 
-If the Yeti is unable to reconnect to our Goal Zero App servers for 10 hours while in CONNECTING mode, the Wi-Fi will be disabled to stop using excess battery. To get reconnected, ensure your network is back online and within range of your Yeti. A simple press of the Wireless Button will re-enable the Wi-Fi of the Yeti which will turn it back on into CONNECTING mode.
+If the Yeti is unable to reconnect to our Goal Zero App servers for 10 hours while in CONNECTING mode, the Wi-Fi will be disabled to stop using excess battery. If the Yeti's Wi-Fi is currently off, to get reconnected, ensure your home network is back online and within range of your Yeti. A simple press of the Wireless Button will re-enable the Wi-Fi.
 
-If you find that when you turn on the Yeti's Wi-Fi that it's in PAIRING mode, try the following:
+<p align="center"><img width="550px" alt="BUTTON_WIFI_TOGGLE_ON_OFF" src="https://user-images.githubusercontent.com/34353392/119585651-55588a80-bd88-11eb-9dab-36e517c29bed.png"></p>
+
+The Yeti's Wi-Fi will turn back on into [CONNECTING mode](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#wifi-connecting).
+
+<p align="center"><img width="550px" alt="Wi-Fi Connecting Mode Indication" src="https://user-images.githubusercontent.com/34353392/119583799-98186380-bd84-11eb-854d-80cb60f8960a.gif"></p>
+
+> 📷 Wi-Fi Connecting Mode Indication – Yeti is searching for, or trying to connect to, a known network
+
+If you find that when you turn on the Yeti's Wi-Fi that it's in [PAIRING mode](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#pairing), try the following:
 
 1. Hold the Wireless Button for about 4 seconds until it beeps or the blinking pattern changes on the Yeti's display.
 
 <p align="center"><img width="550px" alt="BUTTON_SWITCH_WIFI_MODE" src="https://user-images.githubusercontent.com/34353392/119585447-f4c94d80-bd87-11eb-8c04-88bb6658365e.png"></p>
 
-The Yeti will change from PAIRING mode to CONNECTING mode. As long as your network is connected to the Internet and within range of the Yeti's Wi-Fi, the Yeti should be able to get reconnected to the Goal Zero App servers.
+The Yeti will change from PAIRING mode to CONNECTING mode. As long as your network is connected to the Internet and within range of the Yeti's Wi-Fi, the Yeti should be able to get reconnected to your home network and the Goal Zero App servers.
 
 If the above steps don't resolve your connection issue, you may need to repeat the [App Pairing Steps](#Anywhere-Connect-with-Wifi).
