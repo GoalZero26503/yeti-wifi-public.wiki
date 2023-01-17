@@ -3,6 +3,7 @@
 - [Home](Home)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     - [Release Notes](#release-notes)
+      * [1.8.6](#186)
       * [1.8.1](#181)
       * [1.7.6](#176)
       * [1.6.7](#167)
@@ -13,6 +14,12 @@
 ---
 
 ## Release Notes
+
+### 1.8.6
+> Released 01/17/2023
+
+* Supports Yeti Link Upgrade to Firmware v1.8.4
+* *Users can skip this update if they do not have a Yeti Link installed*
 
 ### 1.8.1
 > Released 08/25/2022
