@@ -24,11 +24,20 @@
 * **Yeti Link v1.8.4**
     * Fixes bug restoring saved mode after reboot
 	  * Adds support for vehicles with Smart Alternators 
+	  * Adds detection/protection for bad cabling in Tank mode
+
+
+### 1.8.0
+> Released _(Aug 25, 2022)_
+
+* _Wireless module support for Yeti X model firmware upgrades_
+* _Users with Legacy Yeti 1400/3000 models may skip this update_
 
 ### 1.7.6
 > Released _(May 2, 2022)_
 
 - _Support for v176 Yeti X Battery Shutdown_
+* _Users with Legacy Yeti 1400/3000 models may skip this update_
 
 ### 1.6.7
 > Released _(October 18, 2021)_
