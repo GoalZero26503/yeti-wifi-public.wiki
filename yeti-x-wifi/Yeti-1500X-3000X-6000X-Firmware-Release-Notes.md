@@ -22,8 +22,8 @@
 * *Users can skip this update if they do not have a Yeti Link installed*
 * **Yeti Link v1.8.4**
     * Fixes bug restoring saved mode after reboot
-	  * Adds support for vehicles with Smart Alternators
-	  * Adds detection/protection for bad cabling in Tank mode
+    * Adds support for vehicles with Smart Alternators
+    * Adds detection/protection for bad cabling in Tank mode
 
 ### 1.8.0
 > Released 08/25/2022
