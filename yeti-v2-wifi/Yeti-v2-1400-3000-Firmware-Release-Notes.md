@@ -21,6 +21,9 @@
 
 * Supports Yeti Link Upgrade to Firmware v1.8.4
 * *Users can skip this update if they do not have a Yeti Link installed*
+* **Yeti Link v1.8.4**
+    * Fixes bug restoring saved mode after reboot
+	  * Adds support for vehicles with Smart Alternators 
 
 ### 1.7.6
 > Released _(May 2, 2022)_
