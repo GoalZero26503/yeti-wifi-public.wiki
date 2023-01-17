@@ -1,15 +1,15 @@
 # Yeti 1500X/3000X/6000X Firmware Release Notes
 
-- [Home](Home)
-  * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
-    - [Release Notes](#release-notes)
-      * [1.8.6](#186)
-      * [1.8.1](#181)
-      * [1.7.6](#176)
-      * [1.6.7](#167)
-      * [1.5.7](#157)
-      * [1.3.0](#130)
-      * [1.2.1 (Launch Firmware)](#121--launch-firmware-)
+> Table of Contents
+
+- [Release Notes](#release-notes)
+  - [1.8.6](#186)
+  - [1.8.0](#180)
+  - [1.7.6](#176)
+  - [1.6.7](#167)
+  - [1.5.7](#157)
+  - [1.3.0](#130)
+  - [1.2.1 (Launch Firmware)](#121-launch-firmware)
 
 ---
 
