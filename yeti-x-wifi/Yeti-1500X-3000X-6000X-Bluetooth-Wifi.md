@@ -56,7 +56,7 @@ Use Direct Connect to monitor your Yeti while off the grid, i.e. while camping. 
 * Phone must be connected to the Yeti's Wifi SSID
 * Direct Connect via Bluetooth
 * Monitor Energy Usage History
-* The Yeti does not provide an Internet Connection
+* ⚠️ <ins>The Yeti does not provide an Internet Connection</ins>
 * The Yeti will not enter sleep mode while Wifi is enabled
 
 ### Anywhere Connect
