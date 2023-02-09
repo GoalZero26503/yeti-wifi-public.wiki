@@ -1,3 +1,6 @@
+
+- [Back to Home](../Home.md)
+
 # Yeti 1500X/3000X/6000X Lockup Recovery
 
 If your Yeti is exhibiting any of the following behaviors, it's likely that an internal communication bus has locked up or a communications cable has been disconnected.

@@ -29,19 +29,20 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
 ## FAQ
 
 - [Yeti 1500X/3000X/6000X](#Yeti-1500X-3000X-6000X)
-  + [What should I do if I don't plan to use my Yeti at all for an extended period?](#what-should-i-do-if-i-dont-plan-to-use-my-yeti-at-all-for-an-extended-period)
-  + [Why is my 230V Yeti showing as a 120V model in the Yeti App?](#why-is-my-230v-yeti-showing-as-a-120v-model-in-the-yeti-app)
-  + [Yeti-X Firmware Updates](#Yeti-X-Firmware-Updates)
-    * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
-  + [Energy Usage History](Energy-History-Feature#faq)
-  + [Charging Profiles](#charging-profiles)
-    * [How do I change the Charging Profile?](e#how-do-i-change-the-charging-profile)
-    * [Why can't I toggle to the Custom Profile using the buttons?](#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
-  - [Yeti Lithium With WiFi (1400/3000)](yeti-lithium-wifi-wifi-1400-3000)
-  + [Yeti-v2 Firmware Updates](#Yeti-v2-Firmware-Updates)
-    * [Why is my Yeti 1400/3000 Battery outline blinking?](#why-is-my-yeti-14003000-battery-outline-blinking)
+    + [What should I do if I don't plan to use my Yeti at all for an extended period?](#what-should-i-do-if-i-dont-plan-to-use-my-yeti-at-all-for-an-extended-period)
+    + [Why is my 230V Yeti showing as a 120V model in the Yeti App?](#why-is-my-230v-yeti-showing-as-a-120v-model-in-the-yeti-app)
+    + [My yeti is unresponsive](#my-yeti-is-unresponsive)
+    + [Yeti-X Firmware Updates](#Yeti-X-Firmware-Updates)
+      * [Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
+    + [Energy Usage History](Energy-History-Feature#faq)
+    + [Charging Profiles](#charging-profiles)
+        * [How do I change the Charging Profile?](e#how-do-i-change-the-charging-profile)
+        * [Why can't I toggle to the Custom Profile using the buttons?](#why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
+- [Yeti Lithium With WiFi (1400/3000)](yeti-lithium-wifi-wifi-1400-3000)
+    + [Yeti-v2 Firmware Updates](#Yeti-v2-Firmware-Updates)
+        * [Why is my Yeti 1400/3000 Battery outline blinking?](#why-is-my-yeti-14003000-battery-outline-blinking)
 - [Yeti Link](#Yeti-Link)
-    * [How do I update the Yeti Link firmware](#how-do-i-update-the-yeti-link-firmware)
+    * [How do I update the Yeti Link firmware](#how-do-i-update-the-yeti-link-firmware)()
 
 ### Yeti 1500X/3000X/6000X
 
@@ -57,6 +58,16 @@ Many users with 230V Yeti models have reported that their unit shows as a 120V m
 **UPDATE 8/24/2022**
 
 We have resolved the above bug in firmware, it will be released in a future firmware update.
+
+#### My Yeti is unresponsive
+
+When a yeti is unresponsive, this means it may be exhibiting one or more of the following symptoms:
+
+1. Does not respond to any button presses
+2. Battery always shows as 0% and the BATTERY EXCLAMATION (BATT_EXCLAIM) Icon is blinking
+3. The blue Charging LED is stuck on or stuck blinking and there is no power source plugged into the Yeti inputs.
+
+If this is the case. You may refer to [this guide](yeti-x-wifi/Yeti-1500X-3000X-6000X-Lockup-recovery.md) to attempt to recover the Yeti to normal behavior.
 
 ##### Workaround
 
