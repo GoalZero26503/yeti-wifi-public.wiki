@@ -14,25 +14,25 @@ Here are the recommended order of operations to recover the unit to normal behav
 ### Remove top lid screws
 
 - Remove the two screws on each green handle using a 5/32 Allen wrench.
-    - ![Yeti-1500X-3000X-6000X-remove-lid-top-screws-instruction-image](https://user-images.githubusercontent.com/3385153/217908510-f33d8be6-60de-4ff6-8cb3-b40e7739afd3.jpg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908510-f33d8be6-60de-4ff6-8cb3-b40e7739afd3.jpg" width="300px" alt="Yeti-1500X-3000X-6000X-remove-lid-top-screws-instruction-image" /></p>
 
 
 ### Remove top lid handles
 
 - Once all four screws are removed the handles can be removed.
-    - ![Yeti-1500X-3000X-6000X-remove-lid-handles-image](https://user-images.githubusercontent.com/3385153/217908494-5f342bc2-dbbd-4608-83f4-ca101e4a3a66.jpg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908494-5f342bc2-dbbd-4608-83f4-ca101e4a3a66.jpg" width="300px" alt="Yeti-1500X-3000X-6000X-remove-lid-handles-image" /></p>
 
 ### Carefully move the lid
 
 - Once the screws and handles are removed the top of the product can be lifted off exposing the internal components.
     - ⚠️ NOTE: Care must be taken that when lifting the top off the Yeti X that the wires and cables not be excessively pulled as the connectors can be damaged.
-    - ![Yeti-1500X-3000X-6000X-carefully-move-lid-image](https://user-images.githubusercontent.com/3385153/217908489-3cb428d5-d22d-45d3-959f-feca118e520b.jpg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908489-3cb428d5-d22d-45d3-959f-feca118e520b.jpg" width="300px" alt="Yeti-1500X-3000X-6000X-carefully-move-lid-image" /></p>
 
 ### Disconnect charge controller communications cable
 
 - You should now have access to the Charge Controller I2C communications cable
 - Disconnect the cable from the Display Board.
-    - ![Yeti-1500X-3000X-6000X-BMS-I2C-Connect](https://user-images.githubusercontent.com/3385153/217908496-676157e7-fb70-4259-b180-dab257bdb8ec.jpeg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908496-676157e7-fb70-4259-b180-dab257bdb8ec.jpeg" width="300px" alt="Yeti-1500X-3000X-6000X-BMS-I2C-Connect" /></p>
 
 ### Observe for normal function
 
@@ -52,7 +52,7 @@ Here are the recommended order of operations to recover the unit to normal behav
 - If disconnecting and reconnecting the communications cable didn't resolve the symptoms, you'll need to try a complete reset of the charge controller.
 - Disconnect the communications cable once again.
 - Now disconnect power to the Charge Controller
-    - ![Yeti-1500X-3000X-6000X-Charge-Controller-Power-Connect](https://user-images.githubusercontent.com/3385153/217908509-31a6403c-6499-4d07-aa59-d08cfa030d5f.jpeg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908509-31a6403c-6499-4d07-aa59-d08cfa030d5f.jpeg" width="300px" alt="Yeti-1500X-3000X-6000X-Charge-Controller-Power-Connect" /></p>
 - Wait 30 seconds
 - Reconnect the power to the Charge Controller
 - Reconnect the Charge Controller I2C communications cable back to the Display Board
@@ -74,7 +74,7 @@ Here are the recommended order of operations to recover the unit to normal behav
 
 - If disconnecting Charge Controller communications and resetting the Charge Controller didn't resolve the symptoms, you'll need to try disconnecting the Battery (BMS) I2C Communications cable.
 - Disconnect the battery communications cable
-    - ![Yeti-1500X-3000X-6000X-BMS-I2C-Connect](https://user-images.githubusercontent.com/3385153/217908496-676157e7-fb70-4259-b180-dab257bdb8ec.jpeg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908496-676157e7-fb70-4259-b180-dab257bdb8ec.jpeg" width="300px" alt="Yeti-1500X-3000X-6000X-BMS-I2C-Connect" /></p>
 
 ### Observe for normal function
 
@@ -93,11 +93,11 @@ Here are the recommended order of operations to recover the unit to normal behav
 
 - If the above steps have not resolved the symptoms, you'll need to try a complete reset of the display board.
 - Disconnect the charge controller communications cable from the display board
-    - ![Yeti-1500X-3000X-6000X-5G-Charge-Controller-I2C-Connect](https://user-images.githubusercontent.com/3385153/217908502-750b85c5-5481-4b21-bdc4-fdaa01ef9f2e.jpeg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908502-750b85c5-5481-4b21-bdc4-fdaa01ef9f2e.jpeg" width="300px" alt="Yeti-1500X-3000X-6000X-5G-Charge-Controller-I2C-Connect" /></p>
 - Disconnect the battery communications cable from the display board
-    - ![Yeti-1500X-3000X-6000X-BMS-I2C-Connect](https://user-images.githubusercontent.com/3385153/217908496-676157e7-fb70-4259-b180-dab257bdb8ec.jpeg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908496-676157e7-fb70-4259-b180-dab257bdb8ec.jpeg" width="300px" alt="Yeti-1500X-3000X-6000X-BMS-I2C-Connect" /></p>
 - Now, disconnect the power to the display board
-    - ![Yeti-1500X-3000X-6000X-Display-Board-Power-Connect](https://user-images.githubusercontent.com/3385153/217908506-cc25be57-0b7a-4957-91cf-daaad8429df2.jpeg)
+    - <p><img src="https://user-images.githubusercontent.com/3385153/217908506-cc25be57-0b7a-4957-91cf-daaad8429df2.jpeg" width="300px" alt="Yeti-1500X-3000X-6000X-Display-Board-Power-Connect" /></p>
 - Wait 30 seconds
 - Reconnect power to the display board
     - The display should show 0% and the BATTERY EXCLAMATION icon should blink
