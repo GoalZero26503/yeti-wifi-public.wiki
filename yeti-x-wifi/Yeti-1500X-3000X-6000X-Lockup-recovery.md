@@ -1,5 +1,5 @@
 
-- [Back to Home](../Home.md)
+- [Back to Home](Home)
 
 # Yeti 1500X/3000X/6000X Lockup Recovery
 
@@ -31,7 +31,7 @@ Here are the recommended order of operations to recover the unit to normal behav
 
 - You should now have access to the Charge Controller I2C communications cable
 - Disconnect the cable from the Display Board.
-    - ![](charge ../assets/images/Yeti-1500X-3000X-6000X-5G-Charge-Controller-I2C-Connect.jpeg)
+    - ![](charge Yeti-1500X-3000X-6000X-5G-Charge-Controller-I2C-Connect.jpeg)
 
 ### Observe for normal function
 
