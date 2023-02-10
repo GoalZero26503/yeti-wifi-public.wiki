@@ -38,7 +38,7 @@ Here are the recommended order of operations to recover the unit to normal behav
 
 - You should now have access to the Charge Controller I2C communications cable
 - Disconnect the cable from the Display Board.
-    - <a href="https://user-images.githubusercontent.com/3385153/217908496-676157e7-fb70-4259-b180-dab257bdb8ec.jpeg"><img src="https://user-images.githubusercontent.com/3385153/217908496-676157e7-fb70-4259-b180-dab257bdb8ec.jpeg" width="300px" alt="Yeti-1500X-3000X-6000X-BMS-I2C-Connect" /></a>
+    - <a href="https://user-images.githubusercontent.com/3385153/217908502-750b85c5-5481-4b21-bdc4-fdaa01ef9f2e.jpeg"><img src="https://user-images.githubusercontent.com/3385153/217908502-750b85c5-5481-4b21-bdc4-fdaa01ef9f2e.jpeg" width="300px" alt="Yeti-1500X-3000X-6000X-5G-Charge-Controller-I2C-Connect" /></a>
 
 > 📷 Note: Images can be clicked/tapped to view larger
 
