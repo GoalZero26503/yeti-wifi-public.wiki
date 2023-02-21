@@ -59,16 +59,6 @@ Many users with 230V Yeti models have reported that their unit shows as a 120V m
 
 We have resolved the above bug in firmware, it will be released in a future firmware update.
 
-#### My Yeti is unresponsive
-
-When a yeti is unresponsive, this means it may be exhibiting one or more of the following symptoms:
-
-1. Does not respond to any button presses
-2. Battery always shows as 0% and the BATTERY EXCLAMATION (BATT_EXCLAIM) Icon is blinking
-3. The blue Charging LED is stuck on or stuck blinking and there is no power source plugged into the Yeti inputs.
-
-If this is the case. You may refer to [this guide](yeti-1500X-3000X-6000X-Lockup-recovery) to attempt to recover the Yeti to normal behavior.
-
 ##### Workaround
 
 1. [Unpair the Yeti from the Yeti App](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App#unpair-device)
@@ -83,6 +73,18 @@ If this is the case. You may refer to [this guide](yeti-1500X-3000X-6000X-Lockup
     1. If you ever change between Direct/Anywhere connect or unpair/re-pair, you will need to enable the AC port during the setup.
 
 > NOTE: Supported on Yeti 1500X/3000X/6000X running firmware v1.5.7 or newer.
+
+
+#### My Yeti is unresponsive
+
+When a yeti is unresponsive, this means it may be exhibiting one or more of the following symptoms:
+
+1. Does not respond to any button presses
+2. Battery always shows as 0% and the BATTERY EXCLAMATION (BATT_EXCLAIM) Icon is blinking
+3. The blue Charging LED is stuck on or stuck blinking and there is no power source plugged into the Yeti inputs.
+
+If this is the case. You may refer to [this guide](yeti-1500X-3000X-6000X-Lockup-recovery) to attempt to recover the Yeti to normal behavior.
+
 
 ### Yeti X Firmware Updates
 
