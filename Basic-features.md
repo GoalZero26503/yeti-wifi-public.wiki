@@ -2,11 +2,21 @@
 
 # Features
 
-* [Welcome](#welcome-screen)
-* [Provisioning Wizard](#provisioning-wizard)
+<details>
+<summary><a href="(#welcome-screen)">Welcome</a></summary>
+
+</details>
+
+<details>
+<summary><a href="(#provisioning-wizard)">Provisioning Wizard</a></summary>
+
    * [Pairing](#pairing)
    * [Connection](#connection)
-* [Sidebar](#sidebar)
+</details>
+
+<details>
+<summary><a href="(#sidebar)">Sidebar</a></summary>
+
    * [All devices](#all-devices)
    * [Account](#account)
       * [Reset Password]()
@@ -19,7 +29,11 @@
       * [Terms and Conditions]()
       * [Privacy Policy]()   
    * [Help](#help)
-* [Power stations](#power-stations)
+</details>
+
+<details>
+<summary><a href="(#power-stations)">Power stations</a></summary>
+
    * [Dashboard](#dashboard)
    * [Charging Profiles](#charging-profile-settings)
       * [Custom Charging Profile](#custom-charging-profile)
@@ -32,9 +46,8 @@
    * [Connected Accessories]()
    * [Restart Device]()
    * [Unpair Device](#unpair-device) 
+</details>
 
-<details>
-<summary><h3>Welcome Screen</h3></summary>
 # Welcome Screen
 
 The Welcome Screen is shown the first time the app is used and the phone has never been paired with any Yetis.
@@ -42,8 +55,7 @@ The Welcome Screen is shown the first time the app is used and the phone has nev
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120540248-b6deb180-c3a5-11eb-8b5e-afbe3c93319b.png'></p>
 </details>
 
-<details>
-<summary><h3>Provisioning Wizard</h3></summary>
+# Provisioning Wizard
 
 The Pairing Wizard is a sequence of screens used to setup a pair between the mobile device and the Yeti.
 
@@ -96,10 +108,7 @@ The user should be able to find the network in the dropdown if it's broadcasting
 
 If the network says "(saved)" at the end, this means the Yeti already has a password stored for this network and the user won't have to enter the password again if "Re-use saved password" is checked.
 
-</details>
-
-<details>
-<summary><h3>Sidebar</h3></summary>
+# Sidebar
 
 The Sidebar lists all the devices paired with the Mobile Device. Each Yeti will show it's connection status, name, model, and the timestamp for the last update received from the unit.
 
@@ -109,10 +118,7 @@ From the Sidebar, the user can navigate to the [All Notifications Screen](#all-n
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120551093-e1833700-c3b2-11eb-8873-fd3786c59e34.png'></p>
 
-</details>
-
-<details>
-<summary><h3>Power Stations</h3></summary>
+# Power Stations
 
 The user can also tap any Yeti in the list to navigate to the [Yeti's Dashboard](#dashboard) for a detailed view of the Yeti's status.
 ### Dashboard
@@ -208,5 +214,3 @@ The Help Screen provides links to get more help. There are links to the Goal Zer
 The About Application screen shows additional details about the App, particularly the App Version number. Tapping the App Version number will take the user to the [App Release Notes page](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Release-Notes).
 
 If a Link Firmware update is being installed, some Update data will be shown on this screen, i.e. a message of the current install routine.
-
-</details>
