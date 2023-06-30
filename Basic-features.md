@@ -1,64 +1,49 @@
-# Goal Zero Yeti App
+← [Getting Started](Getting-Started)
 
-The Goal Zero Yeti App enhances the user experience by giving users the flexibility to monitor and control their Yeti from anywhere. It also makes it possible to receive Firmware Updates which continue to bring new features and fixes.
+# Features
 
-- [Home](Home)
-  * Goal Zero Yeti App
-    - [Get the App](#get-the-app)
-    - [App Release Notes](Yeti-App-Release-Notes)
-    - [Notices](#notices)
-      * [5/13/2021 – iOS 14 "Allow Local Network"](#5132021-ios-14-allow-local-network)
-      * [12/14/2018 – iOS 12.1.1 incompatibility](#12142018--ios-1211-incompatibility)
-    - [Welcome Screen](#welcome)
-    - [Pairing Wizard](#pairing-wizard)
-    - [Device Hub](#device-hub)
-        - [All Notifications](#all-notifications)
-    - [Dashboard](#dashboard)
-      - [Energy Usage History](#energy-usage-history)
-      - [Settings](#settings)
-          - [Charging Profile Settings](#charging-profile-settings)
-              - [Custom Charging Profile](#custom-charging-profile)
-          - [Device Information](#device-information)
-          - [Manage Notifications](#manage-notifications)
-          - [Display Settings](#display-settings)
-          - [Firmware Updates](#firmware-updates)
-          - [Unpair Device](#)
-          - [Help](#)
-              - [About Application](#)
-      - [Yeti Notifications Screen](#)
+* [Welcome](#welcome-screen)
+* [Provisioning Wizard](#provisioning-wizard)
+   * [Pairing](#pairing)
+   * [Connection](#connection)
+* [Sidebar](#sidebar)
+   * [All devices](#all-devices)
+   * [Account](#account)
+      * [Reset Password]()
+      * [Log out]()
+      * [Delete Account]()
+   * [App settings]()
+      * [Units]()
+      * [App Version]()
+      * [Rate the App]()
+      * [Terms and Conditions]()
+      * [Privacy Policy]()   
+   * [Help](#help)
+* [Power stations](#power-stations)
+   * [Dashboard](#dashboard)
+   * [Charging Profiles](#charging-profile-settings)
+      * [Custom Charging Profile](#custom-charging-profile)
+   * [Battery](#battery)
+   * [Energy Usage History](#energy-usage-history)
+   * [Settings](#settings)
+      * [Device Information](#device-information)
+   * [Preferences]()
+      * [Manage Notifications](#manage-notifications)
+   * [Connected Accessories]()
+   * [Restart Device]()
+   * [Unpair Device](#unpair-device) 
 
----
-
-## Get the App
-
-* iOS – [Download from the App Store](https://itunes.apple.com/us/app/goal-zero-yeti/id1369567573?mt=8)
-* Android – [Download from the Google Play Store](https://play.google.com/store/apps/details?id=com.goalzero.YetiApp&hl=en_US)
-
-## Notices
-### 5/13/2021 – iOS 14 "Allow Local Network"
-
-In iOS 14, Apple [introduced a security feature](https://support.apple.com/en-us/HT211870) to let users know when an app is trying to access other devices on the network. Goal Zero Yeti App needs to be allowed local network traffic in order to find your Yeti over Wifi and to be able to send the necessary requests to the Goal Zero Yeti App Cloud. If you see the following prompt, be sure to select "OK".
-
-<p align="center"><img src="https://user-images.githubusercontent.com/2783806/118338065-7ab8df00-b4d2-11eb-82f7-6846148e924b.png" width="300px" /></p>
-
-If you are still having trouble and you're not seeing the prompt. It's possible you selected "Don't Allow" when prompted before. You can go to your Phone Settings, scroll to the bottom where all the installed apps are listed and find the Goal Zero app. Ensure "Local Network" is allowed.
-
-<p align="center"><img src="https://user-images.githubusercontent.com/2783806/118338061-78ef1b80-b4d2-11eb-8898-1cee7b6d083b.jpeg" width="300px" /></p>
-
-### 12/14/2018 – iOS 12.1.1 incompatibility
-
-iOS 12.1.1 was released 12/5 and was incompatible with Yeti App 2.1. The fix was released 12/14/18 in Yeti App 2.1.1.
-
-
-## App Screens
-
-### Welcome Screen
+<details>
+<summary><h3>Welcome Screen</h3></summary>
+# Welcome Screen
 
 The Welcome Screen is shown the first time the app is used and the phone has never been paired with any Yetis.
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120540248-b6deb180-c3a5-11eb-8b5e-afbe3c93319b.png'></p>
+</details>
 
-### Pairing Wizard
+<details>
+<summary><h3>Provisioning Wizard</h3></summary>
 
 The Pairing Wizard is a sequence of screens used to setup a pair between the mobile device and the Yeti.
 
@@ -111,18 +96,25 @@ The user should be able to find the network in the dropdown if it's broadcasting
 
 If the network says "(saved)" at the end, this means the Yeti already has a password stored for this network and the user won't have to enter the password again if "Re-use saved password" is checked.
 
-### Device Hub
+</details>
 
-The Device Hub lists all the devices paired with the Mobile Device. Each Yeti will show it's connection status, name, model, and the timestamp for the last update received from the unit.
+<details>
+<summary><h3>Sidebar</h3></summary>
+
+The Sidebar lists all the devices paired with the Mobile Device. Each Yeti will show it's connection status, name, model, and the timestamp for the last update received from the unit.
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120550224-c82dbb00-c3b1-11eb-876f-62ace04e4821.png'></p>
 
-From the Device Hub, the user can navigate to the [All Notifications Screen](#all-notifications) by tapping the Bell icon in the Header.
+From the Sidebar, the user can navigate to the [All Notifications Screen](#all-notifications) by tapping the Bell icon in the Header.
 
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120551093-e1833700-c3b2-11eb-8873-fd3786c59e34.png'></p>
 
-The user can also tap any Yeti in the list to navigate to the [Yeti's Dashboard](#dashboard) for a detailed view of the Yeti's status.
+</details>
 
+<details>
+<summary><h3>Power Stations</h3></summary>
+
+The user can also tap any Yeti in the list to navigate to the [Yeti's Dashboard](#dashboard) for a detailed view of the Yeti's status.
 ### Dashboard
 
 The dashboard is the detailed view of the status of a Yeti.
@@ -216,3 +208,5 @@ The Help Screen provides links to get more help. There are links to the Goal Zer
 The About Application screen shows additional details about the App, particularly the App Version number. Tapping the App Version number will take the user to the [App Release Notes page](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Release-Notes).
 
 If a Link Firmware update is being installed, some Update data will be shown on this screen, i.e. a message of the current install routine.
+
+</details>
