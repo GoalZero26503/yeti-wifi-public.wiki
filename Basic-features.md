@@ -1,4 +1,4 @@
-← [Getting Started](Getting-Started)
+← [Getting Started](https://github.com/GoalZero26503/yeti-wifi-public-staging/wiki/Getting-Started)
 
 # Features
 
