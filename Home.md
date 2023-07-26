@@ -79,7 +79,7 @@ When a yeti is unresponsive, this means it may be exhibiting one or more of the 
 2. Battery always shows as 0% and the BATTERY EXCLAMATION (BATT_EXCLAIM) Icon is blinking
 3. The blue Charging LED is stuck on or stuck blinking and there is no power source plugged into the Yeti inputs.
 
-If this is the case. Please contact Goal Zero Support for assistance
+If this is the case, please contact Goal Zero Support for assistance:
 
 - ✉️ [support@goalzero.com](mailto:support@goalzero.com)
 
