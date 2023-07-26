@@ -55,10 +55,6 @@ The ideal conditions for storing your Yeti are in a cool, dry area out of direct
 
 Many users with 230V Yeti models have reported that their unit shows as a 120V model in the Yeti App. Goal Zero is aware of a firmware bug where the inverter type may be misidentified in the model identification. This does not impact the usage of the 230V inverter. The app simply shows the unit with American 120V volt ports and shows the model as "120V" instead of "230V". Goal Zero is working to resolve this issue via a firmware update; meanwhile, there is a workaround if a customer wishes for the correct identification in the Yeti App.
 
-**UPDATE 8/24/2022**
-
-We have resolved the above bug in firmware, it will be released in a future firmware update.
-
 ##### Workaround
 
 1. [Unpair the Yeti from the Yeti App](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App#unpair-device)
@@ -83,7 +79,9 @@ When a yeti is unresponsive, this means it may be exhibiting one or more of the 
 2. Battery always shows as 0% and the BATTERY EXCLAMATION (BATT_EXCLAIM) Icon is blinking
 3. The blue Charging LED is stuck on or stuck blinking and there is no power source plugged into the Yeti inputs.
 
-If this is the case. You may refer to [this guide](yeti-1500X-3000X-6000X-Lockup-recovery) to attempt to recover the Yeti to normal behavior.
+If this is the case. Please contact Goal Zero Support for assistance
+
+- ✉️ [support@goalzero.com](mailto:support@goalzero.com)
 
 
 ### Yeti X Firmware Updates
