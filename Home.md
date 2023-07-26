@@ -42,7 +42,7 @@ Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here
     + [Yeti-v2 Firmware Updates](#Yeti-v2-Firmware-Updates)
         * [Why is my Yeti 1400/3000 Battery outline blinking?](#why-is-my-yeti-14003000-battery-outline-blinking)
 - [Yeti Link](#Yeti-Link)
-    * [How do I update the Yeti Link firmware](#how-do-i-update-the-yeti-link-firmware)()
+    * [How do I update the Yeti Link firmware](#how-do-i-update-the-yeti-link-firmware)
 
 ### Yeti 1500X/3000X/6000X
 
