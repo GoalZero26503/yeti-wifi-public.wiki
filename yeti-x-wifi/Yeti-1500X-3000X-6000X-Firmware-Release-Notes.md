@@ -3,8 +3,9 @@
 > Table of Contents
 
 - [Release Notes](#release-notes)
-  - [1.8.6](#186)
+  <!-- - [1.8.6](#186)
   - [1.8.0](#180)
+  -->
   - [1.7.6](#176)
   - [1.6.7](#167)
   - [1.5.7](#157)
@@ -14,6 +15,8 @@
 ---
 
 ## Release Notes
+
+<!--
 
 ### 1.8.6
 > Released 01/17/2023
@@ -34,6 +37,7 @@
     * When the USB port would enter protection mode, a single button press would re-enable the port
         * FIX: USB port is in protection mode, button press goes to off state
 
+-->
 
 ### 1.7.6
 > Released 05/02/2022
