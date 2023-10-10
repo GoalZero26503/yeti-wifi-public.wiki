@@ -3,6 +3,9 @@
 Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here detailing Yeti and Yeti App behavior to help answer some frequently asked questions.
 
 * Home
+  * [Yeti PRO 4000](Yeti-PRO-4000)
+    + [Product Page](https://www.goalzero.com/products/yeti-pro-4000-power-station)
+    + [Firmware Release Notes](Yeti-PRO-4000-Firmware-Release-Notes)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     + [Product Pages](Yeti-1500X-3000X-6000X/#product-pages)
     + [Firmware Release Notes](Yeti-1500X-3000X-6000X-Firmware-Release-Notes)
