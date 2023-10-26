@@ -1,6 +1,20 @@
+# Goal Zero Yeti App Help Guide
+
+Welcome to the Goal Zero App Help Guide. You'll find some useful resources here detailing Device and App behavior to help answer some frequently asked questions.  
+
+<!--
+
 # Goal Zero Power App Help Guide
 
-Welcome to the Goal Zero Power App Help Guide. You'll find some useful resources here detailing Product and App behavior to help answer some frequently asked questions.
+
+Welcome to the Goal Zero Power App Help Guide. You'll find some useful resources here detailing Device and App behavior to help answer some frequently asked questions.  
+
+### Power in the palm of you hand
+The newly redesigned Goal Zero Power App comes with exciting upgrades and a fresh new look! From the convenience of anywhere, you can monitor and control your Goal Zero devices, get insights into power usage, update custom settings, and more—all from your phone, whether you’re 2 feet or 2,000 miles away. 
+
+To learn more or about the Goal Zero Power App, visit our website [Goal Zero Power App](https://www.goalzero.com/pages/yeti-power-app-4)
+
+--> 
 
 * Home
   * [Yeti PRO 4000](Yeti-PRO-4000)
