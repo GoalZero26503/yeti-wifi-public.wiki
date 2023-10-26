@@ -1,6 +1,6 @@
-# Goal Zero Yeti Help Guide
+# Goal Zero Power App Help Guide
 
-Welcome to the Goal Zero Yeti Help Guide. You'll find some useful resources here detailing Yeti and Yeti App behavior to help answer some frequently asked questions.
+Welcome to the Goal Zero Power App Help Guide. You'll find some useful resources here detailing Product and App behavior to help answer some frequently asked questions.
 
 * Home
   * [Yeti PRO 4000](Yeti-PRO-4000)
