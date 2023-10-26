@@ -2,20 +2,6 @@
 
 Welcome to the Goal Zero Yeti App Help Guide. You'll find some useful resources here detailing Device and App behavior to help answer some frequently asked questions.  
 
-<!--
-
-# Goal Zero Power App Help Guide
-
-
-Welcome to the Goal Zero Power App Help Guide. You'll find some useful resources here detailing Device and App behavior to help answer some frequently asked questions.  
-
-### Power in the palm of you hand
-The newly redesigned Goal Zero Power App comes with exciting upgrades and a fresh new look! From the convenience of anywhere, you can monitor and control your Goal Zero devices, get insights into power usage, update custom settings, and more—all from your phone, whether you’re 2 feet or 2,000 miles away. 
-
-To learn more or about the Goal Zero Power App, visit our website [Goal Zero Power App](https://www.goalzero.com/pages/yeti-power-app-4)
-
---> 
-
 * Home
   * [Yeti PRO 4000](Yeti-PRO-4000)
     + [Product Page](https://www.goalzero.com/products/yeti-pro-4000-power-station)
@@ -139,3 +125,28 @@ The Yeti will try to resolve the update every 2 hours if it's in this state. As 
 ### How do I update the Yeti Link firmware
 
 [See the Yeti Link Firmware Updates Guide](yeti-link-firmware-updates).
+
+
+<!--
+
+# Goal Zero Power App Help Guide
+
+Welcome to the Goal Zero Power App Help Guide. You'll find some useful resources here detailing Device and App behavior to help answer some frequently asked questions.  
+
+The newly redesigned Goal Zero Power App comes with exciting upgrades and a fresh new look! For your convenience-all from your phone, whether you're 2 feet or 2,000 miles away:  
+
+* Monitor and control your Goal Zero devices from anywhere in the world 
+* Get real-time notifications about your device's power usage 
+* Customize device settings 
+* Compatible with the new Haven and Escape Ecosystems 
+* Get firmware updates with new features and fixes 
+* Check battery levels and information 
+* Track power input and output 
+* Stay connected with the Goal Zero community to get tips and advice from other users 
+
+Learn More on our website [Goal Zero Power App](https://www.goalzero.com/pages/yeti-power-app-4)
+
+--> 
+
+
+
