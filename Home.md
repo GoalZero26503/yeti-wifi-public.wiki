@@ -4,7 +4,7 @@ Welcome to the Goal Zero Yeti App Help Guide. You'll find some useful resources 
 
 ## App
 
-  * [App Features](Yeti-App)
+  * [App Features](App-Features)
     + [Pairing](Yeti-App-Pairing)
   * [App Release Notes](Yeti-App-Release-Notes)
   * [App Notices](App-Notices) 
