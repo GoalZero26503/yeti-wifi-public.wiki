@@ -1,12 +1,12 @@
-Yeti App
+App Features
 
 
-# Goal Zero Yeti App
+# Goal Zero App
 
-The Goal Zero Yeti App enhances the user experience by giving users the flexibility to monitor and control their Yeti from anywhere. It also makes it possible to receive Firmware Updates which continue to bring new features and fixes.
+The Goal Zero App enhances the user experience by giving users the flexibility to monitor and control their Yeti from anywhere. It also makes it possible to receive Firmware Updates which continue to bring new features and fixes.
 
 - [Home](Home)
-  * Goal Zero Yeti App
+  * Goal Zero App
     - [Get the App](#get-the-app)
     - [App Release Notes](Yeti-App-Release-Notes)
     - [Notices](#notices)
