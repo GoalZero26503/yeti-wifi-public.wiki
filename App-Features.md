@@ -1,221 +1,229 @@
-App Features
+← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
+# Goal Zero App Features
 
-# Goal Zero App
+The newly redesigned Goal Zero Power App comes with exciting upgrades and a fresh new look! For your convenience-all from your phone, whether you're 2 feet or 2,000 miles away:
 
-The Goal Zero App enhances the user experience by giving users the flexibility to monitor and control their Yeti from anywhere. It also makes it possible to receive Firmware Updates which continue to bring new features and fixes.
+* Monitor and control your Goal Zero devices from anywhere in the world 
+* Get real-time notifications about your device's power usage 
+* Customize device settings 
+* Compatible with the new Haven and Escape Ecosystems 
+* Get firmware updates with new features and fixes 
+* Check battery levels and information 
+* Track power input and output 
+* Stay connected with the Goal Zero community to get tips and advice from other users 
 
-- [Home](Home)
-  * Goal Zero App
-    - [Get the App](#get-the-app)
-    - [App Release Notes](Yeti-App-Release-Notes)
-    - [Notices](#notices)
-      * [5/13/2021 – iOS 14 "Allow Local Network"](#5132021-ios-14-allow-local-network)
-      * [12/14/2018 – iOS 12.1.1 incompatibility](#12142018--ios-1211-incompatibility)
-    - [Welcome Screen](#welcome)
-    - [Pairing Wizard](#pairing-wizard)
-    - [Device Hub](#device-hub)
-        - [All Notifications](#all-notifications)
-    - [Dashboard](#dashboard)
-      - [Energy Usage History](#energy-usage-history)
-      - [Settings](#settings)
-          - [Charging Profile Settings](#charging-profile-settings)
-              - [Custom Charging Profile](#custom-charging-profile)
-          - [Device Information](#device-information)
-          - [Manage Notifications](#manage-notifications)
-          - [Display Settings](#display-settings)
-          - [Firmware Updates](#firmware-updates)
-          - [Unpair Device](#)
-          - [Help](#)
-              - [About Application](#)
-      - [Yeti Notifications Screen](#)
+Learn More on our website [Goal Zero Power App](https://www.goalzero.com/pages/yeti-power-app-4)
 
----
+<details>
+<summary><a href="#welcome-screen">Welcome</a></summary>
 
-## Get the App
+</details>
 
-* iOS – [Download from the App Store](https://itunes.apple.com/us/app/goal-zero-yeti/id1369567573?mt=8)
-* Android – [Download from the Google Play Store](https://play.google.com/store/apps/details?id=com.goalzero.YetiApp&hl=en_US)
+<details>
+<summary><a href="#sidebar">Sidebar</a></summary>
 
-## Notices
-### 5/13/2021 – iOS 14 "Allow Local Network"
+   * [Account](#account)
+   * [Notifications](#all-notification)
+   * [App settings](#app-settings)
+   * [Help](#help)
+   * [Devices](#devices)
+</details>
 
-In iOS 14, Apple [introduced a security feature](https://support.apple.com/en-us/HT211870) to let users know when an app is trying to access other devices on the network. Goal Zero Yeti App needs to be allowed local network traffic in order to find your Yeti over Wifi and to be able to send the necessary requests to the Goal Zero Yeti App Cloud. If you see the following prompt, be sure to select "OK".
+<details>
+<summary><a href="#pairing-and-connecting">Pairing and Connecting</a></summary>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/2783806/118338065-7ab8df00-b4d2-11eb-82f7-6846148e924b.png" width="300px" /></p>
+   * [Pairing](#pairing)
+   * [Connecting](#connection)
+</details>
 
-If you are still having trouble and you're not seeing the prompt. It's possible you selected "Don't Allow" when prompted before. You can go to your Phone Settings, scroll to the bottom where all the installed apps are listed and find the Goal Zero app. Ensure "Local Network" is allowed.
+<details>
+<summary><a href="#power-stations">Power stations</a></summary>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/2783806/118338061-78ef1b80-b4d2-11eb-8898-1cee7b6d083b.jpeg" width="300px" /></p>
+   * [Dashboard](#dashboard)
+   * [Charge Profiles](#charge-profiles)
+   * [Battery](#battery)
+   * [Energy Usage History](#energy-usage-history)
+   * [Settings](#settings)
+      * [Firmware Version](#firmware-version)
+      * [Notification Settings](#manage-notifications)   
+      * [Connected Accessories](#connected-accessories)
+   * [Unpair Device](#unpair-device) 
+</details>
 
-### 12/14/2018 – iOS 12.1.1 incompatibility
+# Welcome Screen
 
-iOS 12.1.1 was released 12/5 and was incompatible with Yeti App 2.1. The fix was released 12/14/18 in Yeti App 2.1.1.
+The Welcome Screen is the landing page if the phone has never been paired with any Devices.
 
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/70046517-9e83-4723-aa90-5cafd836dc01'></p>
 
-## App Screens
+From the Welcome Screen, you can connect a new device or navigate to the goalzero.com website to check out all of our products.  
 
-### Welcome Screen
+# Sidebar
 
-The Welcome Screen is shown the first time the app is used and the phone has never been paired with any Yetis.
+The Sidebar lists all the devices paired with the Mobile Device or Account. Each Device will show it's connection status, name, model, and the timestamp for the last sync.
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120540248-b6deb180-c3a5-11eb-8b5e-afbe3c93319b.png'></p>
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/f275d304-6535-44e8-b8aa-9de8d767bc2e'></p>
 
-### Pairing Wizard
+From the Sidebar, you can navigate to the [Account](#account), [Notification Center](#notification-center), [App Settings](#app-settings), and [Help](#help) screens.  After you have connect your device, you can tap on a your device from in the list of devices to navigate to the [Dashboard](#dashboard) for a detailed view of the devices status.
 
-The Pairing Wizard is a sequence of screens used to setup a pair between the mobile device and the Yeti.
+### Account 
 
-#### Step 1 | Select Connection Type
+An account allows you to connect to the cloud to control your device from anywhere you have internet access. You can use the same account used for the goalzero.com website or create a new account.  If you create an account from the Goal Zero Power App, that account can be used to log in on our website as well.  After logging in, you can manage your account for resetting password, logging out, or deleting your account. 
 
-The first step is to select between Direct Connect or Anywhere Connect. This screen lays out what each connection type is intended for and buttons to make the selection.
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/3aa9ec89-618f-4622-8dc8-a11847d236eb'></p>
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120542954-f6f36380-c3a8-11eb-8690-63ad78614c41.png'></p>
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/4eb0c763-5f02-4a68-b76c-41776ccb1432'></p>
 
-#### Step 2 | Enter Pairing Mode
+### Notification Center
 
-Step 2 for both Direct and Anywhere Connect explains how to get and ensure your Yeti is in Pairing Mode. There's also a notice to disable VPNs or Proxies on the mobile device.
+View all your deices notifications, or filter per individual device.  
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120543150-3de15900-c3a9-11eb-83a0-4377cece226d.png'></p>
+### App Settings
 
-#### Direct Connect | Step 3 | Connect To Yeti Wifi
+The app settings give you the ability to set your temperature units to Celsius or Fahrenheit for all devices, rate the app, view the terms and conditions, and view privacy policy. 
 
-This screen describes to the user that they will need to leave the app to select the `YetiABCDE12345` (or similar) network that matches their Yeti in the Phone's Wifi Settings.
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/318f93d4-6d08-4cf8-9b66-8f6694a2fba0'></p>
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120545631-2192eb80-c3ac-11eb-83eb-ac6ba71b29f4.png'></p>
+### Help
 
-* Getting an error?
+The app help screens give you quick access to know how to set your device into pairing mode, a reference to this app help guide, emailing us, calling us, joining our online community, registering your product, and visiting our website. 
+
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/9aa8050c-2acd-4bf9-9d0d-efeaf70ad582'></p>
+
+# Pairing and Connecting
+
+The Pairing and Connecting is a sequence of screens used to setup a pair and establish a connect between the mobile phone and device.
+
+#### Pair Device
+
+The first step is to scan for devices to setup a pair. 
+##### 1 | Stay Near Device 
+Keep your phone near the Goal Zero Device 
+##### 2 | Turn on Phone Bluetooth
+Enable Bluetooth and allow Bluetooth access on your mobile device. 
+##### 3 | Turn on Device Bluetooth
+Set your Goal Zero device to pairing mode, follow app Pairing Mode screen for device instructions.  
+
+Next step, scan for devices and select device from scanned list.
+
+> Note: If device does not show up, turn your Yet off for 10 seconds the then turn back on (make sure it is not being charged when turning the power on and off).  Then, press and hold the pair button until you hear a beep, let go and you should see the Wi-Fi & Bluetooth icon blinking, if they are not blinking press and hold until you hear another beep.  Your device will be ready to pair. 
+
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/b801d3f6-2b8a-4b2f-acdd-dd9cb0effc4c'></p>
+
+#### Select Connection 
+
+Choose the connection that best supports your intended use with Cloud Connect (Best for home use or from a distance) or Direct Connect (Best for off-grid use).  Both Cloud and Direct Connect explain how to get and ensure your Yeti is in Pairing Mode. There's also a notice to disable VPNs or Proxies on the mobile device.  
+
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/5734b1a6-9d0d-4694-a144-62b241fed67f'></p>
+
+> Note: If you are not logged into an an account, you will be asked to log in or create one. Cloud Connect requires an internet connection and Goal Zero Log In. If your device times out trying to cloud connect, turn your Yet off for 10 seconds the then turn back on (make sure it is not being charged when turning the power on and off).  Then, re-scan for networks. 
+
+> Still getting an error?
   * Check out all the steps and troubleshooting tips in the [Pairing Guide](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Pairing#pairing-direct-connect)
 
-#### Anywhere Connect | Step 3 | Choose Pairing Method
-
-Step 3 when setting up Anywhere Connect, is to select between using Wifi and Bluetooth. Bluetooth is generally easier to use since the user doesn't have to leave the app to get connected to the Yeti.
-
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120543460-90bb1080-c3a9-11eb-98fc-10bcaa3bb765.png'></p>
-
-#### Anywhere Connect | Bluetooth | Step 3 | Select Device
-
-Once Bluetooth is selected, the app will show nearby Yetis that are broadcasting as a Bluetooth device is Pairing mode.
-
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120545305-b6491980-c3ab-11eb-8150-aacfc8bc9f51.PNG'></p>
-
-#### Anywhere Connect | Bluetooth | Step 4 | Connecting
-
-When a Yeti is selected from the list the app will go to this screen while the connection is established
-
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120545440-e42e5e00-c3ab-11eb-8ad8-c2cedcb18353.png'></p>
-
-#### Anywhere Connect | Step 5 | Select Wifi Network
-
-Once a connection has been established between the Phone and the Yeti either via Wifi or Bluetooth, the user must supply the SSID and password for a nearby 2.4GHz Internet-Connected Wifi network.
-
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120546417-14c2c780-c3ad-11eb-9187-c4f838d2e4b8.PNG'></p>
-
-The user should be able to find the network in the dropdown if it's broadcasting and nearby. If not, the user may enter the SSID and password manually by tapping **TAP HERE TO ENTER NETWORK MANUALLY**.
-
-If the network says "(saved)" at the end, this means the Yeti already has a password stored for this network and the user won't have to enter the password again if "Re-use saved password" is checked.
-
-### Device Hub
-
-The Device Hub lists all the devices paired with the Mobile Device. Each Yeti will show it's connection status, name, model, and the timestamp for the last update received from the unit.
-
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120550224-c82dbb00-c3b1-11eb-876f-62ace04e4821.png'></p>
-
-From the Device Hub, the user can navigate to the [All Notifications Screen](#all-notifications) by tapping the Bell icon in the Header.
-
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120551093-e1833700-c3b2-11eb-8873-fd3786c59e34.png'></p>
-
-The user can also tap any Yeti in the list to navigate to the [Yeti's Dashboard](#dashboard) for a detailed view of the Yeti's status.
-
-### Dashboard
+# Power Stations
 
 The dashboard is the detailed view of the status of a Yeti.
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120550586-4c803e00-c3b2-11eb-8d88-08c1efa23a8b.png'></p>
+Yeti PRO 4000 Supported Dashboard Features 
+* Individual Input Port Details
+* Individual Output Port Controls and Details
+* Charge Profile
+* Yeti Battery Details
+* Tank PRO Battery Details
+* Energy History - Coming soon! 
 
-#### Charging Profile
+Yeti 1500X/3000X/6000X Supported Dashboard Features 
+* Individual Output Port Controls and Details
+* Charge Profile
+* Yeti Battery Details
+* Energy History (Only when Cloud Connected) 
 
-The Active Charging Profile is shown on the Dashboard screen below the image of the Yeti. Tapping the Charging Profile name on the Dashboard screen will navigate to the Charging Profile Settings screen.
+Yeti 1500X/3000X/6000X Supported Dashboard Features 
+* Individual Output Port Controls and Details
+* Yeti Battery Details (Limited) 
 
-<p align='center'><img width='450px' src='https://user-images.githubusercontent.com/34353392/120697131-962c5f80-c46a-11eb-8d59-246e7cb4da5c.png'></p>
+#### Charge Profiles
 
-The active Charging Profile charge range impacts the Accessible Energy shown next to the Battery Level indicator. You can think of it like this. A Yeti 1500X in Performance Mode uses 100% of its battery's capacity. This means if a Yeti 1500X in Performance Mode is at 100% it can use all 1500 Watt-Hours stored in the battery. If the user changed the Profile to be 50%-100%, they just cut the Accessible Energy in half – they'll only have 750 Watt-Hours available from there current state of charge. As the battery discharges the Accessible Watt Hours number will decrease. So in our 50-100% Custom Profile, if the Yeti has discharged down to 75%, the accessible energy remaining is 375 Watt-Hours.
+The Active Charging Profile is shown on the Dashboard screen below the image of the Yeti. Tapping the Charging Profile name on the Dashboard screen will navigate to the Charge Profile Settings screen.
 
-### All Notifications
+<p align='center'><img width='450px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/518cc433-6c49-4272-a6df-d412c7313d24'></p>
 
-The All Notifications screen will list notifications for all Yetis in one list.
+Supported Charge Profiles: 
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120551745-9d446680-c3b3-11eb-9de7-02a932fd0b40.jpeg'></p>
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/63ebf9f4-c553-4609-846d-8d9761717584'></p>
 
-Individual notifications can be removed with a left-swipe on the notification item, and press of the **Delete** button.
+The active Charging Profile charge range impacts the Accessible Energy shown next to the profile diagram. Especially be aware of how your capacity if you choose to customize your profile. 
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120677305-2ad79300-c454-11eb-8963-218c5e3b3112.gif'></p>
+> You can think of accessible energy like this. A Yeti 1500X in Performance Mode uses 100% of its battery's capacity. This means if a Yeti 1500X in Performance Mode is at 100% it can use all 1500 Watt-Hours stored in the battery. If the user changed the Profile to be 50%-100%, they just cut the Accessible Energy in half – they'll only have 750 Watt-Hours available from there current state of charge. As the battery discharges the Accessible Watt Hours number will decrease. So in our 50-100% Custom Profile, if the Yeti has discharged down to 75%, the accessible energy remaining is 375 Watt-Hours.
 
-To remove all notifications for all devices, tap the "Clear all" button in the screen header.
+> [Read more about the Charge Profiles feature](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Charging-Profiles)
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120677644-899d0c80-c454-11eb-87c0-c44a607c92b2.jpeg'></p>
+### Battery 
 
-### Energy Usage History Screen
+This battery screen allows you to dive deeper into a variety of data elements that make up your battery.
 
-The History Screen Allows the user to view their Yeti's Energy Usage over time. To view the History Screen, the App must be Anywhere Connected with the Yeti. To get there Tap the **History >** button on the Yeti's Dashboard.
+### Energy Usage History
 
-> Note: It may take a few hours for the latest data to show up in the app.
+The History Screen Allows the user to view their Yeti's Energy Usage over time. 
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120698405-4058b700-c46c-11eb-9a56-45eb66eb50bf.png'></p>
+To view the History Screen for Yeti X Devices, the App must be Cloud Connected with the Yeti. To get there Tap the **Energy History >** button on the Yeti's Dashboard.
 
-> [Read more about the Energy History feature](#)
 
-### Settings Screen
+> Note: For Yeti X Devices, it may take a few hours for the latest data to show up in the app.
 
-Go to the Settings Screen to view or adjust additional Device or App Settings.
+### Settings
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120699093-34212980-c46d-11eb-889f-06207aef69aa.png'></p>
+Go to the Settings Screen to view or adjust additional Device Settings.
+
+Example of Yeti PRO 4000: 
+<p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/3fdb16e1-b82e-47ae-ae95-aa27523df2ce'></p>
 
 #### Device Information
 
-Tapping **Device Information** on the Settings Screen will navigate to the Device Information Screen.
+Tapping **Name** on the Settings Screen will navigate to customize your device name.
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120699433-9b3ede00-c46d-11eb-8d7a-707aff671a4b.png'></p>
+On this screen, the user can change the name displayed throughout the app for the selected Yeti, view the Yeti's Model and Device ID. 
 
-On this screen, the user can change the name displayed throughout the app for the selected Yeti, view the Yeti's Device ID, model, current firmware version, connected network and local network IP address (if Anywhere Connected).
+#### Firmware Version
 
-Tapping the Firmware Version will take the user to a webpage to view more information about Firmware Releases.
+Tapping **Firmware Verion** on the Settings Screen will show the Firmware Updates available for install.
+
+At the bottom of the Firmware Updates there's a link **FIRMWARE RELEASE NOTES** which takes you to the Firmware Release Notes webpage.
+
+Tapping **INSTALL** for any firmware available will begin the firmware installation process on the Yeti. 
+
+Once the update starts, the progress of the update will be displayed on the screen.  
+
+> Note: During an update for your Yeti do not turn on and off ports.
 
 #### Manage Notifications
 
-The user can subscribe their phone to allow receiving Push Notifications. Once subscribed to Push Notifications, the user can enable/disable each notification type based on their needs.
+You can enable/disable each notification type you would like to receive based on your needs.
 
 #### Display Settings
 
 The settings on this screen will only change the way information is displayed in the app. The user can choose to show temperatures in degrees Fahrenheit or Celsius. The AC Voltage is determined automatically for Yeti X Models (1500X, 3000X, 6000X), so cannot be changed in the app.
 
-#### Charging Profile Settings
+#### Connected Accessories
 
-The Charging Profile Settings screen is used to select the active Charging Profile for the selected Yeti. To activate the Custom Charging Profile, **Custom** must be selected and set to custom values that differ from those of **Performance Mode**.
+Yeti PRO 4000 Supported Connected Accessories
+* Escape Screen
+* Tank PRO 4000
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/120700148-86af1580-c46e-11eb-8249-e369fa05ec51.png'></p>
+Yeti 1500X/3000X/6000X Supported Connected Accessories
+* Link
+* MPPT 
 
-> [Read more about the Charging Profiles feature](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Charging-Profiles)
-
-#### Firmware Updates
-
-Tapping **Update Firmware** on the Settings Screen will show the Firmware Update drawer which will list the firmware available for install.
-
-At the bottom of the Firmware Update drawer there's a link **FIRMWARE RELEASE NOTES** which takes the user to the Firmware Release Notes webpage.
-
-Tapping **INSTALL** for any firmware available will begin the firmware installation process on the Yeti and navigate the user back to the Settings Screen.
-
-Once the update starts, the progress of the update will be displayed on the Settings Screen instead of the download icon.
+Yeti 1400/3000 Lithium Supported Connected Accessories
+* Link
+* MPPT 
 
 #### Unpair Device
 
-Tapping **Unpair Device** from the Settings screen will remove the cloud pairing of the mobile device from the Yeti. The Yeti will be able to remain Anywhere Connected with other paired mobile devices. If the intent is to transfer the Yeti to a new owner, the user should also perform a [Factory Reset](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#factory-reset).
+Tapping **Unpair Device** from the Settings screen will remove the paired device from your mobile device. The device will no longer be associated with your account.  You can connect a new device to re-pair device. If the intent is to transfer the Yeti to a new owner, it is advised to unpair from your account and perform a [Factory Reset](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#factory-reset).
 
 #### Help
 
-The Help Screen provides links to get more help. There are links to the Goal Zero website to find more information or user guides for our products, this Help Guide, send our Support Team an Email, or Call our Support Team. Tapping **About Application** will show the About Application screen.
-
-##### About Application
-
-The About Application screen shows additional details about the App, particularly the App Version number. Tapping the App Version number will take the user to the [App Release Notes page](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-App-Release-Notes).
-
-If a Link Firmware update is being installed, some Update data will be shown on this screen, i.e. a message of the current install routine.
+The Help Screen provides links to get more help. There are links to the Goal Zero website to find more information or user guides for our products, this Help Guide, registering your product, send our Support Team an Email, or Call our Support Team. 
