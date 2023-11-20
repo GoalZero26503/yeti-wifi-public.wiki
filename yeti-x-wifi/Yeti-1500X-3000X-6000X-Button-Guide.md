@@ -21,7 +21,6 @@
       - [Reset](#reset)
       - [Factory Reset](#factory-reset)
       - [Battery Shutdown](#battery-shutdown)
-      - [Resolve An Incomplete Update](#resolve-an-incomplete-update)
 
 ---
 ## Info Menus
