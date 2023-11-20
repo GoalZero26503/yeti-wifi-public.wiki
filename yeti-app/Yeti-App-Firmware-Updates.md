@@ -3,46 +3,35 @@
 - [Home](Home)
   * [Goal Zero Yeti App](Yeti-App)
     + Yeti Firmware Updates Guide
-      * [Updating via Anywhere Connect](#updating-via-anywhere-connect)
+      * [Updating via Cloud Connect](#updating-via-anywhere-connect)
       * [Updating via Direct Connect](#updating-via-direct-connect)
       * [FAQ](Home#faq)
 
-## Updating via Anywhere Connect
+## Updating via Cloud Connect
 
-The easiest way to update your Yeti's firmware is via Anywhere Connect. Anywhere Connect ensures your Yeti and your Mobile Device have an Internet connection before starting.
+The easiest way to update your Yeti's firmware is via Cloud Connect. Cloud Connect ensures your Yeti and your Mobile Device have an Internet connection before starting.
 
-1. Ensure you're paired via Anywhere Connect
+1. Ensure you're connected via Cloud Connect
 2. Navigate to the Yeti Settings
-3. Tap the **Update Firmware** line
-4. Tap the **INSTALL** button for the latest available firmware
+3. Tap the **Firmware Version**
+4. Tap the **INSTALL NOW** button for the latest available firmware
 5. _Continue in the [**Updating Section**](#updating)_
 
 <p align="center">
-  <img width='300px' src='https://user-images.githubusercontent.com/2783806/121929697-b4ae1880-ccfe-11eb-994c-5220e24d3111.PNG'>
-  <img width='300px' src='https://user-images.githubusercontent.com/2783806/121929446-74e73100-ccfe-11eb-9e9b-07825e76c44d.gif'>
+  <img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/72529188-54cb-4d19-9920-bbf1f2d9fd55'>
+  <img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/0fddaf04-4881-43ba-a16c-e8b0ed52fc33'>
 </p>
 
 ## Updating via Direct Connect
 
-The steps are about the same as Anywhere Connect. But there are some caveats:
-
-* ⚠️ **Important Notes about Updating via Direct Connect**
-  - A nearby, known, Internet-Connected WiFi network must be available
-  - You will not be able to see firmware update progress in the app
-    + _You will be able to see the Progress on the Yeti LCD screen_
-  - You will not be automatically reconnected to the Yeti when the update is complete
-  - Your phone will need to have had an Internet connection recently to have retrieved the available firmware versions before being Direct Connected to the Yeti
-    * _This is because while Direct Connected, your phone is using the Yeti's WiFi and will not have an Internet connection_
-
-Steps to update via Direct Connect:
+The steps are about the same as Cloud Connect. A nearby, known, Internet-Connected WiFi network must be available. 
 
 1. Ensure you're paired via Direct Connect
 2. Navigate to the Yeti Settings
-3. Tap the **Update Firmware** line
-4. Tap the **INSTALL** button for the latest available firmware
+3. Tap the **Firmware Version**
+4. Tap the **INSTALL Now** button for the latest available firmware
 5. Provide the SSID/Password for the nearby WiFi network to use for the update
-  - You will now be disconnected from the Yeti while it connects to the provided WiFi network for the update
-  - ⚠️ _You will not see the progress in the app and you will need to re-pair with the Yeti upon completion._
+  - Yeti will connects to the provided WiFi network for the update
     + _You will be able to see the Progress on the Yeti LCD screen_
 
 ## Updating
