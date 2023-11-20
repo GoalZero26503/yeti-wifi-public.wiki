@@ -1,3 +1,5 @@
+← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
+
 # Yeti PRO 4000 Firmware Release Notes
 
 > Table of Contents
