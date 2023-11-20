@@ -10,6 +10,6 @@
 ## Release Notes
 
 ### 1.0.1 
-> Released Oct 23, 2023
+> Released Oct 3, 2023
 
 * _[See launch features on Goal Zero Product Page](https://www.goalzero.com/products/yeti-pro-4000-power-station)_
