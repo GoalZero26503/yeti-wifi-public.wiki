@@ -1,11 +1,10 @@
-← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
+[← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # Yeti 1500X/3000X/6000X Firmware Release Notes
 
 - [Release Notes](#release-notes)
-  <!-- - [1.8.6](#186)
-  - [1.8.0](#180)
-  -->
+  - [1.8.6](#186) [WITHDRAWN]
+  - [1.8.0](#180) [WITHDRAWN]
   - [1.7.6](#176)
   - [1.6.7](#167)
   - [1.5.7](#157)
@@ -16,11 +15,13 @@
 
 ## Release Notes
 
-<!--
-
 ### 1.8.6
-> Released 01/17/2023
 
+> - Withdrawn 07/15/2023
+> - Released 01/17/2023
+
+* ⚠️ Update withdrawn due to firmware upgrade issues related to Yeti 1400/3000 Li models updating the Yeti Link
+    - A new update is expected to release by EOY 2023
 * Supports Yeti Link Upgrade to Firmware v1.8.4
 * *Users can skip this update if they do not have a Yeti Link installed*
 * **Yeti Link v1.8.4**
@@ -29,15 +30,16 @@
     * Adds detection/protection for bad cabling in Tank mode
 
 ### 1.8.0
-> Released 08/25/2022
 
+> - Withdrawn 07/15/2023
+> - Released 08/25/2022
+
+* ⚠️ Update withdrawn due to issue updating the charge controller for 230v models with product codes `21`, `22`, `23`.
 * USB-PD port performance improvements and bug fixes for some models
     * applies to units with product codes `21`, `22`, `23`
 * USB fault recovery bugfix
     * When the USB port would enter protection mode, a single button press would re-enable the port
         * FIX: USB port is in protection mode, button press goes to off state
-
--->
 
 ### 1.7.6
 > Released 05/02/2022
