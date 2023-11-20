@@ -34,7 +34,7 @@ Welcome to the Goal Zero Yeti App Help Guide. You'll find some useful resources 
 
 ## FAQ
 
-- [Yeti 1500X/3000X/6000X](#Yeti-1500X-3000X-6000X)
+- [Yeti 1500X/3000X/6000X](#yeti-1500x3000x6000x)
     * [What should I do if I don't plan to use my Yeti X for an extended period?](#what-should-i-do-if-i-dont-plan-to-use-my-yeti-X-for-an-extended-period)
     * [Why is my 230V Yeti X showing as a 120V model in the Goal Zero App?](#why-is-my-230v-yeti-X-showing-as-a-120v-model-in-the-goal-zero-app)
     * [My Yeti X is unresponsive](#my-yeti-X-is-unresponsive)
