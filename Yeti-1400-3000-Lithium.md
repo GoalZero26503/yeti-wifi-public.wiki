@@ -1,6 +1,6 @@
 ← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
-# Yeti 1400/3000 Lithium]
+# Yeti 1400/3000 Lithium
 
   * Yeti 1400/3000 Lithium
     + [Product Pages](#product-pages)
