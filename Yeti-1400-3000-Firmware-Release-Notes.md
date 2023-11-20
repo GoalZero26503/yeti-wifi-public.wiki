@@ -1,15 +1,16 @@
-# Yeti 1400/3000 Lithium with WiFi Release Notes
+← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
-- [Home](Home) > [Yeti 1400/3000 Lithium with WiFi](Yeti-v2-1400-3000)
-  - [Release Notes](#release-notes)
-    - [1.8.6](#186)
-    - [1.8.0](#180)
-    - [1.7.6](#176)
-    - [1.6.7](#167)
-    - [1.5.7](#157)
-    - [1.3.0](#130)
-    - [0.7.2](#072)
-    - [0.7.1 (from 0.4.26)](#071-from-0426)
+# Yeti 1400/3000 Lithium Release Notes
+
+- [Release Notes](#release-notes)
+   - [1.8.6](#186)
+   - [1.8.0](#180)
+   - [1.7.6](#176)
+   - [1.6.7](#167)
+   - [1.5.7](#157)
+   - [1.3.0](#130)
+   - [0.7.2](#072)
+   - [0.7.1 (from 0.4.26)](#071-from-0426)
 
 ---
 
