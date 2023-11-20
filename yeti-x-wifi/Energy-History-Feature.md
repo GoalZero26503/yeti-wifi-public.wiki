@@ -17,8 +17,6 @@
 
 The Energy Usage History Screen provides energy usage in Watt-Hours (Wh) In and Watt-Hours Out so users can easily monitor the energy used over time.
 
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/119909854-215da080-bf13-11eb-9ad8-8429249e9a46.jpeg'></p>
-
 ## Support
 
 The **Energy Usage History** feature is available on the following Yeti models running firmware v1.5.0 or newer:
