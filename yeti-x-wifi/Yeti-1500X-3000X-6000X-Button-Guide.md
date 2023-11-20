@@ -244,13 +244,4 @@ There have been reports that some Yetis can reach a state where they are unable 
 1. Once the Yeti is back online and in [**CLOUD CONNECTED MODE**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#wifi-connected--cloud-connecting), the update should resume.
   * > NOTE: there won't be any progress shown in the app. You may observe the Yeti LCD screen to monitor progress.
 
-### Resolve Incomplete Update via the App
-
-You'll also be able to resolve an Incomplete Update via the App. If the Yeti is unable to finish the update, there will be a pop-up in the app to notify you of an incomplete update.
-
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/121269952-fe6dad80-c87d-11eb-9778-ca8b69f5780b.png'></p>
-
-If you don't see the pop-up or you dismissed it earlier, you can find it in Yeti Settings > Device Information:
-
-<p align='center'><img width='300px' src='https://user-images.githubusercontent.com/34353392/121271792-ab95f500-c881-11eb-8a25-7b664860febb.gif'></p>
 
