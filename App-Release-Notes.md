@@ -1,7 +1,7 @@
 ← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
-- [App v4.0](#app-v401)
+- [App v4.0.1](#app-v401)
 - [App v4.0](#app-v40)
 - [App v3.1](#app-v31)
 - [App v3.0.1](#app-v301)
