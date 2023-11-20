@@ -1,8 +1,9 @@
+← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
+
 # Yeti 1500X/3000X/6000X | Bluetooth/Wifi Guide
 
 The Yeti 1500X, 3000X, 6000X come equipped with a wireless module which augments the user experience and delivers Firmware Updates that bring new fixes and features.
 
-- [Home](Home)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     + About Bluetooth/Wifi
       * [App Connection Types](#app-connection-types)
