@@ -1,6 +1,7 @@
 ← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
+- [App v4.0](#app-v401)
 - [App v4.0](#app-v40)
 - [App v3.1](#app-v31)
 - [App v3.0.1](#app-v301)
@@ -10,8 +11,19 @@
 - [App v2.0](#app-v20)
 - [App v1.0](#app-v10)
 
+## App v4.0.1
+> Released Oct 31, 2023
+
+### iOS
+
+- Fixed potential crashes that could be caused by the Welcome video.
+
+### Android
+
+- Compatibility updates for Android 13
+
 ## App v4.0
-> Released Oct 3, 2023
+> Released Oct 23, 2023
 
 * New:
    * Introduced support for new Yeti PRO 4000 and compatible accessories
