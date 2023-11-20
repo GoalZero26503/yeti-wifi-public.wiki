@@ -35,15 +35,14 @@ Welcome to the Goal Zero Yeti App Help Guide. You'll find some useful resources 
 ## FAQ
 
 - [Yeti 1500X/3000X/6000X](#yeti-1500x3000x6000x)
-    * [What should I do if I don't plan to use my Yeti X for an extended period?](#what-should-i-do-if-i-dont-plan-to-use-my-yeti-X-for-an-extended-period)
-    * [Why is my 230V Yeti X showing as a 120V model in the Goal Zero App?](#why-is-my-230v-yeti-X-showing-as-a-120v-model-in-the-goal-zero-app)
-    * [My Yeti X is unresponsive](#my-yeti-X-is-unresponsive)
-    * [Firmware Updates: Why is my Yeti X occasionally blinking `uPd`?](#why-is-my-yeti-x-occasionally-blinking-upd)
-    * [Energy Usage History](#energy-history-feature)
+    * [What should I do if I don't plan to use my Yeti X for an extended period?](#what-should-i-do-if-i-dont-plan-to-use-my-yeti-for-an-extended-period)
+    * [Why is my 230V Yeti X showing as a 120V model in the Goal Zero App?](#why-is-my-230v-yeti-showing-as-a-120v-model-in-the-goal-zero-app)
+    * [My Yeti X is unresponsive](#my-yeti-is-unresponsive)
+    * [Firmware Updates: Why is my Yeti X occasionally blinking `uPd`?](#firmware-updates-why-is-my-yeti-x-occasionally-blinking-upd)
     * [Charge Profiles: How do I change the Charge Profile?](#charge-profiles-how-do-i-change-the-charge-profile)
     * [Charge Profiles: Why can't I toggle to the Custom Profile using the buttons?](#charge-profiles-why-cant-i-toggle-to-the-custom-profile-using-the-buttons)
-- [Yeti 1400/3000 Lithium with WiFi](yeti-1400-3000-lithium-with-wifi)
-    * [Firmware Updates: Why is my Yeti 1400/3000 Lithium battery outline blinking?](#firmware-updates-why-is-my-yeti-1400-3000-lithium-battery-outline-blinking)
+- [Yeti 1400/3000 Lithium with WiFi](#yeti-14003000-lithium-with-wifi)
+    * [Firmware Updates: Why is my Yeti 1400/3000 Lithium battery outline blinking?](#firmware-updates-why-is-my-yeti-14003000-lithium-battery-outline-blinking)
 - [Yeti Link](#yeti-link)
     * [How do I update the Yeti Link firmware](#how-do-i-update-the-yeti-link-firmware)
 
