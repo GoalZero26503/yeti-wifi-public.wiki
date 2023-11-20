@@ -2,8 +2,6 @@
 
 # Yeti 1500X/3000X/6000X Firmware Release Notes
 
-> Table of Contents
-
 - [Release Notes](#release-notes)
   <!-- - [1.8.6](#186)
   - [1.8.0](#180)
