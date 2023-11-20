@@ -55,11 +55,11 @@ Use Direct Connect to monitor your Yeti while off the grid, i.e. while camping.
 * For Energy Usage History, to get the latest data, you will need to cloud connect your device. 
 * The Yeti will not enter sleep mode while connection is enabled
 
-### Anywhere Connect
+### Cloud Connect
 
 Use Anywhere Connect to monitor your Yeti while away from home. Connect your Yeti to an Internet-Connected Wifi network (i.e. your home Wifi).
 
-#### What Anywhere Connect Can Do
+#### What Cloud Connect Can Do
 
 * Monitor All Power Usage
 * Toggle Output Ports
@@ -75,7 +75,7 @@ Use Anywhere Connect to monitor your Yeti while away from home. Connect your Yet
 * Adjust Notifications preferences
 * Perform OTA (Over-The-Air) Firmware Updates
 
-#### What Anywhere Connect Can Not Do
+#### What Cloud Connect Can Not Do
 
 * The Yeti will not enter sleep mode while connection is enabled
 
