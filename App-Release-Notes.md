@@ -14,13 +14,10 @@
 ## App v4.0.1
 > Released Oct 31, 2023
 
-### iOS
-
-- Fixed potential crashes that could be caused by the Welcome video.
-
-### Android
-
-- Compatibility updates for Android 13
+- iOS
+    - Fixed potential crashes that could be caused by the Welcome video.
+- Android
+    - Compatibility updates for Android 13
 
 ## App v4.0
 > Released Oct 23, 2023
