@@ -1,4 +1,4 @@
-← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
+[← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
 - [App v4.0.1](#app-v401)
