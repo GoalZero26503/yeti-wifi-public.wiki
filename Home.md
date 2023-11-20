@@ -24,7 +24,7 @@ Welcome to the Goal Zero Yeti App Help Guide. You'll find some useful resources 
     + [Energy Usage History Guide](Energy-History-Feature)
     + [Charging Profiles Guide](Charging-Profiles)
     + [Temperature Behavior Guide](Temperature-Behavior)
-  * [Yeti 1400/3000 Lithium](Yeti-1400-3000)
+  * [Yeti 1400/3000 Lithium](Yeti-1400-3000-lithium)
     + [Product Pages](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-v2-1400-3000#product-pages)
     + [Firmware Release Notes](Yeti-1400-3000-Firmware-Release-Notes)
     + [Installing Firmware Updates](Yeti-App-Firmware-Updates)
