@@ -1,11 +1,12 @@
+← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
+
 # Yeti Firmware Updates Guide
 
-- [Home](Home)
-  * [Goal Zero Yeti App](Yeti-App)
-    + Yeti Firmware Updates Guide
-      * [Updating via Cloud Connect](#updating-via-anywhere-connect)
-      * [Updating via Direct Connect](#updating-via-direct-connect)
-      * [FAQ](Home#faq)
+* [Goal Zero Yeti App](Yeti-App)
+  + Yeti Firmware Updates Guide
+    * [Updating via Cloud Connect](#updating-via-anywhere-connect)
+    * [Updating via Direct Connect](#updating-via-direct-connect)
+    * [FAQ](Home#faq)
 
 ## Updating via Cloud Connect
 
