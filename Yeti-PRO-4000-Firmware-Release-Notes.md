@@ -2,8 +2,6 @@
 
 # Yeti PRO 4000 Firmware Release Notes
 
-> Table of Contents
-
 - [Release Notes](#release-notes)
   - [1.0.1](#1.0.1)
 
