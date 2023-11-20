@@ -1,6 +1,7 @@
+← [Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
+
 # Yeti 1500X/3000X/6000X Button Guide
 
-- [Home](Home)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     + Button Guide
       - [Info Menus](#info-menus)
