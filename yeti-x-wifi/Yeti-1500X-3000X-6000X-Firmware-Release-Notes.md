@@ -20,7 +20,7 @@
 
 > - Released 12/12/2023
 
-* *Re-release all features that were withdrawn with the previous releases*
+* *Re-release all features that were recalled with the previous releases*
 * Supports Yeti Link Upgrade to Firmware v1.8.4
 * **Yeti Link v1.8.4**
     * Fixes bug restoring saved mode after reboot
