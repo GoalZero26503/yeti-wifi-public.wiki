@@ -22,8 +22,8 @@
 > - Released 12/12/2023
 
 * *Re-release all features that were withdrawn with the previous releases*
-* Supports Yeti Link Upgrade to Firmware v1.8.4
-* **Yeti Link v1.8.4**
+* Supports Yeti Link Upgrade to Firmware v1.8.5
+* **Yeti Link v1.8.5**
     * Fixes bug restoring saved mode after reboot
     * Adds support for vehicles with Smart Alternators
     * Adds detection/protection for bad cabling in Tank mode
