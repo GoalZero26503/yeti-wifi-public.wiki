@@ -4,8 +4,8 @@
 
 - [Release Notes](#release-notes)
   - [1.8.8](#188)
-  - [1.8.6](#186) [WITHDRAWN]
-  - [1.8.0](#180) [WITHDRAWN]
+  - [1.8.6](#186) [RECALLED]
+  - [1.8.0](#180) [RECALLED]
   - [1.7.6](#176)
   - [1.6.7](#167)
   - [1.5.7](#157)
@@ -29,7 +29,7 @@
 
 ### 1.8.6
 
-> - Withdrawn 07/15/2023
+> - RECALLED 07/15/2023
 > - Released 01/17/2023
 
 * ⚠️ Update withdrawn due to firmware upgrade issues related to Yeti 1400/3000 Li models updating the Yeti Link
@@ -43,7 +43,7 @@
 
 ### 1.8.0
 
-> - Withdrawn 07/15/2023
+> - RECALLED 07/15/2023
 > - Released 08/25/2022
 
 * ⚠️ Update withdrawn due to issue updating the charge controller for 230v models with product codes `21`, `22`, `23`.
