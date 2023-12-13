@@ -3,8 +3,9 @@
 # Yeti 1400/3000 Lithium Release Notes
 
 - [Release Notes](#release-notes)
-   - [1.8.6](#186)
-   - [1.8.0](#180)
+   - [1.8.8](#188)
+   - [1.8.6](#186) [WITHDRAWN]
+   - [1.8.0](#180) [WITHDRAWN]
    - [1.7.6](#176)
    - [1.6.7](#167)
    - [1.5.7](#157)
@@ -16,9 +17,23 @@
 
 ## Release Notes
 
-### 1.8.6
-> Released _(Jan 17, 2023)_
+### 1.8.8
 
+> - Released 12/12/2023
+
+* *Re-release all features that were withdrawn with the previous releases*
+* Supports Yeti Link Upgrade to Firmware v1.8.4
+* **Yeti Link v1.8.4**
+    * Fixes bug restoring saved mode after reboot
+    * Adds support for vehicles with Smart Alternators
+    * Adds detection/protection for bad cabling in Tank mode
+
+### 1.8.6
+> - Withdrawn 07/15/2023
+> - Released 01/17/2023
+
+* ⚠️ Update withdrawn due to firmware upgrade issues related to Yeti 1400/3000 Li models updating the Yeti Link
+    - A new update is expected to release by EOY 2023
 * Supports Yeti Link Upgrade to Firmware v1.8.4
 * *Users can skip this update if they do not have a Yeti Link installed*
 * **Yeti Link v1.8.4**
@@ -28,8 +43,10 @@
 
 
 ### 1.8.0
-> Released _(Aug 25, 2022)_
+> - Withdrawn 07/15/2023
+> - Released 08/25/2022
 
+* ⚠️ Update withdrawn due to issue updating the charge controller for 230v models with product codes `21`, `22`, `23`.
 * _Wireless module support for Yeti X model firmware upgrades_
 * _Users with Legacy Yeti 1400/3000 models may skip this update_
 
