@@ -32,7 +32,7 @@
 > - RECALLED 07/15/2023
 > - Released 01/17/2023
 
-* ⚠️ Update withdrawn due to firmware upgrade issues related to Yeti 1400/3000 Li models updating the Yeti Link
+* ⚠️ Update recalled due to firmware upgrade issues related to Yeti 1400/3000 Li models updating the Yeti Link
     - A new update is expected to release by EOY 2023
 * Supports Yeti Link Upgrade to Firmware v1.8.4
 * *Users can skip this update if they do not have a Yeti Link installed*
@@ -46,7 +46,7 @@
 > - RECALLED 07/15/2023
 > - Released 08/25/2022
 
-* ⚠️ Update withdrawn due to issue updating the charge controller for 230v models with product codes `21`, `22`, `23`.
+* ⚠️ Update recalled due to issue updating the charge controller for 230v models with product codes `21`, `22`, `23`.
 * USB-PD port performance improvements and bug fixes for some models
     * applies to units with product codes `21`, `22`, `23`
 * USB fault recovery bugfix
