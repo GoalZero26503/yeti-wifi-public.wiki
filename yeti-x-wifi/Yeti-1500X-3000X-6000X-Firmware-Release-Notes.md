@@ -3,6 +3,7 @@
 # Yeti 1500X/3000X/6000X Firmware Release Notes
 
 - [Release Notes](#release-notes)
+  - [1.8.8](#188)
   - [1.8.6](#186) [WITHDRAWN]
   - [1.8.0](#180) [WITHDRAWN]
   - [1.7.6](#176)
@@ -14,6 +15,17 @@
 ---
 
 ## Release Notes
+
+### 1.8.8
+
+> - Released 12/12/2023
+
+* *Re-release all features that were withdrawn with the previous releases*
+* Supports Yeti Link Upgrade to Firmware v1.8.4
+* **Yeti Link v1.8.4**
+    * Fixes bug restoring saved mode after reboot
+    * Adds support for vehicles with Smart Alternators
+    * Adds detection/protection for bad cabling in Tank mode
 
 ### 1.8.6
 
