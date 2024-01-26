@@ -2,14 +2,17 @@
 
 # App Release Notes
 - [App v4.0.1](#app-v401)
-- [App v4.0](#app-v40)
-- [App v3.1](#app-v31)
+- [App v4.0.0](#app-v400)
+- [App v3.2.1](#app-v321)
+- [App v3.2.0](#app-v320)
+- [App v3.1.0](#app-v310)
 - [App v3.0.1](#app-v301)
-- [App v3.0](#app-v30)
+- [App v3.0.0](#app-v300)
 - [App v2.1.1](#app-v211)
-- [App v2.1](#app-v21)
-- [App v2.0](#app-v20)
-- [App v1.0](#app-v10)
+- [App v2.1.0](#app-v210)
+- [App v2.0.0](#app-v200)
+- [App v1.0.0](#app-v100)
+
 
 ## App v4.0.1
 > Released Oct 31, 2023
@@ -19,7 +22,8 @@
 - Android
     - Compatibility updates for Android 13
 
-## App v4.0
+
+## App v4.0.0
 > Released Oct 23, 2023
 
 * New:
@@ -32,7 +36,22 @@
 * Fixed: 
    * Various performance and bug fixes
 
-## App v3.1
+
+## App v3.2.1
+> Released August 9, 2023
+
+- This update includes a security patch and is required for continued use of Anywhere Connect
+
+
+## App v3.2.0
+> Released Dec 8, 2022
+
+- Connection and pairing improvements, including Bluetooth when setting up Anywhere Connect
+- Various bug fixes and performance enhancements for an improved experience
+- Get help faster and easier with the updated Help Menu
+
+
+## App v3.1.0
 > Released Jun 18, 2021
 
 * New: 
@@ -50,6 +69,7 @@
 * Fixed:
    * Fix screen layouts for smaller phones and phones using text scaling
 
+
 ## App v3.0.1
 > Released Sep 26, 2020
 
@@ -58,7 +78,8 @@
    * Fix switch from Direct-Connect to Anywhere-Connect
    * Core improvements for iOS 14
 
-## App v3.0
+
+## App v3.0.0
 > Released Sep 1, 2020
 
 * New:
@@ -68,6 +89,7 @@
    * Subscribe to different types of notifications
    * Introductory Yeti Link support
 
+
 ## App v2.1.1
 > Released Dec 14, 2018
 
@@ -75,7 +97,8 @@
    * Fixes app compatibility issues with iOS 12.1.1
       * See _[App Notices](App-Notices)_ for more.
 
-## App v2.1
+
+## App v2.1.0
 > Released Dec 3, 2018
 
 * New:
@@ -95,7 +118,8 @@
    * Correctly communicates yeti connectivity
    * Pairing process syncing fixes
 
-## App v2.0
+
+## App v2.0.0
 > Released Oct 31, 2018
 
 * New:
@@ -114,7 +138,8 @@
   * Notifications are more informative and less intrusive
   * Correctly communicates yeti connectivity
   
-## App v1.0
+
+## App v1.0.0
 > Released Apr 23, 2018
 
 * New:
@@ -122,3 +147,4 @@
    * Turn ports off and on
    * Monitor Power in and out, state of charge, temperature
    * Receive notifications about your Yeti's status
+
