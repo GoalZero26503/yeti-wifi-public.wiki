@@ -94,7 +94,9 @@ The <ins>Goal Zero Power App</ins> allows users to delete their goalzero.com acc
 3. The user will no longer be able to receive real-time notifications from their devices.
 4. All user app and website account information will be deleted.
 
-> TODO: INSERT VIDEO HERE
+
+https://github.com/GoalZero26503/yeti-wifi-public/assets/3385153/3311b660-1d84-4a9d-af8a-088d061d4036
+
 
 ### Notification Center
 
