@@ -30,7 +30,7 @@
    * Introduced support for new Yeti PRO 4000 and compatible accessories
    * Completely new redesigned experience
    * Introduced Bluetooth Direct Connect for all Yeti Devices
-   * Integrates Goalzero.com user accounts
+   * Integrates goalzero.com user accounts
    * Pairing and Connection improvements
 
 * Fixed: 
