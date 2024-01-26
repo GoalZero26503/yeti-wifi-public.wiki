@@ -92,6 +92,13 @@ The <ins>Goal Zero Power App</ins> allows users to delete their goalzero.com acc
 3. The user will no longer be able to receive real-time notifications from their devices.
 4. All user app and website account information will be deleted.
 
+##### How to delete your account
+
+1. From the Sidebar, navigate to the Account screen (tap your email address).
+2. Scroll to the bottom of the screen and tap **Delete Account**.
+3. Confirm you have read each warnings and tap **DELETE ACCOUNT**.
+4. Allow the request to process.  This will take a few seconds.
+5. You will be logged out of the app and the app will return to the Welcome Screen.
 
 https://github.com/GoalZero26503/yeti-wifi-public/assets/3385153/3311b660-1d84-4a9d-af8a-088d061d4036
 
