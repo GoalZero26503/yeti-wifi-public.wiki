@@ -2,7 +2,7 @@
 
 # Goal Zero App Features
 
-The newly redesigned Goal Zero Power App comes with exciting upgrades and a fresh new look! For your convenience-all from your phone, whether you're 2 feet or 2,000 miles away:
+The newly redesigned <ins>Goal Zero Power App</ins> comes with exciting upgrades and a fresh new look! For your convenience-all from your phone, whether you're 2 feet or 2,000 miles away:
 
 * Monitor and control your Goal Zero devices from anywhere in the world 
 * Get real-time notifications about your device's power usage 
@@ -40,15 +40,24 @@ Learn More on our website [Goal Zero Power App](https://www.goalzero.com/pages/y
 <details>
 <summary><a href="#power-stations">Power stations</a></summary>
 
-   * [Dashboard](#dashboard)
-   * [Charge Profiles](#charge-profiles)
-   * [Battery](#battery)
-   * [Energy Usage History](#energy-usage-history)
-   * [Settings](#settings)
-      * [Firmware Version](#firmware-version)
-      * [Notification Settings](#manage-notifications)   
-      * [Connected Accessories](#connected-accessories)
-   * [Unpair Device](#unpair-device) 
+- [Account](#account)
+   - [Deleting your account](#deleting-your-account)
+- [Notification Center](#notification-center)
+- [App Settings](#app-settings)
+- [Help](#help)
+   - [Pair Device](#pair-device)
+   - [Select Connection](#select-connection)
+   - [Charge Profiles](#charge-profiles)
+- [Battery](#battery)
+- [Energy Usage History](#energy-usage-history)
+- [Settings](#settings)
+   - [Device Information](#device-information)
+   - [Firmware Version](#firmware-version)
+   - [Manage Notifications](#manage-notifications)
+   - [Display Settings](#display-settings)
+   - [Connected Accessories](#connected-accessories)
+   - [Un-pair Device](#un-pair-device)
+   - [Help](#help-1)
 </details>
 
 # Welcome Screen
@@ -69,11 +78,23 @@ From the Sidebar, you can navigate to the [Account](#account), [Notification Cen
 
 ### Account 
 
-An account allows you to connect to the cloud to control your device from anywhere you have internet access. You can use the same account used for the goalzero.com website or create a new account.  If you create an account from the Goal Zero Power App, that account can be used to log in on our website as well.  After logging in, you can manage your account for resetting password, logging out, or deleting your account. 
+An account allows you to connect to the cloud to control your device from anywhere you have internet access. You can use the same account used for the goalzero.com website or create a new account.  If you create an account from the <ins>Goal Zero Power App</ins>, that account can be used to log in on our goalzero.com as well.  After logging in, you can manage your account for resetting password, logging out, or deleting your account. 
 
 <p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/3aa9ec89-618f-4622-8dc8-a11847d236eb'></p>
 
 <p align='center'><img width='300px' src='https://github.com/GoalZero26503/yeti-wifi-public/assets/121972656/4eb0c763-5f02-4a68-b76c-41776ccb1432'></p>
+
+#### Deleting your account
+
+The <ins>Goal Zero Power App</ins> allows users to delete their goalzero.com account. Deleting your account will delete all user data associated with the account.  This includes all devices paired with the account, all notifications, and all user information.  This action cannot be undone. When you delete your account:
+
+1. The devices paired with the account <ins>will</ins> remain cloud connected and associated with any other paired accounts and devices.
+   1. *To unpair a device from all accounts, the device must be factory reset.*
+2. The account will be logged out of the <ins>Goal Zero Power App</ins>.
+3. The user will no longer be able to receive real-time notifications from their devices.
+4. All user app and website account information will be deleted.
+
+> TODO: INSERT VIDEO HERE
 
 ### Notification Center
 
@@ -196,7 +217,7 @@ Tapping **INSTALL** for any firmware available will begin the firmware installat
 
 Once the update starts, the progress of the update will be displayed on the screen.  
 
-> Note: During an update for your Yeti do not turn on and off ports.
+> Note: During a firmware update, do not turn on and off ports.
 
 #### Manage Notifications
 
@@ -220,9 +241,9 @@ Yeti 1400/3000 Lithium Supported Connected Accessories
 * Link
 * MPPT 
 
-#### Unpair Device
+#### Un-pair Device
 
-Tapping **Unpair Device** from the Settings screen will remove the paired device from your mobile device. The device will no longer be associated with your account.  You can connect a new device to re-pair device. If the intent is to transfer the Yeti to a new owner, it is advised to unpair from your account and perform a [Factory Reset](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#factory-reset).
+Tapping **Unpair Device** from the Settings screen will remove the paired device from your mobile device. The device will no longer be associated with your account.  You can connect a new device to re-pair device. If the intent is to transfer the Yeti to a new owner, it is advised to un-pair from your account and perform a [Factory Reset](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#factory-reset).
 
 #### Help
 
