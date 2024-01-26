@@ -13,7 +13,7 @@ The newly redesigned <ins>Goal Zero Power App</ins> comes with exciting upgrades
 * Track power input and output 
 * Stay connected with the Goal Zero community to get tips and advice from other users 
 
-Learn More on our website [Goal Zero Power App](https://www.goalzero.com/pages/yeti-power-app-4)
+> Learn more about <ins>Goal Zero Power App</ins> at [goalzero.com](https://www.goalzero.com/pages/yeti-power-app-4).
 
 <details>
 <summary><a href="#welcome-screen">Welcome</a></summary>
@@ -23,41 +23,39 @@ Learn More on our website [Goal Zero Power App](https://www.goalzero.com/pages/y
 <details>
 <summary><a href="#sidebar">Sidebar</a></summary>
 
-   * [Account](#account)
-   * [Notifications](#all-notification)
-   * [App settings](#app-settings)
-   * [Help](#help)
-   * [Devices](#devices)
+* [Account](#account)
+   - [Deleting your account](#deleting-your-account)
+* [Notifications](#all-notification)
+* [App settings](#app-settings)
+* [Help](#help)
+* [Devices](#devices)
+
 </details>
 
 <details>
 <summary><a href="#pairing-and-connecting">Pairing and Connecting</a></summary>
 
-   * [Pairing](#pairing)
-   * [Connecting](#connection)
+* [Pairing](#pairing)
+* [Connecting](#connection)
+
 </details>
 
 <details>
 <summary><a href="#power-stations">Power stations</a></summary>
 
-- [Account](#account)
-   - [Deleting your account](#deleting-your-account)
-- [Notification Center](#notification-center)
-- [App Settings](#app-settings)
-- [Help](#help)
-   - [Pair Device](#pair-device)
-   - [Select Connection](#select-connection)
-   - [Charge Profiles](#charge-profiles)
-- [Battery](#battery)
-- [Energy Usage History](#energy-usage-history)
-- [Settings](#settings)
+* [Dashboard](#dashboard)
+* [Charge Profiles](#charge-profiles)
+* [Battery](#battery)
+* [Energy Usage History](#energy-usage-history)
+* [Settings](#settings)
    - [Device Information](#device-information)
    - [Firmware Version](#firmware-version)
    - [Manage Notifications](#manage-notifications)
    - [Display Settings](#display-settings)
    - [Connected Accessories](#connected-accessories)
    - [Un-pair Device](#un-pair-device)
-   - [Help](#help-1)
+   - [Help](#help)
+
 </details>
 
 # Welcome Screen
