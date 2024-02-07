@@ -57,7 +57,7 @@ The **Temperature Behavior** described below applies to firmware v1.3.0 or newer
         + ❄️ At any time, battery cell temp cools to 5º C. Will stop when warmed to 8º C.
  * `COLD` on the LCD and flashing, along with the thermo icon.
     - Activates when:
-        + While discharging, battery cell temperature cools to -18º C. Will stop when warmed to -15º C.
-        + While charging, battery cell temperature cools to 1º C. Will stop when warmed to 3º C.
+        + ❄️ While discharging, battery cell temperature cools to -18º C. Will stop when warmed to -15º C.
+        + ❄️ While charging, battery cell temperature cools to 1º C. Will stop when warmed to 3º C.
 
 
