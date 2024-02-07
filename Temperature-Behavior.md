@@ -13,28 +13,51 @@
 
 _(fill in some nice words on why)_
 
-The **Temperature Behavior** feature is available on the following Yeti models running firmware v1.3.0 or newer:
+The **Temperature Behavior** described below applies to firmware v1.3.0 or newer:
 
-* Goal Zero Yeti 1000X
-* Goal Zero Yeti 1500X
-* Goal Zero Yeti 3000X
-* Goal Zero Yeti 6000X
-
-Users will also want to ensure they keep their iOS or Android app up to date for the latest features and support.
+> Keep the <ins>Goal Zero Power</ins> app up to date for the latest features and support.
 
 ## How it works
 
-_(fill me in)_
+### Yeti 1500X/3000X/6000X
 
 
-### 1500X and up:
-* From Hot to Cold:
- * HOT on the LCD and flashing, along with the thermo icon. Activates when battery cell temp reaches 63º C while discharging (will stop for this reason when cool to 58º), or 47º C when already charging (will stop when cooled to 43º), or 45º C and above and the user tries to begin charging (will stop when cooled 41º).  Also happens when battery FET temp reaches 73º C (will stop when cooled to 63º). Also happens when the inverter temp reaches 90º C (will stop when inv cools to 80º).
- * Thermo icon appears solid. Activates when battery cell temp reaches 42º C (will stop at 39º C), or batt FET temp reaches 63º C (will stop at 53º), or inverter temp reaches 65º C (will stop when inv cools to 55º C). On the cold end, thermo icon appears solid when batt cell temp drops to 5º C (will stop when warmed to 8º C).
- * COLD on the LCD and flashing, along with the thermo icon. Activates when battery cell temp reaches -18º C while discharging (will stop for this reason when warm to -15º), or 1º C when charging (will stop when warmed to 3º).
+* `HOT` on the LCD and flashing, along with the thermo icon.
+    - Activates when:
+        + 🌡️ While discharging, battery cell temperature warms to 63º C. Will stop when cooled to 58º C.
+        + 🌡️ While charging, temperature warms to 47º C or higher. Will stop when cooled to 43º C.
+        + 🌡️ At start of charging, temperature is 45º C or higher. Will stop when cooled 41º C.
+        + 🌡️ At any time, battery FET temperature warms to 73º C or higher. Will stop when cooled to 63º C.
+        + 🌡️ At any time, inverter temperature warms to 90º C. Will stop when inverter cools to 80º C.
+* Thermo icon appears solid.
+    - Activates when:
+        + 🌡️ At any time, battery cell temperature warms to 42º C. Will stop when cooled to 39º C.
+        + 🌡️ At any time, battery FET temperature warms to 63º C. Will stop when cooled to 53º C.
+        + 🌡️ At any time, inverter temperature warms to 65º C. Will stop when inverter cools to 55º C.
+        + ❄️ At any time, battery cell temperature cools to 5º C. Will stop when warmed to 8º C.
+* `COLD` on the LCD and flashing, along with the thermo icon
+    - Activates when:
+        + ❄️ While discharging, battery cell temperature cools to -18º C . Will stop when warmed to -15º C
+        + ❄️ While charging, battery cell temperature cools to 1º C. Will stop when warmed to 3º.
 
-### 1000X only:
-* From Hot to Cold:
- * HOT on the LCD and flashing, along with the thermo icon. Activates when battery cell temp reaches 58º C while discharging (will stop for this reason when cool to 53º), or 50º C when already charging (will stop when cooled to 46º), or 45º C and above and the user tries to begin charging (will stop when cooled 41º).  Also happens when battery FET temp reaches 73º C (will stop when cooled to 63º). Also happens when the inverter temp reaches 90º C (will stop when inv cools to 80º).
- * Thermo icon appears solid. Activates when battery cell temp reaches 42º C (will stop at 39º C), or batt FET temp reaches 63º C (will stop at 53º), or inverter temp reaches 65º C (will stop when inv cools to 55º C). On the cold end, thermo icon appears solid when batt cell temp drops to 5º C (will stop when warmed to 8º C).
- * COLD on the LCD and flashing, along with the thermo icon. Activates when battery cell temp reaches -18º C while discharging (will stop for this reason when warm to -15º), or 1º C when charging (will stop when warmed to 3º).
+### 1000X
+
+* `HOT` on the LCD and flashing, along with the thermo icon
+    - Activates when:
+        + 🌡️ While discharging, battery cell temperature warms to 58º C. Will stop when cooled to 53º C.
+        + 🌡️ While charging, battery cell temperature warms to 50º C. Will stop when cooled to 46º C.
+        + 🌡️ At start of charging, battery is temperature is 45º C or higher. Will stop when cooled 41º C.
+        + 🌡️ At any time, battery FET temperature warms to 73º C. Will stop when cooled to 63º C.
+        + 🌡️ At any time, inverter temperature warms to 90º C. Will stop when inverter cools to 80º C.
+* Thermo icon appears solid.
+    - Activates when:
+        + 🌡️ At any time, battery cell temperature warms to 42º C. Will stop when cooled to 39º C.
+        + 🌡️ At any time, batt FET temperature warms to 63º C. Will stop when cooled to 53º.
+        + 🌡️ At any time, inverter temperature warms to 65º C. Will stop when inverter cools to 55º C.
+        + ❄️ At any time, battery cell temp cools to 5º C. Will stop when warmed to 8º C.
+ * `COLD` on the LCD and flashing, along with the thermo icon.
+    - Activates when:
+        + While discharging, battery cell temperature cools to -18º C. Will stop when warmed to -15º C.
+        + While charging, battery cell temperature cools to 1º C. Will stop when warmed to 3º C.
+
+
