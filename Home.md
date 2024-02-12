@@ -12,8 +12,11 @@ Welcome to the Goal Zero Yeti App Help Guide. You'll find some useful resources 
 
 ## Devices
 
+  * [Yeti 300/500/700](Yeti-300-500-700)
+    + [Product Page](Yeti-300-500-700#product-pages)
+    + [Firmware Release Notes](Yeti-300-500-700-Firmware-Release-Notes)
   * [Yeti PRO 4000](Yeti-PRO-4000)
-    + [Product Page](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-PRO-4000#product-pages)
+    + [Product Page](Yeti-PRO-4000#product-pages)
     + [Firmware Release Notes](Yeti-PRO-4000-Firmware-Release-Notes)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
     + [Product Pages](Yeti-1500X-3000X-6000X/#product-pages)
@@ -25,7 +28,7 @@ Welcome to the Goal Zero Yeti App Help Guide. You'll find some useful resources 
     + [Charging Profiles Guide](Charging-Profiles)
     + [Temperature Behavior Guide](Temperature-Behavior)
   * [Yeti 1400/3000 Lithium](Yeti-1400-3000-lithium)
-    + [Product Pages](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-v2-1400-3000#product-pages)
+    + [Product Pages](Yeti-v2-1400-3000#product-pages)
     + [Firmware Release Notes](Yeti-1400-3000-Firmware-Release-Notes)
     + [Installing Firmware Updates](Yeti-App-Firmware-Updates)
   * [Yeti Link Expansion Module](Yeti-Link)
