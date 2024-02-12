@@ -3,14 +3,14 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
-  - [1.0.5](#1.0.5)
-  - [1.0.1](#1.0.1)
+  - [1.0.5](#105)
+  - [1.0.1](#101)
 
 ---
 
-## Release Notes
+## Release Notes 
 
-### v1.0.5
+### 1.0.5
 > released 2023-12-11
 
 #### Improvements/Enhancements
