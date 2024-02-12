@@ -12,4 +12,3 @@
 > Released 2024-01-30
 
 * _[See launch features on Goal Zero Product Page](https://www.goalzero.com/products/yeti-300-portable-power-station-lifepo4-battery)_
-* 
