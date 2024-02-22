@@ -1,10 +1,11 @@
-# Goal Zero Yeti Energy Usage History
+# Goal Zero Yeti Energy History
 
 - [Home](Home)
   * [Yeti 1500X/3000X/6000X](Yeti-1500X-3000X-6000X)
-    + Energy Usage History
+  * [Yeti PRO 4000](Yeti-PRO-4000)
+    + Energy History (⭐️ You are here)
       - [About the feature](#about-the-feature)
-      - [Support](#support)
+      - [Device Support](#device-support)
       - [How it works](#how-it-works)
       - [Charts](#charts)
       - [FAQ](#faq)
@@ -15,34 +16,51 @@
 
 ## About the feature
 
-The Energy Usage History Screen provides energy usage in Watt-Hours (Wh) In and Watt-Hours Out so users can easily monitor the energy used over time.
+The Energy History Screen provides energy usage in Watt-Hours (Wh) In and Watt-Hours Out so users can easily monitor the energy used over time.
 
-## Support
+## Device Support
 
-The **Energy Usage History** feature is available on the following Yeti models running firmware v1.5.0 or newer:
+The **Energy History** feature is available on the following Yeti models:
 
-* Goal Zero Yeti 1500X
-* Goal Zero Yeti 3000X
-* Goal Zero Yeti 6000X
+* Goal Zero Yeti 1500X/3000X/6000X
+    + *Firmware v1.5.0 or newer*
+* Goal Zero Yeti PRO 4000
+    + *Firmware v1.5.7 or newer*
 
 Users will also want to ensure they keep their iOS or Android app up to date for the latest features and support.
 
 ## How it works
 
-The Yeti constantly monitors the watts in and watts out of each of its input and output ports. This data is accumulated and logged offline. The Yeti can store about 10 days worth of energy data while offline. If the Yeti is offline for longer than 10 days, usage history data that is not uploaded to the Goal Zero Yeti App Cloud will be lost. Once the Yeti is online, it will upload any new data once per hour to the Yeti App Cloud. Once data is uploaded to the Yeti App Cloud, the data can be viewed in charts in the Goal Zero Yeti App.
+### Goal Zero Yeti 1500X/3000X/6000X
+
+The Yeti constantly monitors the power in and out of each of its input and output ports. This data is accumulated and logged offline. The Yeti can store about 10 days worth of energy data while offline. If the Yeti is offline for longer than 10 days, usage history data that is not uploaded to the Goal Zero App Cloud will be lost. Once the Yeti is online, it will upload any new data once per hour to the Goal Zero App Cloud. Once data is uploaded to the Goal Zero App Cloud, the data can be viewed in charts in the Goal Zero Power App.
+
+**Data that is tracked:**
+- Energy In (Wh)
+- Energy Out (Wh)
+
+### Goal Zero Yeti PRO 4000
+
+The Yeti constantly monitors the power in and out of each of its input and output ports. This data is accumulated and logged offline. If the Yeti's wireless module is disabled, the Yeti will only track the difference since the last online recording. If the wireless module remains enabled (even if offline), the Yeti can still log records but may need to provide averages for the time offline. Once the Yeti is online, it will upload any new data once per hour to the Goal Zero App Cloud. The app will represent the offline data with hollow bars in the chart. The app will represent gaps in the data for times where the Yeti was powered off.
+
+**Data that is tracked:**
+- Energy In (Wh)
+- Energy Out (Wh)
+- Battery State of Charge (%)
+- Peak Watts In (W)
+- Peak Watts Out (W)
 
 ## Charts
 
 Users can select from different data views on the History screen in the App.
 
-* The **Past day** view shows total energy usage over 1-hour periods for the past day.
-* The **Past week** view shows total energy usage over 6-hour periods for the past 7 days.
-* The **Past two weeks** view shows total energy usage over 12-hour periods for the past 14 days.
-* The **Past month** view shows total energy usage over 1-day periods for the past month.
-* The **Past two months** view shows total energy usage over 2-day periods for the past 2 months.
-* The **Past half year** view shows total energy usage over 1-week periods for the past 6 months.
-* The **Past year** view shows total energy usage over 2-week periods for the past year.
-* The **Past two years** view shows total energy usage over 1-month periods for the past 2 years.
+* The **Past 24 hours** view shows total energy usage and instantaneous state of charge (at time of recording) over 1-hour periods for the past day.
+* The **Past 14 days** view shows total energy usage and average state of charge for each day for the past 14 days.
+* The **Past 30 days** view shows total energy usage and average state of charge for each day for the past 30 days.
+* The **Past year** view shows total energy usage and average state of charge for each month for the past year.
+* The **Past 2 years** view shows total energy usage and average state of charge for each month for the past 2 years.
+
+> For the selected period, the app will also show the total energy in, total energy out, peak watts in, and peak watts out along with the time and date the peak occurred.
 
 ## FAQ
 
@@ -54,6 +72,5 @@ In addition to losses, certain types of loads with poor ['power factors'](https:
 
 ### Why don't I see any history data?
 
-If you're using a Yeti 1400 or Yeti 3000, these models don't support the Energy Usage History feature due to hardware memory limitations. Check [here](#support) for the requirements for the feature.
-
-If your Yeti is offline, you may not be able to see the latest data. Usage History is not available while Direct Connected. You must be Anywhere Connected to view the History data.
+- If you're model is a Yeti 1400/3000 Lithium (with wifi), these models don't support the Energy History feature due to hardware memory limitations. Check [here](#support) for the requirements for the feature.
+- If your Yeti is offline, you may not be able to see the latest data.
