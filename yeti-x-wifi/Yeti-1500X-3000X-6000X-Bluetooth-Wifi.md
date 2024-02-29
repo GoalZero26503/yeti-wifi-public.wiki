@@ -57,7 +57,7 @@ Use Direct Connect to monitor your Yeti while off the grid, i.e. while camping.
 
 ### Cloud Connect
 
-Use Anywhere Connect to monitor your Yeti while away from home. Connect your Yeti to an Internet-Connected Wifi network (i.e. your home Wifi).
+Use Cloud Connect to monitor your Yeti while away from home. Connect your Yeti to an Internet-Connected Wifi network (i.e. your home Wifi).
 
 #### What Cloud Connect Can Do
 

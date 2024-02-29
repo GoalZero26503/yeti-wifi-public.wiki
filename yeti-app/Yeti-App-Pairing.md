@@ -101,7 +101,7 @@ You are cloud connected.
 <p align="center"><img width="340px" src="https://user-images.githubusercontent.com/34353392/119583799-98186380-bd84-11eb-854d-80cb60f8960a.gif"></p>
     2. Once the Wifi has found and connected to the provided network, it will change to [**WIFI CONNECTED / CLOUD CONNECTING**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#wifi-connected--cloud-connecting) mode
 <p align="center"><img width="340px" src="https://user-images.githubusercontent.com/34353392/119584163-53d99300-bd85-11eb-873b-0bf3794a7228.gif"></p>
-    3. Once the Wifi has connected to the Yeti App Cloud, it will switch to [**ANYWHERE CONNECTED**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#cloud-connected) mode
+    3. Once the Wifi has connected to the Yeti App Cloud, it will switch to [**CLOUD CONNECTED**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Bluetooth-Wifi#cloud-connected) mode
 <p align="center"><img width="340px" src="https://user-images.githubusercontent.com/34353392/119584226-7a97c980-bd85-11eb-8ce6-b26b26650071.png"></p>
 
 #### Direct Connect Steps 

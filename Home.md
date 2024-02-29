@@ -66,7 +66,7 @@ The ideal conditions for storing your Yeti are in a cool, dry area out of direct
 > 4. Once pairing is complete
 >    1. The inverter type should now correctly report as 230V
 >    1. You may now turn off the AC Inverter Port and it should continue to show as 230V in the Yeti App from now on
->    1. If you ever change between Direct/Anywhere connect or unpair/re-pair, you will need to enable the AC port during the setup.
+>    1. If you ever change between Direct/Cloud connect or unpair/re-pair, you will need to enable the AC port during the setup.
 > 
 > NOTE: Supported on Yeti 1500X/3000X/6000X running firmware v1.5.7 or newer.
 
@@ -86,7 +86,7 @@ The ideal conditions for storing your Yeti are in a cool, dry area out of direct
 > NOTE: The Yeti will try to resolve the update every 2 hours if it's in this state. As long as the Yeti is able to get online, it should be able to resolve the update. If you'd prefer to try again immediately, you can try the steps to [**Resolve an Incomplete Update**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-1500X-3000X-6000X-Button-Guide#resolve-an-incomplete-update).
 
 > #### Charge Profiles: How do I change the Charge Profile?
-> First, check that your Yeti model [supports the Charging Profile feature](#support). If your Yeti is supported, you can toggle the Charging Profile directly on the Yeti using the [Charging Profile Toggle Button Combination](./Yeti-1500X-3000X-6000X-Button-Guide#Charging-Profile-Toggle). Otherwise, you can change the Charging Profile via the app in Direct or Anywhere Connect mode by navigating to the Charging Profile settings screen.
+> First, check that your Yeti model [supports the Charging Profile feature](#support). If your Yeti is supported, you can toggle the Charging Profile directly on the Yeti using the [Charging Profile Toggle Button Combination](./Yeti-1500X-3000X-6000X-Button-Guide#Charging-Profile-Toggle). Otherwise, you can change the Charging Profile via the app in Direct or Cloud Connect mode by navigating to the Charging Profile settings screen.
 
 > #### Charge Profiles: Why can't I toggle to the Custom Profile using the buttons?
 > A Custom Charging Profile must first be setup via the Yeti App. [Read more here](Yeti-1500X-3000X-6000X-Button-Guide#Toggling-to-Custom-Profile).

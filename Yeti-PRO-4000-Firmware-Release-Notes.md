@@ -3,12 +3,52 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
+  - [1.5.7](#157)
   - [1.0.5](#105)
   - [1.0.1](#101)
 
 ---
 
 ## Release Notes 
+
+### 1.5.7
+> Released 2024-02-28
+
+#### New Features
+
+- Energy History
+    - The Yeti will track energy in, energy out, peak watts in, peak watts out, and state of charge for every hour for the past 2 weeks. It will also aggregate the data into a daily record and keep up to 2 years of daily records! This data is uploaded to the cloud about once per hour if a new record is recorded. This data can be viewed on the "Energy History" screen in the App for any Yeti PRO 4000 device running firmware v1.5.7 or newer.
+    - <img src="https://github.com/GoalZero26503/yeti-wifi-public/assets/3385153/d1089b83-86f9-4cbc-af9f-e42b15c7b3b2" width=220 />
+- RV Escape Screen OTA Firmware Update Support
+    - Yeti PRO 4000 can now update a connected RV Escape Screen (RVES) via Yeti over-the-air updates. This will be managed automatically by the Yeti. The firmware version for the connected RVES can be confirmed in the App.
+    - <img src="https://github.com/GoalZero26503/yeti-wifi-public/assets/3385153/d1d0ddf0-ab2e-443a-b5ec-be1528ef54f4" width=220 />
+- Yeti now does full reboot when Restart requested from the App
+    - Users can now reboot the Yeti from the App. This is available in the "Device Settings" screen.
+    - <img src="https://github.com/GoalZero26503/yeti-wifi-public/assets/3385153/dbd2ef50-3e19-45fd-91dc-6eea80e0d88d" width=220 />
+    - Can be helpful for troubleshooting.
+
+#### Improvements/Enhancements
+
+- Improved cloud registration
+    - Additional retries and checks while getting registered with the App Cloud for the first time during user pair setup
+- Improved Wi-Fi connection management
+    - Additional services created to monitor and repair Wi-Fi connection.
+- Firmware update hardening
+    - Additional retry logic during firmware update process.
+- Improves onscreen messages for under-voltage, over-voltage, and short-circuit conditions to be more user friendly
+
+#### Bugfixes
+
+- Fixes to shared connection state with the App during Cloud setup
+    - Leads to smoother Cloud Connect setup
+- Fix High-Voltage DC line-loss optimizations in car applications
+    - Prevents excessive toggling of the HVDC port when car battery voltage lowers
+- Disable car battery low voltage beep on Low-Voltage DC port
+- Lowers battery low temperature thresholds to increase usability range in cold environments while remaining within - safe operating limits
+- Fixes reported fixed 8W power out on AC port when AC load was anything under 80W
+- Fixes reported AC input/output Amps to the App
+- Fixes reporting of DC input Amps to the App
+
 
 ### 1.0.5
 > released 2023-12-11
@@ -21,14 +61,14 @@
 
 #### Bugfixes
 
-- no longer show disconnected Tanks in the app
-- no longer shows deleted networks in the app
+- no longer show disconnected Tanks in the App
+- no longer shows deleted networks in the App
 - port states will restore after OTA update
 - show correct firmware version after OTA update
 - fix issue that would show "update cancelled" on the Yeti display
 - Fix various notification thresholds
 - Improve timing of backend requests after factory reset
-- Fix handling of corrupted data from the app leading to unresponsive wireless module
+- Fix handling of corrupted data from the App leading to unresponsive wireless module
 - Fix issue of RVES display Wifi button locking out the wireless module
 - Fix high temp while charging through Low-Voltage (8mm) DC Port.
 

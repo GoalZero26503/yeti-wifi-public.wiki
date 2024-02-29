@@ -120,7 +120,7 @@ If the user has not yet defined a Custom Charging Profile via the app, they will
 
 When the Yeti ships from our warehouse, the Wifi will wake up every 24 hours to check for automated Factory Firmware Updates. The Wifi wakes, performs a Wifi scan searching for a dedicated network SSID. If the network is not found, it will go back to sleep within about 30 seconds.
 
-As soon as the user takes the Yeti out of the box and pairs with the Yeti with Yeti App in Anywhere Connect mode, the Auto Update Wake feature will be disabled and cannot be re-enabled until the unit is factory reset. So now, if the Wifi is turned off, the Wifi will no longer wake every 24 hours.
+As soon as the user takes the Yeti out of the box and pairs with the Yeti with Yeti App in Cloud Connect mode, the Auto Update Wake feature will be disabled and cannot be re-enabled until the unit is factory reset. So now, if the Wifi is turned off, the Wifi will no longer wake every 24 hours.
 
 Some customers may wish to never pair their Yeti with the App and also wish that the Wifi will stay off indefinitely. For this use case, the user may do the following to disable Wifi Auto Update Wake.
 

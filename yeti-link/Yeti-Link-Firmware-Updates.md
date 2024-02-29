@@ -17,7 +17,7 @@ To update the Yeti Link firmware you'll need one of the following Yeti Models wi
 * Yeti 3000X - Firmware v1.5.7 or newer
 * Yeti 6000X - Firmware v1.5.7 or newer
 
-1. Pair Anywhere Connect with the Yeti using the Goal Zero Yeti App
+1. Pair Cloud Connect with the Yeti using the Goal Zero Yeti App
     - Ensure Yeti is online by toggling a port and seeing that the port state syncs with the app
     - Ensure Yeti is on the latest firmware
         + Go to Dashboard > Yeti Settings > Device Information
