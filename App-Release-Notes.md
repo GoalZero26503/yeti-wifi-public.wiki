@@ -1,6 +1,9 @@
 [← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
+- [App v4.1.2](#app-v412)
+- [App v4.1.1](#app-v411)
+- [App v4.1.0](#app-v410)
 - [App v4.0.1](#app-v401)
 - [App v4.0.0](#app-v400)
 - [App v3.2.1](#app-v321)
@@ -13,6 +16,42 @@
 - [App v2.0.0](#app-v200)
 - [App v1.0.0](#app-v100)
 
+
+## App v4.1.2
+> Released Feb 28, 2024
+
+#### 💪 Improvements/Enhancements
+
+- Yeti PRO 4000 - Improves data used to determine 12V output port Amps
+- Yeti PRO 4000, Yeti 300/500/700 - Improve app connectivity to 3 or more devices
+- Send log of occurrences frozen splash screen to App Cloud for troubleshooting
+
+#### ❤️‍🩹 Bugfixes
+
+- Yeti PRO 4000
+    - Energy History wrong peak watts number and date
+    - Energy History bar chart bar placement off by one day
+- Yeti 1400/3000/1500X/3000X/6000X:
+    - Remove '0W' shown for each port when ports are off (these models don't support watts per port)
+    - Prevent sign-in when Wi-Fi direct connected
+
+#### 🐞 Known Issues
+
+- If the firmware update fails on the Yeti PRO 4000, the app does not currently allow the user to retry. The user can manually force a retry by holding the PAIR button on the back of the Yeti for 10 seconds.
+
+## App v4.1.1
+> Released Feb 7, 2024
+
+- Add logging to troubleshoot reports of frozen splash screen
+
+## App v4.1.0
+
+> Released Jan 30, 2024
+
+- Introduces support for NEW Yeti 300, 500, 700 power stations
+- Introduces support for NEW Alta 50 and Alta 80 fridges (Bluetooth Direct Connect only)
+- View total input and output current (Amps) on Yeti 1400/3000/1500X/3000X/6000X
+- Energy History for Yeti PRO 4000 (requires firmware v1.5.7 or later)
 
 ## App v4.0.1
 > Released Oct 31, 2023
