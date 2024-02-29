@@ -11,8 +11,6 @@
 
 ## About the feature
 
-_(fill in some nice words on why)_
-
 The **Temperature Behavior** described below applies to firmware v1.3.0 or newer:
 
 > Keep the <ins>Goal Zero Power</ins> app up to date for the latest features and support.
