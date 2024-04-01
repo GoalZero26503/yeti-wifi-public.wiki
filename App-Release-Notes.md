@@ -1,6 +1,7 @@
 [← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
+- [App v4.1.3](#app-v413)
 - [App v4.1.2](#app-v412)
 - [App v4.1.1](#app-v411)
 - [App v4.1.0](#app-v410)
@@ -16,6 +17,12 @@
 - [App v2.0.0](#app-v200)
 - [App v1.0.0](#app-v100)
 
+## App v4.1.3
+> Released Mar 6, 2024
+
+#### ❤️‍🩹 Bugfixes
+
+- Fixes an issue that would cause a frozen splash screen for some users
 
 ## App v4.1.2
 > Released Feb 28, 2024
