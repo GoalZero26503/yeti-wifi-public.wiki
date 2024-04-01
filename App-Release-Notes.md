@@ -20,7 +20,7 @@
 ## App v4.1.3
 > Released Mar 6, 2024
 
-#### ❤️‍🩹 Bugfixes
+##### ❤️‍🩹 Bugfixes
 
 - Fixes an issue that would cause a frozen splash screen for some users
 
