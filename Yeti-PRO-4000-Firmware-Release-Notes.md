@@ -3,9 +3,9 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
-  - [1.5.7](#157)
-  - [1.0.5](#105)
-  - [1.0.1](#101)
+    - [1.5.7](#157)
+    - [1.0.5](#105)
+    - [1.0.1](#101)
 
 ---
 
@@ -49,7 +49,6 @@
 - Fixes reported AC input/output Amps to the App
 - Fixes reporting of DC input Amps to the App
 
-
 ### 1.0.5
 > released 2023-12-11
 
@@ -71,7 +70,6 @@
 - Fix handling of corrupted data from the App leading to unresponsive wireless module
 - Fix issue of RVES display Wifi button locking out the wireless module
 - Fix high temp while charging through Low-Voltage (8mm) DC Port.
-
 
 
 ### 1.0.1 
