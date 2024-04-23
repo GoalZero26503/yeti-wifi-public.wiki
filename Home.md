@@ -1,6 +1,6 @@
 # Goal Zero App Help Guide
 
-Welcome to the Goal Zero Yeti App Help Guide. You'll find some useful resources here detailing App and Device behavior to help answer some frequently asked questions.  
+Welcome to the Goal Zero App Help Guide. You'll find some useful resources here detailing App and Device behavior to help answer some frequently asked questions.  
 
 ## App
 

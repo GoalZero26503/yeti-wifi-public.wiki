@@ -2,7 +2,7 @@
 
 # Yeti Firmware Updates Guide
 
-* [Goal Zero Yeti App](Yeti-App)
+* [Goal Zero App](Yeti-App)
   + Yeti Firmware Updates Guide
     * [Updating via Cloud Connect](#updating-via-anywhere-connect)
     * [Updating via Direct Connect](#updating-via-direct-connect)

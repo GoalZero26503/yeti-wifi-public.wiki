@@ -87,7 +87,7 @@
 > Released Jun 18, 2021
 
 * Energy Usage History Tracking
-  * Monitors Watt-Hours in and out over time and uploads data to the Goal Zero Yeti App (Only available via Anywhere Connect)
+  * Monitors Watt-Hours in and out over time and uploads data to the Goal Zero App (Only available via Anywhere Connect)
   * Yeti can store up to 250 hours of energy usage while offline
   * Hourly-precision data is kept for 2 weeks
   * Once hourly data is 2 weeks old, it's aggregated into Daily-precision data

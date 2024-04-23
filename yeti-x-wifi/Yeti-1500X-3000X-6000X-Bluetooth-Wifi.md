@@ -175,7 +175,7 @@ While in **UPDATING** mode, the Yeti Wireless Module is:
 
 ### Get the App
 
-If you don't yet have the Goal Zero Yeti App You can get it on your mobile platforms App Store.
+If you don't yet have the Goal Zero App You can get it on your mobile platforms App Store.
 
 #### iOS
 

@@ -1,7 +1,7 @@
 # Yeti App Pairing Guide
 
 - [Home](Home)
-  * [Goal Zero Yeti App](Yeti-App)
+  * [Goal Zero App](Yeti-App)
     + Yeti App Pairing Guide
         - [Pairing With Your Yeti](#pairing-with-your-yeti)
   - [Getting Reconnected](#getting-reconnected)
