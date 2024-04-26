@@ -46,7 +46,7 @@ The Yeti will allow the user to enable ports and discharge their battery as long
 
 ### Recharge Point
 
-The Yeti can hold off charging the battery even while connected to a power source until the recharge point is reached. This can be good for situations where you don't want the battery to get too low, but you're okay holding off charging for a period of time. Allowing some amount of discharge is good for the battery and also can be ideal to avoid peak Time-Of-Use (TOU) Rates from some Electric Service Providers.
+The Yeti can hold off charging the battery even while connected to a power source until the recharge point is reached. This can be good for situations where you don't want the battery to get too low, but you're okay holding off charging for a period of time. Allowing some amount of discharge is good for the battery and also can be ideal to avoid peak Time-Of-Use (TOU) Rates from some Electric Service Providers. If you want your Yeti to start charging before it reaches the recharge point, just unplug it and plug it back in.
 
 ### Maximum Charge Point
 
