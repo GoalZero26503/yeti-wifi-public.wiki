@@ -3,18 +3,28 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
+    - [1.5.8](#158)
     - [1.5.7](#157)
     - [1.0.5](#105)
     - [1.0.1](#101)
 
 ---
 
-## Release Notes 
+## Release Notes
+
+### 1.5.8
+> Released 2024-05-24
+
+#### 💪 Improvements/Enhancements
+
+- Improvements to the charging behavior of the HVDC input port
+    - prevent over-current in potential ground loop scenarios
+    - improved low-current latching behavior for lower voltage input sources
 
 ### 1.5.7
 > Released 2024-02-28
 
-#### New Features
+#### ✨ New Features
 
 - Energy History
     - The Yeti will track energy in, energy out, peak watts in, peak watts out, and state of charge for every hour for the past 2 weeks. It will also aggregate the data into a daily record and keep up to 2 years of daily records! This data is uploaded to the cloud about once per hour if a new record is recorded. This data can be viewed on the "Energy History" screen in the App for any Yeti PRO 4000 device running firmware v1.5.7 or newer.
@@ -27,7 +37,7 @@
     - <img src="https://github.com/GoalZero26503/yeti-wifi-public/assets/3385153/dbd2ef50-3e19-45fd-91dc-6eea80e0d88d" width=220 />
     - Can be helpful for troubleshooting.
 
-#### Improvements/Enhancements
+#### 💪 Improvements/Enhancements
 
 - Improved cloud registration
     - Additional retries and checks while getting registered with the App Cloud for the first time during user pair setup
@@ -37,7 +47,7 @@
     - Additional retry logic during firmware update process.
 - Improves onscreen messages for under-voltage, over-voltage, and short-circuit conditions to be more user friendly
 
-#### Bugfixes
+#### 🐞 Bugfixes
 
 - Fixes to shared connection state with the App during Cloud setup
     - Leads to smoother Cloud Connect setup
@@ -52,13 +62,13 @@
 ### 1.0.5
 > released 2023-12-11
 
-#### Improvements/Enhancements
+#### 💪 Improvements/Enhancements
 
 - Reduced wireless module power consumption
 - Optimizations in pre-update checks
 - OTA error handling improvements
 
-#### Bugfixes
+#### 🐞 Bugfixes
 
 - no longer show disconnected Tanks in the App
 - no longer shows deleted networks in the App
