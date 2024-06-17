@@ -1,6 +1,7 @@
 [← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
+- [App v4.2.0](#app-v420)
 - [App v4.1.3](#app-v413)
 - [App v4.1.2](#app-v412)
 - [App v4.1.1](#app-v411)
@@ -16,6 +17,27 @@
 - [App v2.1.0](#app-v210)
 - [App v2.0.0](#app-v200)
 - [App v1.0.0](#app-v100)
+
+## App v4.2.0
+> Released Jun 6, 2024
+
+#### 💪 Improvements/Enhancements
+
+- Contact Us Form - Added new optional 'Name' field
+- Firmware Updates - Allow access to Firmware info while Direct Connected
+- Improvements to reported device connection status
+
+#### ❤️‍🩹 Bugfixes
+
+- Notifications
+    - Update notification messages to match across device types
+    - Fix 'unread' dot to only show for correct paired device
+- Yeti Li / Yeti X - Remove field for port watts (not supported)
+- Yeti 300/500/700 - Firmware Release Notes link
+- Firmware Updates - App could get stuck with incomplete update status
+- Pairing - Fix rendering of password field 'eye' icon
+- Energy History - Fix small rendering issue when toggling off/on
+- Various performance & bug fixes
 
 ## App v4.1.3
 > Released Mar 6, 2024
