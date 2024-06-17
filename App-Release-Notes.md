@@ -23,7 +23,7 @@
 
 #### 💪 Improvements/Enhancements
 
-- Contact Us Form - Added new optional 'Name' field
+- Email Us Form - Added new optional 'Name' field
 - Firmware Updates - Allow access to Firmware info while Direct Connected
 - Improvements to reported device connection status
 
