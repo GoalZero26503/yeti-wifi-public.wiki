@@ -20,6 +20,8 @@
 
 - Increased inverter high temperature fan enable from 65°C to 75°C
 - Inverter fans are disabled during OTA updates to reduce communication noise and power draw
+- `CHGMOSERR` alert
+    - Add discharge protections to prevent the battery from reaching low voltages and triggering the `CHGMOSERR` alert
 - Allows AC input detection when battery cell is in Over Voltage
 - Improvements to estimated time to empty/full calculations
 - Improvements to Energy History data syncing
@@ -31,7 +33,7 @@
     - *Red LEDs will show if any alert states are active*
     - *Power Switch LED is now also off while Blackout Mode is active*
 - Removes leading zero in battery state of charge on LCD display
-- Reduces WMU idle power consumption
+- Reduces Wireless Module idle power consumption
 - Cloud connection management improvements
     - *Improves connection monitoring and reconnect logic*
 - Improved firmware update queue management
@@ -62,7 +64,7 @@
     - *Fixes issue where Yeti would falsely report 0 energy usage*
     - *Fixes issue where Yeti would stop syncing data to the cloud*
 - FIX - Charge Profile recharge point setting not respected
-- FIX - False short-circuit detection on AC output during APS switchover
+- FIX - False short-circuit detection on AC output during APS (wall/battery) switchover
 - FIX - `COMM1 ERROR` - Improve data communication analysis to avoid excessive `COMM1 ERROR` messages
 - FIX - Reporting incorrect Battery + Tank capacities to the app
 - FIX - Showing incorrect Wifi/Bluetooth blink states on Yeti LCD display
