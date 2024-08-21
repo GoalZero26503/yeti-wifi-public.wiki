@@ -3,14 +3,72 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
-    - [1.5.8](#158)
-    - [1.5.7](#157)
-    - [1.0.5](#105)
-    - [1.0.1](#101)
+  - [1.7.6](#176)
+  - [1.5.8](#158)
+  - [1.5.7](#157)
+  - [1.0.5](#105)
+  - [1.0.1](#101)
 
 ---
 
 ## Release Notes
+
+### 1.7.6
+> Released 2024-08-21
+
+#### 💪 Improvements/Enhancements
+
+- Increased inverter high temperature fan enable from 65°C to 75°C
+- Inverter fans are disabled during OTA updates to reduce communication noise and power draw
+- Allows AC input detection when battery cell is in Over Voltage
+- Improvements to estimated time to empty/full calculations
+- Improvements to Energy History data syncing
+    - *Reduces likelihood of Yeti falsely reporting 0 energy usage.*
+    - *Improved internal data sync, prevents potential data loss.*
+- Improvements to Wifi/Bluetooth status indication on LCD display
+- Improvements to Blackout Mode
+    - *All LEDs are disabled during Blackout Mode as long as there are no active alert states*
+    - *Red LEDs will show if any alert states are active*
+    - *Power Switch LED is now also off while Blackout Mode is active*
+- Removes leading zero in battery state of charge on LCD display
+- Reduces WMU idle power consumption
+- Cloud connection management improvements
+    - *Improves connection monitoring and reconnect logic*
+- Improved firmware update queue management
+    - *Reduce chance of rejecting request to start firmware update*
+- Disables Wifi Access Point by default
+
+#### ✨ New Features
+
+- LCD Screen Menu Changes
+    - Added "Device Info" sub-menus
+        - Battery 
+            - *All internal battery + Tank battery info moved here*
+    - New features added to Settings Menu
+        - AC Profile setting
+            - *Allows user to switch the AC mode to support different regional standards*
+        - Ground/Neutral Bonding setting
+            - *Allows user to enable/disable the ground/neutral bonding feature*
+        - Port Restore setting 
+            - *Allows user to enable/disable the automatic port restoration feature*
+                - *When enabled, the Yeti will automatically re-enable output ports if disabled due to low battery condition*
+                    - *Ports will re-enable once the battery has recharged by 5%*
+    - Adds internal component temperature values to the LCD menus
+- Added battery under-voltage alert message
+
+#### 🐞 Bugfixes
+
+- FIX - Energy History data syncing issues
+    - *Fixes issue where Yeti would falsely report 0 energy usage*
+    - *Fixes issue where Yeti would stop syncing data to the cloud*
+- FIX - Charge Profile recharge point setting not respected
+- FIX - False short-circuit detection on AC output during APS switchover
+- FIX - `COMM1 ERROR` - Improve data communication analysis to avoid excessive `COMM1 ERROR` messages
+- FIX - Reporting incorrect Battery + Tank capacities to the app
+- FIX - Showing incorrect Wifi/Bluetooth blink states on Yeti LCD display
+- FIX - User's custom device name gets erased after software reset
+- FIX - Yeti may reject a firmware update due to not clearing its queue
+- FIX - Yeti LCD displays wrong value of lifetime energy usage
 
 ### 1.5.8
 > Released 2024-05-24
