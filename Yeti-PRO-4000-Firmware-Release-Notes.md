@@ -16,6 +16,8 @@
 ### 1.7.6
 > ___Roll out started 2024-08-21 (check app for availability)___
 
+> ⚠️ NOTE: Some users have experienced an issue updating to firmware version 1.7.6, receiving a `CODE 244` failure message. Please contact our support team by submitting a help request via the mobile app with subject "Firmware Update CODE 244" if you experience this issue, or email us at [support@goalzero.com](mailto:support@goalzero.com). This issue should be resolvable by our support team. Thanks for your understanding.
+
 #### 💪 Improvements/Enhancements
 
 - Increased inverter high temperature fan enable from 65°C to 75°C
