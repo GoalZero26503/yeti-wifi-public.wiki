@@ -14,7 +14,7 @@
 ## Release Notes
 
 ### 1.7.6
-> Released 2024-08-21
+> ___Roll out started 2024-08-21___
 
 #### 💪 Improvements/Enhancements
 
