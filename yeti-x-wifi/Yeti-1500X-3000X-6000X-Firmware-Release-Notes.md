@@ -3,9 +3,10 @@
 # Yeti 1500X/3000X/6000X Firmware Release Notes
 
 - [Release Notes](#release-notes)
+  - [1.8.9](#189)
   - [1.8.8](#188)
-  - [1.8.6](#186) [RECALLED]
-  - [1.8.0](#180) [RECALLED]
+  - [1.8.6](#186)
+  - [1.8.0](#180)
   - [1.7.6](#176)
   - [1.6.7](#167)
   - [1.5.7](#157)
@@ -15,6 +16,12 @@
 ---
 
 ## Release Notes
+
+### 1.8.9
+
+> - Released 9/6/2024
+
+* Battery max charge rate adjusted based on internal pack with latest specifications
 
 ### 1.8.8
 
