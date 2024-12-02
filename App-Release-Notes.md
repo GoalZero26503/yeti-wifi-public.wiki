@@ -1,6 +1,7 @@
 [← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
+- [App v4.2.1](#app-v421)
 - [App v4.2.0](#app-v420)
 - [App v4.1.3](#app-v413)
 - [App v4.1.2](#app-v412)
@@ -17,6 +18,13 @@
 - [App v2.1.0](#app-v210)
 - [App v2.0.0](#app-v200)
 - [App v1.0.0](#app-v100)
+
+## App v4.2.1
+> Released Nov 25, 2024
+
+#### 💪 Improvements/Enhancements
+
+- Under-the-hood library, framework, SDK upgrades in support of iOS 18 and Android 15
 
 ## App v4.2.0
 > Released Jun 6, 2024
