@@ -3,7 +3,8 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
-  - [1.7.6](#176)
+  - [1.7.7](#177)
+  - [1.7.6 `(RECALLED)`](#176-recalled)
   - [1.5.8](#158)
   - [1.5.7](#157)
   - [1.0.5](#105)
@@ -13,7 +14,16 @@
 
 ## Release Notes
 
-### 1.7.6
+### 1.7.7
+> ___Roll out started 2024-12-16 (check app for availability)___
+
+#### 🐞 Bugfixes
+
+- FIX - Fixes device hardware identification issues that could lead to the following errors:
+    - `MISSING SERIAL NUMBER` - This error renders the Yeti unable to discharge (via output ports), charge (via input ports), or connect to the Goal Zero mobile app.
+    - `INV SKU MISMATCH` - This error renders the Yeti unable to discharge (via output ports), or charge (via input ports), but it is able to connect to the Goal Zero mobile app. Customers experiencing this error should pair the Yeti with the Goal Zero mobile app and then perform a firmware update to v1.7.7.
+
+### 1.7.6 `(RECALLED)`
 > ___Roll out started 2024-08-21 (check app for availability)___
 
 > ⚠️ NOTE: Some users have experienced an issue updating to firmware version 1.7.6, receiving a `CODE 244` failure message. Please contact our support team by submitting a help request via the mobile app with subject "Firmware Update CODE 244" if you experience this issue, or email us at [support@goalzero.com](mailto:support@goalzero.com). This issue should be resolvable by our support team. Thanks for your understanding.
