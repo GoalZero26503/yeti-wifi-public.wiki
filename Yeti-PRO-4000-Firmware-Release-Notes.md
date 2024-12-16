@@ -24,7 +24,8 @@
     - `INV SKU MISMATCH` - This error renders the Yeti unable to discharge (via output ports), or charge (via input ports), but it is able to connect to the Goal Zero mobile app. Customers experiencing this error should pair the Yeti with the Goal Zero mobile app and then perform a firmware update to v1.7.7.
 
 ### 1.7.6 `(RECALLED)`
-> ___Roll out started 2024-08-21 (check app for availability)___
+> ___Released 2024-08-21___
+> ___Fully recalled 2024-12-16___
 
 > ⚠️ NOTE: Some users have experienced an issue updating to firmware version 1.7.6, receiving a `CODE 244` failure message. Please contact our support team by submitting a help request via the mobile app with subject "Firmware Update CODE 244" if you experience this issue, or email us at [support@goalzero.com](mailto:support@goalzero.com). This issue should be resolvable by our support team. Thanks for your understanding.
 
