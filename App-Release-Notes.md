@@ -39,6 +39,7 @@
 - Simplified AC Input Limit Settings screen on Yeti 300/500/700 & Yeti PRO 4000
 - Improvements to Yeti reconnecting UI to reduce confusion
 - Tank capacity is included in total battery capacity
+- Add back descriptions of Yeti Wi-Fi requirements
 
 #### 🐞 Bugfixes
 
