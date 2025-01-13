@@ -1,6 +1,7 @@
 [← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
+- [App v4.3.0 (*Coming Soon*)](#app-v430-coming-soon)
 - [App v4.2.1](#app-v421)
 - [App v4.2.0](#app-v420)
 - [App v4.1.3](#app-v413)
@@ -18,6 +19,34 @@
 - [App v2.1.0](#app-v210)
 - [App v2.0.0](#app-v200)
 - [App v1.0.0](#app-v100)
+
+## App v4.3.0 (*Coming Soon*)
+> *Coming Soon*
+
+#### ✨ New Features
+
+- New UI for Yeti PRO 4000 "Input Only" mode
+    + When the Yeti's power switch is in the OFF position and the Yeti is powered by an external AC source, the Yeti will be in "Input Only" mode.
+    + The Yeti will not be able to discharge power to external devices.
+    + The user is able to observe the Yeti's input power, battery charge, and other  app data.
+- Adds "Clear" and "Clear All" buttons to Notifications screens
+
+#### 💪 Improvements/Enhancements
+
+- Text changes on Yeti 300/500/700 & Yeti PRO 4000 Device Settings screens
+- Improvements to Notifications syncing
+- Fetch latest device data when navigating to the Device Settings screen
+- Simplified AC Input Limit Settings screen on Yeti 300/500/700 & Yeti PRO 4000
+- Improvements to Yeti reconnecting UI to reduce confusion
+- Tank capacity is included in total battery capacity
+
+#### 🐞 Bugfixes
+
+- Fixes Alta Fridge temperature syncing
+- Fixes Alta Fridge temperature slider functionality
+- Improve setup of Direct Connect (Bluetooth) with Yeti 300/500/700 & Yeti PRO 4000 to maintain connection
+- Fixes to notifications receive timestamp
+
 
 ## App v4.2.1
 > Released Nov 25, 2024
