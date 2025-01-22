@@ -37,6 +37,8 @@ Welcome to the Goal Zero App Help Guide. You'll find some useful resources here 
 
 ## FAQ
 
+- [Yeti PRO 4000](#yeti-pro-4000)
+    * [`SERIAL NUMBER MISSING` message](#missing-serial-number-message)
 - [Yeti 1500X/3000X/6000X](#yeti-1500x3000x6000x)
     * [What should I do if I don't plan to use my Yeti X for an extended period?](#what-should-i-do-if-i-dont-plan-to-use-my-yeti-for-an-extended-period)
     * [Why is my 230V Yeti X showing as a 120V model in the Goal Zero App?](#why-is-my-230v-yeti-showing-as-a-120v-model-in-the-goal-zero-app)
@@ -48,6 +50,12 @@ Welcome to the Goal Zero App Help Guide. You'll find some useful resources here 
     * [Firmware Updates: Why is my Yeti 1400/3000 Lithium battery outline blinking?](#firmware-updates-why-is-my-yeti-14003000-lithium-battery-outline-blinking)
 - [Yeti Link](#yeti-link)
     * [How do I update the Yeti Link firmware](#how-do-i-update-the-yeti-link-firmware)
+
+### Yeti PRO 4000
+> #### `SERIAL NUMBER MISSING` message
+> If you see the `SERIAL NUMBER MISSING` message on your Yeti PRO 4000, you can try the steps in the Yeti PRO 4000 Help Guide to [**Recover the Serial Number**](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-PRO-4000#recovering-from-missing-serial-number-error).
+
+<p align='center'><img width='400px' src='https://raw.githubusercontent.com/GoalZero26503/yeti-wifi-public/refs/heads/master/assets/images/250122_Y4000_serial_number_missing_error.jpeg'></p>
 
 ### Yeti 1500X/3000X/6000X
 > #### What should I do if I don't plan to use my Yeti for an extended period?
