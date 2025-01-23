@@ -1,7 +1,7 @@
 [← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
-- [App v4.3.0 (*Coming Soon*)](#app-v430-coming-soon)
+- [App v4.3.0](#app-v430)
 - [App v4.2.1](#app-v421)
 - [App v4.2.0](#app-v420)
 - [App v4.1.3](#app-v413)
@@ -20,8 +20,9 @@
 - [App v2.0.0](#app-v200)
 - [App v1.0.0](#app-v100)
 
-## App v4.3.0 (*Coming Soon*)
-> *Coming Soon*
+## App v4.3.0
+> - Release started Jan 23, 2025
+> - Release fully available to all users Jan 30, 2025
 
 #### ✨ New Features
 
