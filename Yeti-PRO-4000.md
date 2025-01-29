@@ -12,8 +12,21 @@
 
 ## Help Guide
 
-* [Recovering from `SERIAL NUMBER MISSING` error](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-PRO-4000#recovering-missing-serial-number)
+* [Checking for firmware updates](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-PRO-4000#checking-for-firmware-updates)
+* [Recovering from `SERIAL NUMBER MISSING` error](https://github.com/GoalZero26503/yeti-wifi-public/wiki/Yeti-PRO-4000#recovering-from-serial-number-missing-error)
 
+### Checking for firmware updates
+
+Checking for firmware updates is very simple with the Goal Zero Mobile App.
+
+1. Open the Goal Zero Mobile App.
+2. Navigate to the Yeti PRO 4000's Device Home screen.
+3. Tap the Device Settings button in the top right corner.
+4. Tap the 'Firmware Version' option.
+5. If there is a newer firmware version available, the app will show information for the new update.
+6. Tap the "Install Now" button.
+
+<p align='center'><img width='350px' src='https://github.com/user-attachments/assets/b87074fb-98db-4504-b666-3b357c87dd4e'></p>
 
 ### Recovering from `SERIAL NUMBER MISSING` error
 
