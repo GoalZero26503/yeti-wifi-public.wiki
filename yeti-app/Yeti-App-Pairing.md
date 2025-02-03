@@ -12,9 +12,6 @@
 
 The Goal Zero App provides simple steps to pair any IoT-enabled Yeti device with the app. All IoT-enabled Goal Zero Yeti devices are capable of pairing using Bluetooth, however older Yeti 1400 and 3000 (not to be confused with Yeti 3000X) models may require a firmware update to enable pairing via Bluetooth.
 
-> 💡 This special case is detailed in the [Yeti 1400/3000 Pairing Guide](./Yeti-App-Pairing-1400-3000).
-
-
 ### Getting Started
 
 #### From The Welcome Screen
