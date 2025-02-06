@@ -16,7 +16,7 @@
 
 ### 1.7.7
 > - ___Roll out started 2024-12-16 (check mobile app for availability)___
-> - ___Roll out completed 2024-01-14 (update available to all users via the mobile app)___
+> - ___Roll out completed 2025-01-14 (update available to all users via the mobile app)___
 
 #### 🐞 Bugfixes
 
