@@ -3,7 +3,7 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
-  - [1.8.0](#180)
+  - [1.8.0 `(Coming soon)`](#180-coming-soon)
   - [1.7.7](#177)
   - [1.7.6 `(RECALLED)`](#176-recalled)
   - [1.5.8](#158)
@@ -15,7 +15,7 @@
 
 ## Release Notes
 
-### 1.8.0
+### 1.8.0 `(Coming soon)`
 > _Coming soon_
 
 
