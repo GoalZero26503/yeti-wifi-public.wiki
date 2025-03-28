@@ -3,6 +3,7 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
+  - [1.8.0](#180)
   - [1.7.7](#177)
   - [1.7.6 `(RECALLED)`](#176-recalled)
   - [1.5.8](#158)
@@ -13,6 +14,26 @@
 ---
 
 ## Release Notes
+
+### 1.8.0
+> _Coming soon_
+
+
+#### 💪 Improvements/Enhancements
+
+- Adds minimum and maximum cell voltage information to the "Device Info > Battery" menu for both internal battery and connected Tank batteries
+- Improves battery management system to better protect against deep discharge
+- Enhances LCD display readability:
+  - Removes unnecessary leading zeros from power input/output displays
+  - Improves error message clarity (e.g., "MPPT COMM ERROR" instead of "COMM1 ERROR")
+  - Cleans up message menu formatting
+
+#### 🐞 Bugfixes
+
+- Fixes an issue where the Charge Profile recharge point setting isn't working as expected
+- Improves hardware identification system to prevent potential device errors
+- Enhances battery monitoring to ensure proper charging behavior, especially during extended AC input connection
+
 
 ### 1.7.7
 > - ___Roll out started 2024-12-16 (check mobile app for availability)___
