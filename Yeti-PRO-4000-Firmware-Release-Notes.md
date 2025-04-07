@@ -16,6 +16,7 @@
 ## Release Notes
 
 ### 1.8.0
+> - ___Roll out started 2024-04-01 (check mobile app for availability)___
 
 #### 💪 Improvements/Enhancements
 
