@@ -3,6 +3,7 @@
 # Yeti 300/500/700 Firmware Release Notes
 
 - [Release Notes](#release-notes)
+    - [1.3.6](#136)
     - [1.3.1](#131)
     - [1.1.6](#116)
 
