@@ -10,6 +10,23 @@
 
 ## Release Notes
 
+### 1.3.6
+> Released 2024-12-09
+
+#### ✨ What's New
+
+We've made several improvements to enhance your Yeti experience:
+
+##### 🛎️ Better Notifications
+- **Firmware Update Alerts** - You'll now receive notifications when firmware updates complete successfully or if there's an issue during the update process.
+
+##### 🏃 Performance Improvements
+- **🔋 Extended Battery Life** - Reduced power consumption when your Yeti's wireless features are idle, helping your unit stay charged longer.
+
+##### ❤️‍🩹 Bug Fixes
+- **Fewer False Alerts** - Fixed nuisance "Input Limit Exceeded" notifications that would appear incorrectly.
+- **Better Battery Tracking** - Improved how your Yeti tracks battery charge cycles for more accurate battery health information.
+
 ### 1.3.1
 > Released 2024-04-17
 
