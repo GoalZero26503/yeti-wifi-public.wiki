@@ -31,7 +31,7 @@
 
 #### 💪 Improvements/Enhancements
 
-- **AC Input Limit Settings** for Yeti 1000, Yeti 1500, and Yeti PRO 4000
+- **AC Input Limit Settings** for Yeti 1000, Yeti 1500 (in addition to the existing support for the Yeti PRO 4000)
     + Fine-tune how your Yeti draws power from wall outlets
     + Useful for managing power in RVs, workshops, or anywhere precise control is needed
 - Firmware updates now require a minimum of **5% battery** to prevent interrupted updates
