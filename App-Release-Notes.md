@@ -1,6 +1,7 @@
 [← Home](https://github.com/GoalZero26503/yeti-wifi-public/wiki)
 
 # App Release Notes
+- [App v4.4.0](#app-v440)
 - [App v4.3.0](#app-v430)
 - [App v4.2.1](#app-v421)
 - [App v4.2.0](#app-v420)
@@ -19,6 +20,30 @@
 - [App v2.1.0](#app-v210)
 - [App v2.0.0](#app-v200)
 - [App v1.0.0](#app-v100)
+
+## App v4.4.0
+> Released Mar 16, 2026
+
+#### ✨ New Features
+
+- New device support: **Yeti 1000** and **Yeti 1500**
+    + Full power management features now available for this new generation of versatile power stations
+
+#### 💪 Improvements/Enhancements
+
+- **AC Input Limit Settings** for Yeti 1000, Yeti 1500, and Yeti PRO 4000
+    + Fine-tune how your Yeti draws power from wall outlets
+    + Useful for managing power in RVs, workshops, or anywhere precise control is needed
+- Firmware updates now require a minimum of **5% battery** to prevent interrupted updates
+- Improved email form validation — all required fields must be filled before sending
+- Better keyboard handling in email composition
+- Android: Support for **Android 15** for improved performance and compatibility
+
+#### 🐞 Bugfixes
+
+- Fix notifications when logged into multiple phones
+- Various stability improvements and performance optimizations
+
 
 ## App v4.3.0
 > - Release started Jan 23, 2025
