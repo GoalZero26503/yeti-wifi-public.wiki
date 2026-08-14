@@ -3,6 +3,7 @@
 # Yeti 1500X/3000X/6000X Firmware Release Notes
 
 - [Release Notes](#release-notes)
+  - [1.9.5](#195)
   - [1.8.9](#189)
   - [1.8.8](#188)
   - [1.8.6](#186)
@@ -16,6 +17,17 @@
 ---
 
 ## Release Notes
+
+### 1.9.5
+
+> - Released 8/23/2026
+
+* *Applies to the Yeti 3000X only*
+* **Main Control Board v195**
+    * Added Comparative Monitoring System
+        * This adds system level power monitoring and updated system level shutdown faults
+* **WiFi v195**
+    * Updated for OTA targeting
 
 ### 1.8.9
 
