@@ -20,7 +20,7 @@
 
 ### 1.9.5
 
-> - Released 8/23/2026
+> - Released 8/20/2026
 
 * *Applies to the Yeti 3000X only*
 * **Main Control Board v195**
