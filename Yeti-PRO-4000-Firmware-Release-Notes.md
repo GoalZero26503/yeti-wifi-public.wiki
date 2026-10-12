@@ -3,6 +3,7 @@
 # Yeti PRO 4000 Firmware Release Notes
 
 - [Release Notes](#release-notes)
+  - [1.9.7](#197)
   - [1.8.0](#180)
   - [1.7.7](#177)
   - [1.7.6 `(RECALLED)`](#176-recalled)
@@ -14,6 +15,28 @@
 ---
 
 ## Release Notes
+
+### 1.9.7
+> - ___Roll out starts 2026-10-19 (check mobile app for availability)___
+
+#### 💪 Improvements/Enhancements
+
+- Prevents unexpected AC port shut-offs caused by a brief battery communication error
+- Prevents false low-battery shutdowns on a healthy battery. A single bad battery cell reading is now checked against the other readings before triggering shutdown
+- Same protection now applies to each connected Tank. Connecting a Tank no longer turns off the AC port while the Tank reports its first readings
+- Prevents gross SoC errors through error checking on pack voltage at key points, particularly at empty and full
+    - *Reduces frequency of packs getting to unrecoverable low voltage after sitting idle for extended periods, including with charge source attached*
+- General improvement of SoC reporting, time to empty calculations, and related port cut-offs and App notifications
+- Improves OTA update reliability through additional timeouts and fail-safe initial states
+- Charge Profile settings are more reliable and persistent in memory
+- "Port Restore" feature is more reliable and persistent in memory across power-cycles. Behavior is now consistent with/without connected Tank and RVES display accessories
+
+#### 🐞 Bugfixes
+
+- FIX - Fixes SoC disagreements between values shown on device, app, and external display
+- FIX - Settings selected from device display menu are no longer lost
+- FIX - Impossible values for lifetime energy (a very large kWh value on the display, a negative value in the app, or energy history stuck at zero) will be corrected after the update
+
 
 ### 1.8.0
 > - ___Roll out started 2025-04-01 (check mobile app for availability)___
